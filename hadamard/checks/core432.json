@@ -1,0 +1,62 @@
+{
+  "sources": {
+    "direct27cert.txt": "b268684049d3eb25dd62abaf851deb543610fb422da6718c5b6cc156243d7e9c",
+    "core432.py": "91c4fa08226e00071e3524bdd2f59fbdac0a55db21ff763190dc257c5adbaafe"
+  },
+  "size": 1728,
+  "group_order": 432,
+  "p": 431,
+  "row_sums": [
+    -26,
+    6,
+    38,
+    36
+  ],
+  "negative_overlaps": {
+    "837": 1,
+    "406": 431
+  },
+  "autocorrelation": {
+    "1728": 1,
+    "4": 431
+  },
+  "gram_lower_triangle": {
+    "rows": {
+      "0": 1119744,
+      "4": 372384,
+      "1728": 1728
+    },
+    "columns": {
+      "0": 1119744,
+      "4": 372384,
+      "1728": 1728
+    }
+  },
+  "generators_tested": 5,
+  "signed_orbit_counts": {
+    "2": {
+      "length": 1,
+      "per_stabilizer": 4,
+      "free": 860,
+      "possible_by_count": true
+    },
+    "4": {
+      "length": 2,
+      "per_stabilizer": 2,
+      "free": 428,
+      "possible_by_count": true
+    },
+    "8": {
+      "length": 4,
+      "per_stabilizer": 1,
+      "free": 212,
+      "possible_by_count": true
+    },
+    "16": {
+      "length": 8,
+      "per_stabilizer": null,
+      "free": null,
+      "possible_by_count": false
+    }
+  }
+}

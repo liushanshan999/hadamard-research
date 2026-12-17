@@ -1,0 +1,139 @@
+{
+  "inputs": {
+    "quarters.py": "4620e04e45b60d47504d481ddc18f30f04d2747c60a65e9214311b5621c61734",
+    "midpoint.py": "cc7091e81955dc5e5bf69ce206e4e27fb69de451a7dae2d5f731b11a5e174d2d",
+    "split.py": "94b2de588a71b10c2769b482ebf5c4e86867173e0e6256845ed72fe01d92b241"
+  },
+  "factors": [
+    {
+      "K": 8,
+      "oldDefect": 4,
+      "correctedDefect": 0
+    },
+    {
+      "K": 16,
+      "oldDefect": 8,
+      "correctedDefect": 0
+    },
+    {
+      "K": 32,
+      "oldDefect": 16,
+      "correctedDefect": 0
+    },
+    {
+      "K": 64,
+      "oldDefect": 32,
+      "correctedDefect": 0
+    },
+    {
+      "K": 128,
+      "oldDefect": 64,
+      "correctedDefect": 0
+    },
+    {
+      "K": 256,
+      "oldDefect": 128,
+      "correctedDefect": 0
+    }
+  ],
+  "direct": [
+    {
+      "P": 5,
+      "K": 8,
+      "order": 320,
+      "contrastOver4": [
+        235,
+        27,
+        55,
+        55
+      ],
+      "allOnesOver4": [
+        15,
+        27,
+        35,
+        35
+      ],
+      "distinctEntries": [
+        -1,
+        1
+      ],
+      "crossDefect": 0,
+      "gramDefect": 0,
+      "isHadamard": false
+    },
+    {
+      "P": 13,
+      "K": 8,
+      "order": 832,
+      "contrastOver4": [
+        587,
+        27,
+        127,
+        127
+      ],
+      "allOnesOver4": [
+        15,
+        27,
+        179,
+        179
+      ],
+      "distinctEntries": [
+        -1,
+        1
+      ],
+      "crossDefect": 0,
+      "gramDefect": 0,
+      "isHadamard": false
+    },
+    {
+      "P": 17,
+      "K": 8,
+      "order": 1088,
+      "contrastOver4": [
+        763,
+        27,
+        163,
+        163
+      ],
+      "allOnesOver4": [
+        15,
+        27,
+        299,
+        299
+      ],
+      "distinctEntries": [
+        -1,
+        1
+      ],
+      "crossDefect": 0,
+      "gramDefect": 0,
+      "isHadamard": false
+    },
+    {
+      "P": 5,
+      "K": 16,
+      "order": 640,
+      "contrastOver4": [
+        487,
+        55,
+        107,
+        107
+      ],
+      "allOnesOver4": [
+        27,
+        55,
+        47,
+        47
+      ],
+      "distinctEntries": [
+        -1,
+        1
+      ],
+      "crossDefect": 0,
+      "gramDefect": 0,
+      "isHadamard": false
+    }
+  ],
+  "integerCases": 35,
+  "scope": "Dense cores and outer factors are checked separately. Integer cases test polynomial identities, not primality or completion."
+}

@@ -1,0 +1,7 @@
+/.tooling/
+/tmp/
+__pycache__/
+*.pyc
+*.olean
+*.exe
+*.obj

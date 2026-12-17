@@ -1,0 +1,503 @@
+{
+  "command": "python -B -X utf8 hadamard/checks/direct27top.py",
+  "exitCode": 0,
+  "sources": {
+    "direct27top.py": "596436093ef8f3765bad03bc8765ece2f696a1788bc4a15aee6066626c1cc7e0",
+    "direct27carry.json": "3087c1ba55b9e33e6d274fd978e3e4ee719cff796d58321c917db59d368011ea",
+    "direct27cert.txt": "b268684049d3eb25dd62abaf851deb543610fb422da6718c5b6cc156243d7e9c",
+    "direct27four.py": "b7f6e487324d88c0f3929235a90246cd63efc22281c98463caed28f4fd513a4c",
+    "direct27audit.py": "aaf990669a806167220e6a81bbd4572663c469814ba1bcf3036178f58a42b774",
+    "core432.py": "91c4fa08226e00071e3524bdd2f59fbdac0a55db21ff763190dc257c5adbaafe"
+  },
+  "cyclicShifts": 27,
+  "binaryShiftTriples": 256,
+  "side_and_walsh_cases": 108,
+  "records": [
+    {
+      "shift": 0,
+      "quarticCandidates": 5,
+      "survivors": [
+        [
+          "0x0"
+        ],
+        [
+          "0x0"
+        ],
+        [
+          "0x0"
+        ],
+        [
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "shift": 1,
+      "quarticCandidates": 1,
+      "survivors": [
+        [
+          "0x0"
+        ],
+        [
+          "0x0"
+        ],
+        [
+          "0x0"
+        ],
+        [
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "shift": 2,
+      "quarticCandidates": 2,
+      "survivors": [
+        [
+          "0x0"
+        ],
+        [
+          "0x0"
+        ],
+        [
+          "0x0"
+        ],
+        [
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "shift": 3,
+      "quarticCandidates": 5,
+      "survivors": [
+        [
+          "0x0"
+        ],
+        [
+          "0x0"
+        ],
+        [
+          "0x0"
+        ],
+        [
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "shift": 4,
+      "quarticCandidates": 7,
+      "survivors": [
+        [
+          "0x0"
+        ],
+        [
+          "0x0"
+        ],
+        [
+          "0x0"
+        ],
+        [
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "shift": 5,
+      "quarticCandidates": 3,
+      "survivors": [
+        [
+          "0x0"
+        ],
+        [
+          "0x0"
+        ],
+        [
+          "0x0"
+        ],
+        [
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "shift": 6,
+      "quarticCandidates": 3,
+      "survivors": [
+        [
+          "0x0"
+        ],
+        [
+          "0x0"
+        ],
+        [
+          "0x0"
+        ],
+        [
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "shift": 7,
+      "quarticCandidates": 7,
+      "survivors": [
+        [
+          "0x0"
+        ],
+        [
+          "0x0"
+        ],
+        [
+          "0x0"
+        ],
+        [
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "shift": 8,
+      "quarticCandidates": 5,
+      "survivors": [
+        [
+          "0x0"
+        ],
+        [
+          "0x0"
+        ],
+        [
+          "0x0"
+        ],
+        [
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "shift": 9,
+      "quarticCandidates": 2,
+      "survivors": [
+        [
+          "0x0"
+        ],
+        [
+          "0x0"
+        ],
+        [
+          "0x0"
+        ],
+        [
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "shift": 10,
+      "quarticCandidates": 1,
+      "survivors": [
+        [
+          "0x0"
+        ],
+        [
+          "0x0"
+        ],
+        [
+          "0x0"
+        ],
+        [
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "shift": 11,
+      "quarticCandidates": 5,
+      "survivors": [
+        [
+          "0x0"
+        ],
+        [
+          "0x0"
+        ],
+        [
+          "0x0"
+        ],
+        [
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "shift": 12,
+      "quarticCandidates": 1,
+      "survivors": [
+        [
+          "0x0"
+        ],
+        [
+          "0x0"
+        ],
+        [
+          "0x0"
+        ],
+        [
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "shift": 13,
+      "quarticCandidates": 5,
+      "survivors": [
+        [
+          "0x0"
+        ],
+        [
+          "0x0"
+        ],
+        [
+          "0x0"
+        ],
+        [
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "shift": 14,
+      "quarticCandidates": 5,
+      "survivors": [
+        [
+          "0x0"
+        ],
+        [
+          "0x0"
+        ],
+        [
+          "0x0"
+        ],
+        [
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "shift": 15,
+      "quarticCandidates": 2,
+      "survivors": [
+        [
+          "0x0"
+        ],
+        [
+          "0x0"
+        ],
+        [
+          "0x0"
+        ],
+        [
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "shift": 16,
+      "quarticCandidates": 3,
+      "survivors": [
+        [
+          "0x0"
+        ],
+        [
+          "0x0"
+        ],
+        [
+          "0x0"
+        ],
+        [
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "shift": 17,
+      "quarticCandidates": 4,
+      "survivors": [
+        [
+          "0x0"
+        ],
+        [
+          "0x0"
+        ],
+        [
+          "0x0"
+        ],
+        [
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "shift": 18,
+      "quarticCandidates": 3,
+      "survivors": [
+        [
+          "0x0"
+        ],
+        [
+          "0x0"
+        ],
+        [
+          "0x0"
+        ],
+        [
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "shift": 19,
+      "quarticCandidates": 1,
+      "survivors": [
+        [
+          "0x0"
+        ],
+        [
+          "0x0"
+        ],
+        [
+          "0x0"
+        ],
+        [
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "shift": 20,
+      "quarticCandidates": 3,
+      "survivors": [
+        [
+          "0x0"
+        ],
+        [
+          "0x0"
+        ],
+        [
+          "0x0"
+        ],
+        [
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "shift": 21,
+      "quarticCandidates": 4,
+      "survivors": [
+        [
+          "0x0"
+        ],
+        [
+          "0x0"
+        ],
+        [
+          "0x0"
+        ],
+        [
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "shift": 22,
+      "quarticCandidates": 3,
+      "survivors": [
+        [
+          "0x0"
+        ],
+        [
+          "0x0"
+        ],
+        [
+          "0x0"
+        ],
+        [
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "shift": 23,
+      "quarticCandidates": 2,
+      "survivors": [
+        [
+          "0x0"
+        ],
+        [
+          "0x0"
+        ],
+        [
+          "0x0"
+        ],
+        [
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "shift": 24,
+      "quarticCandidates": 5,
+      "survivors": [
+        [
+          "0x0"
+        ],
+        [
+          "0x0"
+        ],
+        [
+          "0x0"
+        ],
+        [
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "shift": 25,
+      "quarticCandidates": 5,
+      "survivors": [
+        [
+          "0x0"
+        ],
+        [
+          "0x0"
+        ],
+        [
+          "0x0"
+        ],
+        [
+          "0x0"
+        ]
+      ]
+    },
+    {
+      "shift": 26,
+      "quarticCandidates": 1,
+      "survivors": [
+        [
+          "0x0"
+        ],
+        [
+          "0x0"
+        ],
+        [
+          "0x0"
+        ],
+        [
+          "0x0"
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,449 @@
+{
+  "order_counts": {
+    "30": 7,
+    "60": 11,
+    "40": 7,
+    "120": 7,
+    "48": 1,
+    "80": 1,
+    "240": 1
+  },
+  "case_counts": {
+    "fixed_11_reflection": 19,
+    "joint6_13": 2,
+    "remaining": 1,
+    "half13": 10,
+    "quarter13": 2,
+    "pure13_order12": 1
+  },
+  "groups": [
+    {
+      "order": 30,
+      "two_part": [
+        1,
+        131
+      ],
+      "case": "fixed_11_reflection"
+    },
+    {
+      "order": 30,
+      "two_part": [
+        1,
+        155
+      ],
+      "case": "joint6_13"
+    },
+    {
+      "order": 30,
+      "two_part": [
+        1,
+        287
+      ],
+      "case": "remaining"
+    },
+    {
+      "order": 30,
+      "two_part": [
+        1,
+        571
+      ],
+      "case": "half13"
+    },
+    {
+      "order": 30,
+      "two_part": [
+        1,
+        703
+      ],
+      "case": "fixed_11_reflection"
+    },
+    {
+      "order": 30,
+      "two_part": [
+        1,
+        727
+      ],
+      "case": "half13"
+    },
+    {
+      "order": 30,
+      "two_part": [
+        1,
+        857
+      ],
+      "case": "joint6_13"
+    },
+    {
+      "order": 60,
+      "two_part": [
+        1,
+        109,
+        307,
+        727
+      ],
+      "case": "half13"
+    },
+    {
+      "order": 60,
+      "two_part": [
+        1,
+        131,
+        155,
+        571
+      ],
+      "case": "fixed_11_reflection"
+    },
+    {
+      "order": 60,
+      "two_part": [
+        1,
+        131,
+        287,
+        703
+      ],
+      "case": "fixed_11_reflection"
+    },
+    {
+      "order": 60,
+      "two_part": [
+        1,
+        131,
+        727,
+        857
+      ],
+      "case": "fixed_11_reflection"
+    },
+    {
+      "order": 60,
+      "two_part": [
+        1,
+        155,
+        287,
+        727
+      ],
+      "case": "half13"
+    },
+    {
+      "order": 60,
+      "two_part": [
+        1,
+        155,
+        703,
+        857
+      ],
+      "case": "fixed_11_reflection"
+    },
+    {
+      "order": 60,
+      "two_part": [
+        1,
+        265,
+        463,
+        727
+      ],
+      "case": "half13"
+    },
+    {
+      "order": 60,
+      "two_part": [
+        1,
+        287,
+        571,
+        857
+      ],
+      "case": "half13"
+    },
+    {
+      "order": 60,
+      "two_part": [
+        1,
+        395,
+        593,
+        727
+      ],
+      "case": "half13"
+    },
+    {
+      "order": 60,
+      "two_part": [
+        1,
+        551,
+        727,
+        749
+      ],
+      "case": "half13"
+    },
+    {
+      "order": 60,
+      "two_part": [
+        1,
+        571,
+        703,
+        727
+      ],
+      "case": "fixed_11_reflection"
+    },
+    {
+      "order": 40,
+      "two_part": [
+        1,
+        109,
+        131,
+        307,
+        551,
+        727,
+        749,
+        857
+      ],
+      "case": "fixed_11_reflection"
+    },
+    {
+      "order": 120,
+      "two_part": [
+        1,
+        109,
+        131,
+        307,
+        551,
+        727,
+        749,
+        857
+      ],
+      "case": "fixed_11_reflection"
+    },
+    {
+      "order": 40,
+      "two_part": [
+        1,
+        109,
+        155,
+        287,
+        307,
+        395,
+        593,
+        727
+      ],
+      "case": "quarter13"
+    },
+    {
+      "order": 120,
+      "two_part": [
+        1,
+        109,
+        155,
+        287,
+        307,
+        395,
+        593,
+        727
+      ],
+      "case": "half13"
+    },
+    {
+      "order": 40,
+      "two_part": [
+        1,
+        109,
+        265,
+        307,
+        463,
+        571,
+        703,
+        727
+      ],
+      "case": "fixed_11_reflection"
+    },
+    {
+      "order": 120,
+      "two_part": [
+        1,
+        109,
+        265,
+        307,
+        463,
+        571,
+        703,
+        727
+      ],
+      "case": "fixed_11_reflection"
+    },
+    {
+      "order": 40,
+      "two_part": [
+        1,
+        131,
+        155,
+        287,
+        571,
+        703,
+        727,
+        857
+      ],
+      "case": "fixed_11_reflection"
+    },
+    {
+      "order": 120,
+      "two_part": [
+        1,
+        131,
+        155,
+        287,
+        571,
+        703,
+        727,
+        857
+      ],
+      "case": "fixed_11_reflection"
+    },
+    {
+      "order": 40,
+      "two_part": [
+        1,
+        131,
+        265,
+        395,
+        463,
+        593,
+        727,
+        857
+      ],
+      "case": "fixed_11_reflection"
+    },
+    {
+      "order": 120,
+      "two_part": [
+        1,
+        131,
+        265,
+        395,
+        463,
+        593,
+        727,
+        857
+      ],
+      "case": "fixed_11_reflection"
+    },
+    {
+      "order": 40,
+      "two_part": [
+        1,
+        155,
+        265,
+        287,
+        463,
+        551,
+        727,
+        749
+      ],
+      "case": "quarter13"
+    },
+    {
+      "order": 120,
+      "two_part": [
+        1,
+        155,
+        265,
+        287,
+        463,
+        551,
+        727,
+        749
+      ],
+      "case": "half13"
+    },
+    {
+      "order": 40,
+      "two_part": [
+        1,
+        395,
+        551,
+        571,
+        593,
+        703,
+        727,
+        749
+      ],
+      "case": "fixed_11_reflection"
+    },
+    {
+      "order": 120,
+      "two_part": [
+        1,
+        395,
+        551,
+        571,
+        593,
+        703,
+        727,
+        749
+      ],
+      "case": "fixed_11_reflection"
+    },
+    {
+      "order": 48,
+      "two_part": [
+        1,
+        109,
+        131,
+        155,
+        265,
+        287,
+        307,
+        395,
+        463,
+        551,
+        571,
+        593,
+        703,
+        727,
+        749,
+        857
+      ],
+      "case": "pure13_order12"
+    },
+    {
+      "order": 80,
+      "two_part": [
+        1,
+        109,
+        131,
+        155,
+        265,
+        287,
+        307,
+        395,
+        463,
+        551,
+        571,
+        593,
+        703,
+        727,
+        749,
+        857
+      ],
+      "case": "fixed_11_reflection"
+    },
+    {
+      "order": 240,
+      "two_part": [
+        1,
+        109,
+        131,
+        155,
+        265,
+        287,
+        307,
+        395,
+        463,
+        551,
+        571,
+        593,
+        703,
+        727,
+        749,
+        857
+      ],
+      "case": "fixed_11_reflection"
+    }
+  ]
+}

@@ -1,0 +1,199 @@
+{
+  "source_sha256": {
+    "twin_glue.py": "a9c87ab5e1ad008e82f2869101713d4854cf3813a3df51ce7a4e0d4bb6fa182c",
+    "twin_completion.py": "a17f2587ad8d01787814b5dce3ed1ec6d75c9ef2a7f04ea45717a98ec144714a",
+    "reflection_pair.py": "9493aa8761cd22c788d9f5b27135ee774e677c54ad0ebcba9a6956e3333890b1",
+    "colour_lift.py": "e85606edb70787a568faa30392f88c8b47b18ac07dfca5decdec99aaa02d02f7",
+    "moment_orbits.py": "896eccbd86e27c8f6a375b8c75c4a7fa67838c7c5b30cba0328adca5be05d118"
+  },
+  "exhaustive_n21": {
+    "normalized_fronts": 1024,
+    "successful": 6,
+    "ambiguous_without_front": 4
+  },
+  "known_inputs": [
+    {
+      "q": 41,
+      "n": 21,
+      "p": 7,
+      "H": 3,
+      "from_A_alone": true,
+      "auxiliary_prime": 88327,
+      "local_extraction": {
+        "1": {
+          "local_sign_trials": 1,
+          "first_coordinate_survivors": 1
+        },
+        "3": {
+          "local_sign_trials": 1,
+          "first_coordinate_survivors": 1
+        },
+        "7": {
+          "local_sign_trials": 4,
+          "first_coordinate_survivors": 1
+        },
+        "21": {
+          "local_sign_trials": 1,
+          "first_coordinate_survivors": 1
+        }
+      },
+      "pair_signs": {
+        "1": 1,
+        "3": -1
+      },
+      "slice_signs": {
+        "1": 1,
+        "3": 1
+      },
+      "nonzero_positions": {
+        "3": 1
+      },
+      "gram_pairs": 3486,
+      "all_local_sign_vectors": 16
+    },
+    {
+      "q": 101,
+      "n": 51,
+      "p": 17,
+      "H": 5,
+      "from_A_alone": true,
+      "auxiliary_prime": 521119,
+      "local_extraction": {
+        "1": {
+          "local_sign_trials": 1,
+          "first_coordinate_survivors": 1
+        },
+        "3": {
+          "local_sign_trials": 1,
+          "first_coordinate_survivors": 1
+        },
+        "17": {
+          "local_sign_trials": 55,
+          "first_coordinate_survivors": 1
+        },
+        "51": {
+          "local_sign_trials": 15465,
+          "first_coordinate_survivors": 23
+        }
+      },
+      "pair_signs": {
+        "1": 1,
+        "3": -1
+      },
+      "slice_signs": {
+        "1": 1,
+        "3": 1
+      },
+      "nonzero_positions": {
+        "3": 2
+      },
+      "gram_pairs": 20706,
+      "all_local_sign_vectors": 16
+    },
+    {
+      "q": 109,
+      "n": 55,
+      "p": 11,
+      "H": 3,
+      "from_A_alone": true,
+      "auxiliary_prime": 605551,
+      "local_extraction": {
+        "1": {
+          "local_sign_trials": 1,
+          "first_coordinate_survivors": 1
+        },
+        "5": {
+          "local_sign_trials": 2,
+          "first_coordinate_survivors": 1
+        },
+        "11": {
+          "local_sign_trials": 12,
+          "first_coordinate_survivors": 1
+        },
+        "55": {
+          "local_sign_trials": 521290,
+          "first_coordinate_survivors": 752
+        }
+      },
+      "pair_signs": {
+        "1": -1,
+        "5": 1
+      },
+      "slice_signs": {
+        "1": 1,
+        "5": -1
+      },
+      "nonzero_positions": {
+        "5": 1
+      },
+      "gram_pairs": 24090,
+      "all_local_sign_vectors": 16
+    },
+    {
+      "q": 521,
+      "n": 261,
+      "p": 29,
+      "H": 5,
+      "from_A_alone": false,
+      "pair_signs": {
+        "1": 1,
+        "3": 1,
+        "9": 1
+      },
+      "slice_signs": {
+        "1": 1,
+        "3": 1,
+        "9": 1
+      },
+      "nonzero_positions": {
+        "3": 1,
+        "9": 1
+      },
+      "all_local_sign_vectors": 64
+    },
+    {
+      "q": 761,
+      "n": 381,
+      "p": 127,
+      "H": 19,
+      "from_A_alone": false,
+      "pair_signs": {
+        "1": 1,
+        "3": 1
+      },
+      "slice_signs": {
+        "1": 1,
+        "3": 1
+      },
+      "nonzero_positions": {
+        "3": 1
+      },
+      "all_local_sign_vectors": 16
+    },
+    {
+      "q": 929,
+      "n": 465,
+      "p": 31,
+      "H": 18,
+      "from_A_alone": false,
+      "pair_signs": {
+        "1": 1,
+        "3": 1,
+        "5": 1,
+        "15": 1
+      },
+      "slice_signs": {
+        "1": 1,
+        "3": 1,
+        "5": 1,
+        "15": 1
+      },
+      "nonzero_positions": {
+        "3": 1,
+        "5": 1,
+        "15": 1
+      },
+      "all_local_sign_vectors": 256
+    }
+  ]
+}

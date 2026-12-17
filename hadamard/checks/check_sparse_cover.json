@@ -1,0 +1,121 @@
+{
+  "source_sha256": "7d2b548278c2e10940f776fb2667b08eac19bf742dd9e3e30fcc612545c3527c",
+  "cases": [
+    {
+      "lengths": [
+        3
+      ],
+      "full_cubes": true,
+      "size": 1920,
+      "targets": 14,
+      "masks": 299,
+      "covered": 1373,
+      "chosen_masks": 292,
+      "nontrivial_same_label": [
+        0
+      ],
+      "proportional_incompatible": [
+        0
+      ],
+      "fiber_tests": 593,
+      "ordered_pairs_by_common_q": [
+        [
+          1,
+          88759
+        ],
+        [
+          2,
+          642
+        ]
+      ],
+      "reverse_edges": 1946,
+      "cost": "152",
+      "second_numerator": 3191253888,
+      "second": "8310557/18432000",
+      "second_bound": "1373/320",
+      "coverage_cube": "2588282117/7077888000",
+      "coverage_bound": "5054/5"
+    },
+    {
+      "lengths": [
+        5
+      ],
+      "full_cubes": true,
+      "size": 261120,
+      "targets": 12,
+      "masks": 211,
+      "covered": 611,
+      "chosen_masks": 202,
+      "nontrivial_same_label": [
+        0
+      ],
+      "proportional_incompatible": [
+        120
+      ],
+      "fiber_tests": 421,
+      "ordered_pairs_by_common_q": [
+        [
+          1,
+          44311
+        ],
+        [
+          4,
+          210
+        ]
+      ],
+      "reverse_edges": 612,
+      "cost": "107/2",
+      "second_numerator": 96717004800,
+      "second": "157417/28978053120",
+      "second_bound": "611/43520",
+      "coverage_cube": "228099131/17804115836928000",
+      "coverage_bound": "34347/43520"
+    },
+    {
+      "lengths": [
+        3,
+        5
+      ],
+      "full_cubes": false,
+      "size": 1958400,
+      "targets": 137,
+      "masks": 20,
+      "covered": 621,
+      "chosen_masks": 20,
+      "nontrivial_same_label": [
+        0,
+        2
+      ],
+      "proportional_incompatible": [
+        0,
+        2
+      ],
+      "fiber_tests": 63,
+      "ordered_pairs_by_common_q": [
+        [
+          1,
+          247
+        ],
+        [
+          2,
+          57
+        ],
+        [
+          4,
+          78
+        ],
+        [
+          8,
+          18
+        ]
+      ],
+      "reverse_edges": 621,
+      "cost": "5",
+      "second_numerator": 1067499393536,
+      "second": "2084959753/14670139392000000",
+      "second_bound": "621/54400",
+      "coverage_cube": "328509/10303307776000000",
+      "coverage_bound": "137/2176"
+    }
+  ]
+}

@@ -1,0 +1,189 @@
+{
+  "sources": {
+    "seven860.py": "8bbb8fce429af78a572b1a22c3fcb8318be872b11b2e4e840253e9f17d1bf287",
+    "border860.py": "80ca71d4522b1ab0c8f67f75a8c92bc33b38611c420c82a811d07e9856a651bf",
+    "joint860.py": "28e6423b81408a05c5dd61af2231e129e49c14962f57a7773c4c986b2b02211d"
+  },
+  "cases": [
+    {
+      "sums": [
+        2,
+        6,
+        36,
+        46
+      ],
+      "signatures": [
+        905,
+        476,
+        1,
+        126
+      ],
+      "key_matches": 0,
+      "combinations": 0
+    },
+    {
+      "sums": [
+        4,
+        6,
+        6,
+        58
+      ],
+      "signatures": [
+        269,
+        476,
+        476,
+        905
+      ],
+      "key_matches": 263866,
+      "combinations": 1576030
+    },
+    {
+      "sums": [
+        4,
+        14,
+        18,
+        54
+      ],
+      "signatures": [
+        269,
+        15,
+        1,
+        905
+      ],
+      "key_matches": 0,
+      "combinations": 0
+    },
+    {
+      "sums": [
+        6,
+        6,
+        38,
+        44
+      ],
+      "signatures": [
+        476,
+        476,
+        1,
+        24
+      ],
+      "key_matches": 0,
+      "combinations": 0
+    },
+    {
+      "sums": [
+        6,
+        10,
+        20,
+        54
+      ],
+      "signatures": [
+        476,
+        126,
+        1,
+        905
+      ],
+      "key_matches": 0,
+      "combinations": 0
+    },
+    {
+      "sums": [
+        10,
+        12,
+        38,
+        42
+      ],
+      "signatures": [
+        126,
+        24,
+        1,
+        15
+      ],
+      "key_matches": 0,
+      "combinations": 0
+    },
+    {
+      "sums": [
+        10,
+        18,
+        18,
+        52
+      ],
+      "signatures": [
+        126,
+        1,
+        1,
+        269
+      ],
+      "key_matches": 0,
+      "combinations": 0
+    },
+    {
+      "sums": [
+        12,
+        14,
+        14,
+        54
+      ],
+      "signatures": [
+        24,
+        15,
+        15,
+        905
+      ],
+      "key_matches": 0,
+      "combinations": 0
+    },
+    {
+      "sums": [
+        14,
+        14,
+        36,
+        42
+      ],
+      "signatures": [
+        15,
+        15,
+        1,
+        15
+      ],
+      "key_matches": 0,
+      "combinations": 0
+    }
+  ],
+  "correction_sums": [
+    [
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      1,
+      1,
+      1,
+      1
+    ]
+  ],
+  "energies": [
+    [
+      14,
+      4
+    ],
+    [
+      16,
+      -10
+    ]
+  ]
+}

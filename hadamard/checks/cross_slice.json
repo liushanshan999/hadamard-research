@@ -1,0 +1,140 @@
+{
+  "source_sha256": "7483aa82dcbb1be4102a4be211c17d71403933b90df3893dbd264a626948a123",
+  "cases": [
+    {
+      "n": 3,
+      "source": [
+        1,
+        1,
+        1,
+        3
+      ],
+      "target": [
+        -3,
+        1,
+        -1,
+        -1
+      ],
+      "centres": 27,
+      "representatives": 27,
+      "targets": 27,
+      "profiles": 4,
+      "moments": [
+        {
+          "k": 0,
+          "coefficients": 1,
+          "nonzero": 1,
+          "special_terms": 2,
+          "total": 27,
+          "sha256": "b0d939fe538f1949286b919bd2f533ff3e2eb9d4d3e315fd5649a6cfe63cf946"
+        },
+        {
+          "k": 1,
+          "coefficients": 4,
+          "nonzero": 4,
+          "special_terms": 16,
+          "total": 729,
+          "sha256": "8386a9d0a04b46d5d8c2d60d26fa433745ada3d30417a42c4dfcbe1a17e01328"
+        },
+        {
+          "k": 2,
+          "coefficients": 16,
+          "nonzero": 16,
+          "special_terms": 128,
+          "total": 19683,
+          "sha256": "85b001420af64bb816b6e7e929278fca6f2c100804b2ad4ea85b5dbbd244e6a9"
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "source": [
+        1,
+        -1,
+        3,
+        3
+      ],
+      "target": [
+        3,
+        -3,
+        -1,
+        1
+      ],
+      "centres": 1250,
+      "representatives": 2,
+      "targets": 1250,
+      "profiles": 16,
+      "moments": [
+        {
+          "k": 0,
+          "coefficients": 1,
+          "nonzero": 1,
+          "special_terms": 2,
+          "total": 1250,
+          "sha256": "a391e7232e67578f876fe844eb4e7b6ca81b250249db25163d224102041dd3b6"
+        },
+        {
+          "k": 1,
+          "coefficients": 16,
+          "nonzero": 16,
+          "special_terms": 64,
+          "total": 1562500,
+          "sha256": "8d81e8e4f59a200bb35a7ccc59f70d9e61ea065adfd079f38e9f6f93778ab7c8"
+        },
+        {
+          "k": 2,
+          "coefficients": 256,
+          "nonzero": 256,
+          "special_terms": 2048,
+          "total": 1953125000,
+          "sha256": "04198653cf7b1f68d05f41053b6d3bab90b715af5a815787cc907fcdd5dda277"
+        }
+      ]
+    },
+    {
+      "n": 7,
+      "source": [
+        1,
+        1,
+        1,
+        5
+      ],
+      "target": [
+        1,
+        3,
+        -3,
+        -3
+      ],
+      "centres": 76832,
+      "representatives": 32,
+      "targets": 79233,
+      "profiles": 72,
+      "moments": [
+        {
+          "k": 0,
+          "coefficients": 1,
+          "nonzero": 1,
+          "special_terms": 2,
+          "total": 76832,
+          "sha256": "99d1481b6a20c08c409f8c973c1b6448ec69c32fa8f225b187df4949cff9178e"
+        },
+        {
+          "k": 1,
+          "coefficients": 72,
+          "nonzero": 72,
+          "special_terms": 288,
+          "total": 6087629856,
+          "sha256": "76c17e633c22d776a879a818eca2f0154dea5f98acd4f7e9d06a1b7cfa368df2"
+        },
+        {
+          "k": 2,
+          "coefficients": 5184,
+          "nonzero": 5184,
+          "special_terms": 41472,
+          "total": 482341176380448,
+          "sha256": "b7baa260df39db486937c2f0cbb1d3f6160bb09cc3951ba8fe9893dc7cfb29b8"
+        }
+      ]
+    }
+  ]
+}

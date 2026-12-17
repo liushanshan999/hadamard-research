@@ -1,0 +1,480 @@
+{
+  "source_sha256": {
+    "prime_fibers.py": "c65114c056af98da48dce160f1d16b26f51698d7e17c47d5ed5254dd5512c180",
+    "prime_rigidity.py": "6f8e974c2022726822d4534f84570ed32d0aa9101249dbee032e348717df00aa",
+    "twin_completion.py": "a17f2587ad8d01787814b5dce3ed1ec6d75c9ef2a7f04ea45717a98ec144714a",
+    "reflection_pair.py": "9493aa8761cd22c788d9f5b27135ee774e677c54ad0ebcba9a6956e3333890b1",
+    "colour_lift.py": "e85606edb70787a568faa30392f88c8b47b18ac07dfca5decdec99aaa02d02f7",
+    "moment_orbits.py": "896eccbd86e27c8f6a375b8c75c4a7fa67838c7c5b30cba0328adca5be05d118"
+  },
+  "complete_tables": [
+    {
+      "p": 3,
+      "a": 2,
+      "n": 9,
+      "directions": 8,
+      "distinct_squares": 8,
+      "fiber_sizes": [
+        [
+          1,
+          8
+        ]
+      ]
+    },
+    {
+      "p": 5,
+      "a": 2,
+      "n": 25,
+      "directions": 2048,
+      "distinct_squares": 2046,
+      "fiber_sizes": [
+        [
+          1,
+          2044
+        ],
+        [
+          2,
+          2
+        ]
+      ]
+    },
+    {
+      "p": 3,
+      "a": 3,
+      "n": 27,
+      "directions": 4096,
+      "distinct_squares": 4093,
+      "fiber_sizes": [
+        [
+          1,
+          4090
+        ],
+        [
+          2,
+          3
+        ]
+      ]
+    }
+  ],
+  "samples": {
+    "seed": 863,
+    "count": 64
+  },
+  "examples": [
+    {
+      "n": 27,
+      "p": 3,
+      "a": 3,
+      "kind": "extremal",
+      "root_sha256": "409f565b0f48162d6b4a2770d422551d3222d18306da6388faf9245b5f64fbc9",
+      "components": [
+        [
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "central_sums": [
+        0,
+        -2
+      ],
+      "variation_edges": [
+        [
+          2,
+          3
+        ]
+      ],
+      "count": 2
+    },
+    {
+      "n": 81,
+      "p": 3,
+      "a": 4,
+      "kind": "extremal",
+      "root_sha256": "d86efef99687b9a9b06bc233a9329200ed727d88be8f65b7bb13aac2a94d0f7b",
+      "components": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "central_sums": [
+        -18,
+        0,
+        -2
+      ],
+      "variation_edges": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "count": 2
+    },
+    {
+      "n": 243,
+      "p": 3,
+      "a": 5,
+      "kind": "extremal",
+      "root_sha256": "09e369bc47238173ddbeeb33cf4c6c6df1fab0983637894b99478b3fe47b3dec",
+      "components": [
+        [
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "central_sums": [
+        0,
+        -18,
+        0,
+        -2
+      ],
+      "variation_edges": [
+        [
+          2,
+          3
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "count": 4
+    },
+    {
+      "n": 729,
+      "p": 3,
+      "a": 6,
+      "kind": "extremal",
+      "root_sha256": "5f5ec0664b08da93caefddc7504299e8e42246d5c88614680c4dc24f038a8283",
+      "components": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          5,
+          6
+        ]
+      ],
+      "central_sums": [
+        -162,
+        0,
+        -18,
+        0,
+        -2
+      ],
+      "variation_edges": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          5,
+          6
+        ]
+      ],
+      "count": 4
+    },
+    {
+      "n": 125,
+      "p": 5,
+      "a": 3,
+      "kind": "extremal",
+      "root_sha256": "705e799d9986a3dfbecd16978c5d2dade971cfc28c39ad010fb19565353b98ec",
+      "components": [
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ]
+      ],
+      "central_sums": [
+        0,
+        0
+      ],
+      "variation_edges": [],
+      "count": 4
+    },
+    {
+      "n": 625,
+      "p": 5,
+      "a": 4,
+      "kind": "extremal",
+      "root_sha256": "32f2c91c76fa7b462ae20eb682ec0bed583d20f09b82d8f8d5f781b926c8dc42",
+      "components": [
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ]
+      ],
+      "central_sums": [
+        0,
+        0,
+        0
+      ],
+      "variation_edges": [],
+      "count": 8
+    },
+    {
+      "n": 343,
+      "p": 7,
+      "a": 3,
+      "kind": "extremal",
+      "root_sha256": "b2af4563255fe497b1d00e1ac2fe89c71a8a9415b8434c56f28217bacf2f4ced",
+      "components": [
+        [
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "central_sums": [
+        0,
+        -2
+      ],
+      "variation_edges": [
+        [
+          2,
+          3
+        ]
+      ],
+      "count": 2
+    },
+    {
+      "n": 125,
+      "p": 5,
+      "a": 3,
+      "kind": "nonadjacent",
+      "root_sha256": "b76e7cb8b46eb5b553a803d2bee075a787049d7bea40e18e49309d962f232ed4",
+      "components": [
+        [
+          1,
+          3
+        ],
+        [
+          2
+        ]
+      ],
+      "central_sums": [
+        0,
+        0
+      ],
+      "variation_edges": [
+        [
+          1,
+          3
+        ]
+      ],
+      "count": 2
+    },
+    {
+      "n": 25,
+      "p": 5,
+      "a": 2,
+      "kind": "classical",
+      "root_sha256": "0c186706e5154c6dc98758017afb7bed2ea2db05ea7ba3c1f1dfa804408ab556",
+      "components": [
+        [
+          1,
+          2
+        ]
+      ],
+      "central_sums": [
+        0
+      ],
+      "variation_edges": [
+        [
+          1,
+          2
+        ]
+      ],
+      "count": 1
+    },
+    {
+      "n": 27,
+      "p": 3,
+      "a": 3,
+      "kind": "classical",
+      "root_sha256": "302c7ca18a3470da25d0c81b081f8c7a897f154b480b6b7b0ab12c55621f0370",
+      "components": [
+        [
+          1,
+          2,
+          3
+        ]
+      ],
+      "central_sums": [
+        4,
+        2
+      ],
+      "variation_edges": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "count": 1
+    },
+    {
+      "n": 2187,
+      "p": 3,
+      "a": 7,
+      "kind": "classical",
+      "root_sha256": "2f1112c813682314a5e476a0234a28f4c3553aec12d08264dd6da6f231908fac",
+      "components": [
+        [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      ],
+      "central_sums": [
+        36,
+        34,
+        24,
+        -2,
+        4,
+        2
+      ],
+      "variation_edges": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          3,
+          7
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          6,
+          7
+        ]
+      ],
+      "count": 1
+    }
+  ]
+}

@@ -1,0 +1,590 @@
+{
+  "source": "84eb1e07438d278bc63436581e66fa6b3d3bb656ba57bac278e4a0ddcc63b4c9",
+  "dependency": "f3237f47eacb3306a91ce07869b2ded5e6d099370e56ddd240053695cae9a6f7",
+  "short": [
+    [
+      4,
+      13,
+      2,
+      8,
+      -5,
+      12
+    ],
+    [
+      5,
+      6,
+      6,
+      -1,
+      5,
+      8
+    ],
+    [
+      8,
+      11,
+      4,
+      1,
+      13,
+      24
+    ],
+    [
+      12,
+      14,
+      2,
+      -7,
+      -3,
+      8
+    ]
+  ],
+  "types": [
+    {
+      "row": [
+        2,
+        3,
+        3,
+        3
+      ],
+      "normalized": 64,
+      "checks": [
+        {
+          "transpose": false,
+          "pair": [
+            0,
+            1
+          ],
+          "admissible": 353,
+          "coefficients": [
+            9,
+            0,
+            -18,
+            0,
+            9,
+            0,
+            -18,
+            0,
+            0,
+            0
+          ],
+          "trace": 18,
+          "upper": 6
+        },
+        {
+          "transpose": false,
+          "pair": [
+            0,
+            2
+          ],
+          "admissible": 353,
+          "coefficients": [
+            9,
+            0,
+            0,
+            -18,
+            0,
+            -18,
+            0,
+            9,
+            0,
+            0
+          ],
+          "trace": 18,
+          "upper": 6
+        },
+        {
+          "transpose": false,
+          "pair": [
+            0,
+            3
+          ],
+          "admissible": 353,
+          "coefficients": [
+            9,
+            -18,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            -18,
+            9
+          ],
+          "trace": 18,
+          "upper": 6
+        },
+        {
+          "transpose": false,
+          "pair": [
+            1,
+            2
+          ],
+          "admissible": 353,
+          "coefficients": [
+            0,
+            18,
+            0,
+            0,
+            9,
+            0,
+            0,
+            9,
+            18,
+            0
+          ],
+          "trace": 18,
+          "upper": 6
+        },
+        {
+          "transpose": false,
+          "pair": [
+            1,
+            3
+          ],
+          "admissible": 353,
+          "coefficients": [
+            0,
+            0,
+            0,
+            18,
+            9,
+            18,
+            0,
+            0,
+            0,
+            9
+          ],
+          "trace": 18,
+          "upper": 6
+        },
+        {
+          "transpose": false,
+          "pair": [
+            2,
+            3
+          ],
+          "admissible": 353,
+          "coefficients": [
+            0,
+            0,
+            18,
+            0,
+            0,
+            0,
+            18,
+            9,
+            0,
+            9
+          ],
+          "trace": 18,
+          "upper": 6
+        },
+        {
+          "transpose": true,
+          "pair": [
+            0,
+            1
+          ],
+          "admissible": 353,
+          "coefficients": [
+            9,
+            0,
+            0,
+            -18,
+            9,
+            -18,
+            0,
+            0,
+            0,
+            0
+          ],
+          "trace": 18,
+          "upper": 6
+        },
+        {
+          "transpose": true,
+          "pair": [
+            0,
+            2
+          ],
+          "admissible": 353,
+          "coefficients": [
+            9,
+            -18,
+            0,
+            0,
+            0,
+            0,
+            0,
+            9,
+            -18,
+            0
+          ],
+          "trace": 18,
+          "upper": 6
+        },
+        {
+          "transpose": true,
+          "pair": [
+            0,
+            3
+          ],
+          "admissible": 353,
+          "coefficients": [
+            9,
+            0,
+            -18,
+            0,
+            0,
+            0,
+            -18,
+            0,
+            0,
+            9
+          ],
+          "trace": 18,
+          "upper": 6
+        },
+        {
+          "transpose": true,
+          "pair": [
+            1,
+            2
+          ],
+          "admissible": 353,
+          "coefficients": [
+            0,
+            0,
+            18,
+            0,
+            9,
+            0,
+            18,
+            9,
+            0,
+            0
+          ],
+          "trace": 18,
+          "upper": 6
+        },
+        {
+          "transpose": true,
+          "pair": [
+            1,
+            3
+          ],
+          "admissible": 353,
+          "coefficients": [
+            0,
+            18,
+            0,
+            0,
+            9,
+            0,
+            0,
+            0,
+            18,
+            9
+          ],
+          "trace": 18,
+          "upper": 6
+        },
+        {
+          "transpose": true,
+          "pair": [
+            2,
+            3
+          ],
+          "admissible": 353,
+          "coefficients": [
+            0,
+            0,
+            0,
+            18,
+            0,
+            18,
+            0,
+            9,
+            0,
+            9
+          ],
+          "trace": 18,
+          "upper": 6
+        }
+      ]
+    },
+    {
+      "row": [
+        2,
+        1,
+        1,
+        5
+      ],
+      "normalized": 192,
+      "checks": [
+        {
+          "transpose": false,
+          "pair": [
+            0,
+            1
+          ],
+          "admissible": 281,
+          "coefficients": [
+            12,
+            0,
+            -24,
+            -8,
+            12,
+            8,
+            -24,
+            -8,
+            0,
+            -8
+          ],
+          "trace": 8,
+          "upper": 2
+        },
+        {
+          "transpose": false,
+          "pair": [
+            0,
+            2
+          ],
+          "admissible": 281,
+          "coefficients": [
+            12,
+            -10,
+            2,
+            -26,
+            -7,
+            -28,
+            -2,
+            15,
+            8,
+            -11
+          ],
+          "trace": 9,
+          "upper": 3
+        },
+        {
+          "transpose": false,
+          "pair": [
+            0,
+            3
+          ],
+          "admissible": 249,
+          "coefficients": [
+            -8,
+            -16,
+            -16,
+            0,
+            16,
+            0,
+            16,
+            16,
+            -16,
+            -8
+          ],
+          "trace": 16,
+          "upper": 5
+        },
+        {
+          "transpose": false,
+          "pair": [
+            1,
+            2
+          ],
+          "admissible": 249,
+          "coefficients": [
+            16,
+            16,
+            16,
+            0,
+            -8,
+            0,
+            -16,
+            -8,
+            16,
+            16
+          ],
+          "trace": 16,
+          "upper": 5
+        },
+        {
+          "transpose": false,
+          "pair": [
+            1,
+            3
+          ],
+          "admissible": 281,
+          "coefficients": [
+            -11,
+            8,
+            2,
+            26,
+            15,
+            28,
+            -2,
+            -7,
+            -10,
+            12
+          ],
+          "trace": 9,
+          "upper": 3
+        },
+        {
+          "transpose": false,
+          "pair": [
+            2,
+            3
+          ],
+          "admissible": 281,
+          "coefficients": [
+            -8,
+            0,
+            24,
+            8,
+            -8,
+            -8,
+            24,
+            12,
+            0,
+            12
+          ],
+          "trace": 8,
+          "upper": 2
+        },
+        {
+          "transpose": true,
+          "pair": [
+            0,
+            1
+          ],
+          "admissible": 281,
+          "coefficients": [
+            12,
+            2,
+            -10,
+            -26,
+            15,
+            -28,
+            8,
+            -7,
+            -2,
+            -11
+          ],
+          "trace": 9,
+          "upper": 3
+        },
+        {
+          "transpose": true,
+          "pair": [
+            0,
+            2
+          ],
+          "admissible": 281,
+          "coefficients": [
+            12,
+            -24,
+            0,
+            -8,
+            -8,
+            8,
+            0,
+            12,
+            -24,
+            -8
+          ],
+          "trace": 8,
+          "upper": 2
+        },
+        {
+          "transpose": true,
+          "pair": [
+            0,
+            3
+          ],
+          "admissible": 249,
+          "coefficients": [
+            -8,
+            -16,
+            -16,
+            0,
+            16,
+            0,
+            -16,
+            16,
+            16,
+            -8
+          ],
+          "trace": 16,
+          "upper": 5
+        },
+        {
+          "transpose": true,
+          "pair": [
+            1,
+            2
+          ],
+          "admissible": 249,
+          "coefficients": [
+            16,
+            16,
+            16,
+            0,
+            -8,
+            0,
+            16,
+            -8,
+            -16,
+            16
+          ],
+          "trace": 16,
+          "upper": 5
+        },
+        {
+          "transpose": true,
+          "pair": [
+            1,
+            3
+          ],
+          "admissible": 281,
+          "coefficients": [
+            -8,
+            24,
+            0,
+            8,
+            12,
+            -8,
+            0,
+            -8,
+            24,
+            12
+          ],
+          "trace": 8,
+          "upper": 2
+        },
+        {
+          "transpose": true,
+          "pair": [
+            2,
+            3
+          ],
+          "admissible": 281,
+          "coefficients": [
+            -11,
+            2,
+            8,
+            26,
+            -7,
+            28,
+            -10,
+            15,
+            -2,
+            12
+          ],
+          "trace": 9,
+          "upper": 3
+        }
+      ]
+    }
+  ]
+}

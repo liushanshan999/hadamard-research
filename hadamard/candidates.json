@@ -1,0 +1,145 @@
+[
+  {
+    "title": "Hadamard 猜想",
+    "domain": "mathematics",
+    "question": "每个正四倍数 n 是否都有 n 条长度 n 的两两正交实符号行？",
+    "sources": [
+      {"kind":"paper","url":"https://arxiv.org/abs/2612.12372","claim":"Young 的指定列数部分矩阵，缺行 O(n^(3/4))。","checkedAt":"2026-12-15"},
+      {"kind":"repo","url":"https://github.com/jeff-kline/partial-hadamard-two-thirds/blob/e7fc2565baf79fc827ea74ef0087ca597c012736/paper/main.tex","claim":"定理 1 与末节已给出 2/3 指数和慢变因子。","checkedAt":"2026-12-15"}
+    ],
+    "knownBoundary": "本地缺行估计与 Kline 同量级，按复现处理。指定构造极大，不代表同阶没有方阵。",
+    "proposedContribution": "寻找覆盖每个正四倍数的构造，最终达到 R(n)=n；检验四函数的全平移条件及带边框拼装。",
+    "scores":{"significance":5,"tractability":1,"formalizability":2,"noveltyEvidence":4},
+    "status":"solving","confidence":"尚无完整证明路线",
+    "blocker":"自对偶码的奇长度判据尚无一般构造。两个正则实例均为具体平方参数。固定八类与固定二次幂周期分类覆盖稀疏。",
+    "evidence":["notes/regular213.md","notes/regular355.md","notes/period.md","checks/regular213.txt","checks/regular355.txt","checks/regular355.py","checks/check213.py","checks/regular213.json","checks/regular355.json","lean/Regular.lean","lean/Lift.lean","lean/Period.lean","checks/period.py","checks/period.json","notes/general-tail.md","checks/general_tail.py","checks/general_tail.json","lean/GeneralTail.lean","notes/deficit.md","literature/README.md","notes/packet-review.md","notes/bound-review.md","notes/quarters.md","notes/ledger.md","notes/parity.md","notes/split.md","notes/frequency.md","notes/tail.md","checks/quarters.json","checks/ledger.json","checks/overlay.json","checks/parity.json","checks/frequency.py","checks/frequency.json","checks/mixed_tail.py","checks/mixed_tail.json","lean/QuarterParity.lean","lean/ShiftBounds.lean","lean/Frequency.lean","lean/Tail.lean","checks/lean.json"]
+  },
+  {
+    "title":"四循环互补的局部距离、稀疏覆盖与不交球",
+    "domain":"mathematics",
+    "question":"固定允许的四行和后，能否在无穷多个已有整数解的长度上证明：指数多个互不相交的线性半径球，每球在每一允许行和层有指数多个模 8 组，整个球却没有整数解？",
+    "sources":[
+      {"kind":"paper","url":"https://arxiv.org/abs/0708.0053","claim":"已有周期互补序列定义。","checkedAt":"2026-12-17"},
+      {"kind":"paper","url":"https://arxiv.org/pdf/2207.08030v3#page=13","claim":"Karam 命题 4.1 给出不交秩与最小对角扰动秩的比较。","checkedAt":"2026-12-17"},
+      {"kind":"paper","url":"https://arxiv.org/pdf/1002.2208v1#page=12","claim":"Gowers 和 Wolf 引理 3.1 给出二次相位偏差界。","checkedAt":"2026-12-17"},
+      {"kind":"paper","url":"https://arxiv.org/pdf/2610.27175v3","claim":"2026-12-13 第三版引言及表 5 记录 3452 阶的文献状态。","checkedAt":"2026-12-17"}
+    ],
+    "knownBoundary":"四序列对象、经典 Turyn 正例、谱非负、周期压缩、二次相位和图独立集下界均为既有工具。不是新阶数构造。",
+    "proposedContribution":"从匹配标签和见证分配推出 p^3≤6^L β W²。所有充分大奇长度中，任一允许行和层可取至少 2^(3.116n) 个互不相交的半径 floor(0.0177·4n) 球，没有整数解。若 h*/log n→∞，每球每个目标层还可要求至少 2^(0.013n) 个其他模 8 组。长度 863 的单独估计给出至少 2^2683 个不交的 61 位球，每球有至少 100 个其他模 8 组、不同层的双筛选邻居，无同层邻居和整数解。",
+    "scores":{"significance":4,"tractability":4,"formalizability":3,"noveltyEvidence":2},
+    "status":"delivered",
+    "confidence":"有完整本地手证和有限分数证书。直接整数相关与 Walsh 反演、两套 863 核验、715 和 867 已知方阵全行对交叉检查。Lean 已由标签质量、双命中和反向计边前提推出三次界。",
+    "blocker":"渐近估计、局部有限域分解到具体概率前提、有限矩计算及不交球合并没有端到端形式化。首创性和外部审稿未确认。对 3452 阶没有构造或非存在性结论。",
+    "evidence":[
+      "notes/packing.md","checks/packing.py","checks/packing.json","checks/check_packing.py","checks/check_packing.json",
+      "notes/sparse-cover.md","checks/check_sparse_cover.py","checks/check_sparse_cover.json","lean/SparseCover.lean",
+      "notes/prefix-bound.md","checks/prefix_bound.py","checks/prefix_bound.json","checks/check_prefix_bound.py","checks/check_prefix_bound.json","lean/PrefixBound.lean",
+      "notes/odd-shells.md","checks/odd_shells.py","checks/odd_shells.json","lean/OddShells.lean","notes/joint-863.md","checks/joint_863.py","checks/joint_863.json",
+      "notes/spacing.md","notes/spacing-863.md","checks/spacing.py","checks/spacing.json","checks/check_spacing.py","checks/check_spacing.json","lean/Spacing.lean",
+      "notes/slice-spacing.md","checks/slice_spacing.py","checks/slice_spacing.json","checks/cross_slice.py","checks/cross_slice.json","lean/SliceSpacing.lean",
+      "notes/slice-863.md","checks/slice_863.py","checks/slice_863.json","checks/check_slice_863.py","checks/check_slice_863.json","lean/SliceBounds.lean",
+      "notes/gap-863.md","checks/energy_slice.py","checks/energy_slice.json","checks/gap_863.py","checks/gap_863.json","checks/check_gap_863.py","checks/check_gap_863.json",
+      "notes/rough-parameters.md","notes/proper-compressions.md","checks/proper_compressions.py","checks/proper_compressions.json","checks/check_proper_compressions.py","checks/check_proper_compressions.json",
+      "notes/order3452.md","checks/verify.py","checks/lean.json","literature/README.md"
+    ]
+  },
+  {
+    "title":"3452 阶的四函数与边框",
+    "domain":"mathematics",
+    "question":"能否构造四个长度 863 的互补符号块，或达到相同阶数的带边框核心？",
+    "sources":[{"kind":"paper","url":"https://arxiv.org/pdf/2610.27175v3","claim":"表 5 列有 3452。","checkedAt":"2026-12-16"},{"kind":"paper","url":"https://hexagonmath.org/pdf/2611.00637v1","claim":"定理 5 的陪集边框及命题 8 的小指数拼装。","checkedAt":"2026-12-16"},{"kind":"paper","url":"https://arxiv.org/pdf/1711.07056v1","claim":"定理 1 复述 Williamson 的奇数阶乘积条件。","checkedAt":"2026-12-16"}],
+    "knownBoundary":"四函数互补性是充分条件。任意指数的四函数压缩表不能直接推出边框存在。",
+    "proposedContribution":"带权判别式给出 397 个模矩等式。按 2、4、8 的整除条件可减至 356、312、268 个。用四色路径恢复反射对称列的符号，另检验 860、十六元和 32 元因子的对称性与补框约束。",
+    "scores":{"significance":5,"tractability":2,"formalizability":3,"noveltyEvidence":2},
+    "status":"solving","confidence":"1728 阶核心的 431 个非零位移与行列 Gram 已精确复算。四类直积的进位关系对 27 个时间错位、256 组二元偏移、两侧和两种四阶规范给出有限排除。Lean 覆盖二元传递和负固定四元组引理。",
+    "blocker":"1728 阶核心缺宽 1724 的两侧边框与角块。单边四类直积在 m=19 的全部 4096 组相对偏移已由手证和有限枚举排除。余下 26 个错位的非零和参数不能直接沿用八点法。一般边框和长度 863 的直接构造仍开放。",
+    "evidence":["notes/moment-lift.md","checks/moment_lift.py","checks/moment_lift.json","checks/parity_moments.py","checks/parity_moments.json",
+      "notes/colour-lift.md","checks/colour_lift.py","checks/colour_lift.json","checks/path_colours.py","checks/path_colours.json","lean/ColourLift.lean",
+      "checks/colour_rank.py","checks/colour_rank.json","checks/three32.py","checks/three32.json","checks/frame124.py","checks/frame124.json",
+      "notes/klein860.md","checks/klein860.py","checks/klein860.json","checks/cycle860.py","checks/cycle860.json","checks/even_refine.py","checks/even_refine.cpp","checks/even_refine.full.json",
+      "notes/five16.md","checks/five16.py","checks/five16.json","checks/edge16.py","checks/edge16.json","checks/check16.py","checks/check16.json","checks/three27.py","checks/three27.json","checks/ternary_count.py","checks/ternary_count.json","lean/FiveFiber.lean","notes/frame16.md","checks/frame16.py","checks/frame16.json",
+      "notes/core432.md","notes/direct27.md","notes/direct27border.md","notes/direct27four.md","notes/direct27shift.md","notes/direct27carry.md","checks/direct27cert.txt","checks/direct27cert.py","checks/core432.py","checks/core432.json","checks/direct27four.py","checks/direct27audit.py","checks/direct27four.json","checks/direct27shift.py","checks/direct27shift.json","checks/direct27carry.py","checks/direct27carry.json","checks/direct27top.py","checks/direct27top.json","lean/DirectTransfer.lean","lean/FixedQuartet.lean","checks/direct27.cpp","checks/direct27check.cpp","checks/direct27join.cpp",
+      "notes/direct27half.md","checks/direct27half.py","checks/direct27half.cpp","checks/direct27half.json","checks/direct27bridge.py","checks/direct27bridge.json","lean/DirectHalf.lean","literature/openai-anthropic-math-tools-2026-12.md",
+      "notes/plane25.md","checks/plane25_groups.py","checks/plane25_count.py","checks/plane25.py",
+      "notes/order3452.md","notes/border12.md","checks/border12.py","checks/border12.json","lean/Border.lean","notes/quotients3452.md","checks/quotients3452.py","checks/quotients3452.json","notes/walsh32.md","checks/walsh32.py","checks/walsh32.json","checks/frame32.py","checks/frame32.json","notes/six143.md","checks/batch143.json","checks/recover24.json","checks/units860.json","checks/seven860.json","notes/multipliers1725.md","checks/lp1725.json","lean/Fiber13.lean","lean/Fiber23.lean","checks/lean.json"]
+  },
+  {
+    "title":"码格、影层距离与最后十二行",
+    "domain":"mathematics",
+    "question":"能否用奇平方长度下界恢复完整方阵？哪些部分符号矩阵可以补齐？",
+    "sources":[{"kind":"paper","url":"https://arxiv.org/pdf/1006.2414v3","claim":"行码自对偶与奇长度下界。","checkedAt":"2026-12-16"},{"kind":"paper","url":"https://hexagonmath.org/pdf/2612.00122v1","claim":"特征向量缺口固定时的有界性。","checkedAt":"2026-12-16"},{"kind":"paper","url":"https://thesis.caltech.edu/2899/","claim":"至多缺七行时可补齐。","checkedAt":"2026-12-16"},{"kind":"repo","url":"https://github.com/jeff-kline/maximal-hadamard-deficits/blob/v1.0.0/paper/main.tex","claim":"全部正四倍数上，缺 9、10、11、13 行时均能加行。","checkedAt":"2026-12-16"}],
+    "knownBoundary":"必要性、长影有界性、最末七行的补齐和缺 9 至 11 行的加行均有先例。唯一极大扩充的优先权待查。",
+    "proposedContribution":"奇长度等价判据、三层缺行上界 608、满周期行拼装、反射轨道及球谐正核。对 3452 阶的四块同步循环自对偶码给出奇平方长度充分门槛 708523，以及降到 706797 时反设下的距离 5 计数限制。另研究缺至多十二行的唯一极大扩充条件。",
+    "scores":{"significance":4,"tractability":3,"formalizability":3,"noveltyEvidence":2},
+    "status":"verifying","confidence":"格和模形式部分为手证；插值证书用精确分数核验。Lean 覆盖部分代数、轨道删除和计数推论。",
+    "blocker":"尚无 3452 阶满足门槛的码或初始 3440 行。706797 处仅有必要条件。未核定首创性。",
+    "evidence":["notes/code-lattice.md","checks/code_lattice.py","checks/code_lattice.json","notes/cubic-shell.md","checks/shell3.py","checks/shell3.json","notes/last-rows.md","checks/last_rows.py","checks/last_rows.json","lean/OddLayers.lean","lean/CubicShell.lean","checks/lean.json",
+      "notes/cyclic-rows.md","checks/cyclic_rows.py","checks/cyclic_rows.json","checks/cyclic_chart.py","checks/cyclic_chart.json","lean/CyclicRows.lean",
+      "notes/quartic-shell.md","checks/shell4.py","checks/shell4.json","lean/QuarticShell.lean","notes/cycle-shell.md","checks/cycle_shell.py","checks/cycle_shell.json","lean/CycleShell.lean",
+      "notes/shadow-distance.md","checks/shadow_distance.py","checks/shadow_distance.json","lean/ShadowDistance.lean","notes/shadow-positive.md","checks/shadow_positive.py","checks/shadow_positive.json","lean/ShadowPositive.lean","notes/shadow-five.md","checks/shadow_five.py","checks/shadow_five.json"]
+  },
+  {
+    "title":"参数 213 的正则 Hadamard 方阵",
+    "domain":"mathematics",
+    "question":"是否存在 181476 阶正交符号方阵，全部行和、列和均为 426？",
+    "sources":[{"kind":"paper","url":"https://hexagonmath.org/pdf/2612.01808v2","claim":"Kline 1.0.1 第 4 节给出直线变换，第 11 节讨论如何用 71 的额外输入得到 213。","checkedAt":"2026-12-15"}],
+    "knownBoundary":"原文的乘法与直线分解是已知方法；普通方阵存在性不等于正则存在性。",
+    "proposedContribution":"保留奇部的带符号置换，分别求直线类的九位置偶部，直接构造四个互补符号函数。",
+    "scores":{"significance":3,"tractability":5,"formalizability":4,"noveltyEvidence":3},
+    "status":"delivered","confidence":"具体存在性有完整证书和两套独立整数核验，一般拼装已用 Lean 验证",
+    "blocker":"具体卷积未在 Lean 内复算；首创性未核定。只得到参数 213 的正则方阵，未给出 71 的特定左右输入。",
+    "evidence":["notes/regular213.md","checks/regular213.txt","checks/check213.py","checks/regular213.py","checks/regular213.json","lean/Regular.lean","checks/lean.json","literature/README.md"]
+  },
+  {
+    "title":"指定极大阵列的局部换行距离",
+    "domain":"mathematics",
+    "question":"Kline 定理 3 的原阵列删去 k 行后能否换回 k+1 行？",
+    "sources":[{"kind":"repo","url":"https://github.com/jeff-kline/partial-hadamard-two-thirds/blob/e7fc2565baf79fc827ea74ef0087ca597c012736/paper/main.tex","claim":"定理 3 在 n=4 mod 8 时排除 k<=P^(1/4)/4。","checkedAt":"2026-12-15"}],
+    "knownBoundary":"原有极大性、投影分解、好列及维数反证归于 Kline。",
+    "proposedContribution":"P>=100 且原构造成立时排除 k<=floor(sqrt(P))；充分大 P 的指定阵列上用带间同步及模 4 降次排除 k<=P^(3/5)/8。",
+    "scores":{"significance":3,"tractability":4,"formalizability":3,"noveltyEvidence":3},
+    "status":"verifying","confidence":"内部手证；原四次插值经独立内部复核，降次版本已做手工核算；优先权待核",
+    "blocker":"奇分母整性、Weil 界、斜率分类与矩阵构造衔接未端到端形式化。这是指定行集的障碍，不提高已构造行数。",
+    "evidence":["notes/beyond-root.md","notes/band-review.md","notes/special-review.md","notes/repair.md","notes/repair-review-v2.md","checks/local_rank.py","checks/local_rank.json","lean/Band.lean","lean/RepairBounds.lean","checks/lean.json"]
+  },
+  {
+    "title":"补全到方阵所需删除的行数",
+    "domain":"mathematics",
+    "question":"缺 s 行的指定 Young 阵列能否只删 o(sqrt(s)) 行后补成方阵？",
+    "sources":[{"kind":"paper","url":"https://hexagonmath.org/2612.00752v1","claim":"第 6 节的具体掩码和式 (13) 给出所用方向矩阵的稀疏性。","checkedAt":"2026-12-15"}],
+    "knownBoundary":"极大性只保证不删行时不能补全。",
+    "proposedContribution":"即使删除完整半块，补全仍须删至少 sqrt(s+56^2)-56 行，限文中两种参数构造、充分大 n=4 mod 8。",
+    "scores":{"significance":3,"tractability":4,"formalizability":3,"noveltyEvidence":2},
+    "status":"verifying","confidence":"有工作证明，部分代数步骤已核验",
+    "blocker":"完整半块的模 2 稀疏性、Bessel 估计及具体构造仍须独立复核。",
+    "evidence":["notes/obstruction.md","lean/TwoDirections.lean","lean/Widths.lean","checks/lean.json"]
+  },
+  {
+    "title":"修改 Walsh–Paley 余项能否突破 2/3",
+    "domain":"mathematics",
+    "question":"只留下两个不被 64 整除的低重数平方项，能否平衡两个特殊方向？",
+    "sources":[{"kind":"paper","url":"https://hexagonmath.org/2612.00752v1","claim":"第 6 节二进掩码与共同特征基。","checkedAt":"2026-12-15"},{"kind":"repo","url":"https://github.com/jeff-kline/partial-hadamard-two-thirds/blob/e7fc2565baf79fc827ea74ef0087ca597c012736/paper/main.tex","claim":"第 2 节为原字表给出下限。","checkedAt":"2026-12-15"}],
+    "knownBoundary":"原余项有不可避免的 (4P-2)^2 成本。",
+    "proposedContribution":"单余项模 32、双余项模 64 障碍，限定四阶 Walsh 三掩码和余项整除条件。",
+    "scores":{"significance":3,"tractability":4,"formalizability":4,"noveltyEvidence":2},
+    "status":"verifying","confidence":"手证与有限枚举吻合；Lean 仅覆盖部分同余推导",
+    "blocker":"不能排除三个及以上低重数平方项或其他位置代数。",
+    "evidence":["notes/residual.md","checks/blocks.py","checks/blocks.json","checks/pairs.py","checks/pairs.json","lean/Residual.lean","checks/lean.json"]
+  },
+  {
+    "title":"素数幂上的完整穿孔平方根纤维与固定前行刚性",
+    "domain":"mathematics",
+    "question":"给定长度 n=p^a 的偶对称平方目标，能否在不枚举符号行的情况下列出全部偶对称穿孔符号根？",
+    "sources":[
+      {"kind":"paper","url":"https://doi.org/10.1016/0097-3165(72)90095-7","claim":"Turyn 的 Williamson 型无限构造是已有正例边界。","checkedAt":"2026-12-16"},
+      {"kind":"paper","url":"https://link.springer.com/article/10.1007/s10623-011-9492-2","claim":"Lang–Schneider 对 99 阶以内 Turyn 型 Williamson 矩阵作计算分类。","checkedAt":"2026-12-16"}
+    ],
+    "knownBoundary":"经典 Turyn 构造和小阶分类已有先例；固定前行唯一性只针对明确列出的参数类，不能推出一般 Hadamard 猜想。",
+    "proposedContribution":"对任意显式素数幂平方目标，在输入位长计入的多项式时间内列出全部穿孔根；壳图精确刻画每个根纤维，并给出达到最大值的无穷参数族：2^(a-1)（p≡1 mod 4）及 2^(ceil(a/2)-1)（p≡3 mod 4）个无序根对。结合固定前行刚性，覆盖无穷多个素数幂参数；3452 阶重复前行被两平方模 9 排除。",
+    "scores":{"significance":4,"tractability":4,"formalizability":3,"noveltyEvidence":2},
+    "status":"delivered",
+    "confidence":"手证、Newton 圆分提根程序、壳图与直接尾行穷举交叉复核；前行下降法共享局部提根内核。根纤维及最大纤维定理未端到端 Lean 形式化，优先权未核定。",
+    "blocker":"不构成 3452 阶一般存在或不存在证明，也未建立不同前行形状的穷尽分类。",
+    "evidence":["notes/prime-fibers.md","notes/twin-rigidity.md","notes/twin-prime.md","notes/twin-semiprime.md","notes/twin-density.md","checks/prime_fibers.py","checks/prime_fibers.json","checks/prime_rigidity.py","checks/prime_rigidity.json","checks/twin_prime_test.py","checks/twin_prime_test.json","checks/lean.json","literature/README.md"]
+  }
+]

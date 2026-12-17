@@ -1,0 +1,1139 @@
+{
+  "source": "cc2326a90194f17db51f6e7ba1ca26a77cb30c71e130f76dee3b46fb627ebefc",
+  "order13": [
+    {
+      "q": 54,
+      "k": 15,
+      "fibers": 120,
+      "target": 3344,
+      "counts_25_27": [
+        [
+          4,
+          1
+        ]
+      ]
+    },
+    {
+      "q": 108,
+      "k": 7,
+      "fibers": 112,
+      "target": 3128,
+      "counts_25_27": []
+    },
+    {
+      "q": 216,
+      "k": 3,
+      "fibers": 96,
+      "target": 2696,
+      "counts_25_27": [
+        [
+          3,
+          1
+        ]
+      ]
+    },
+    {
+      "q": 432,
+      "k": 1,
+      "fibers": 64,
+      "target": 1832,
+      "counts_25_27": []
+    }
+  ],
+  "split54": {
+    "pairs": 53,
+    "multisets": 367290,
+    "singleton_budgets": [
+      168,
+      168
+    ],
+    "required": 64,
+    "individually_feasible": 41,
+    "matches": 0
+  },
+  "split216": {
+    "exceptional_27": [
+      3,
+      23,
+      29
+    ],
+    "shapes": [
+      [
+        23,
+        1,
+        0
+      ]
+    ],
+    "upper": 3108
+  },
+  "order3_on_seven": {
+    "target": 456,
+    "counts_5_7": [
+      [
+        1,
+        0
+      ]
+    ],
+    "possible_totals": [
+      {
+        "half_sums": [
+          1,
+          3,
+          18,
+          23
+        ],
+        "exceptional_sum": 6,
+        "c_norm": 5
+      },
+      {
+        "half_sums": [
+          1,
+          3,
+          18,
+          23
+        ],
+        "exceptional_sum": 36,
+        "c_norm": 65
+      },
+      {
+        "half_sums": [
+          1,
+          3,
+          18,
+          23
+        ],
+        "exceptional_sum": 46,
+        "c_norm": 85
+      },
+      {
+        "half_sums": [
+          1,
+          14,
+          15,
+          21
+        ],
+        "exceptional_sum": 28,
+        "c_norm": 49
+      },
+      {
+        "half_sums": [
+          1,
+          14,
+          15,
+          21
+        ],
+        "exceptional_sum": 30,
+        "c_norm": 53
+      },
+      {
+        "half_sums": [
+          1,
+          14,
+          15,
+          21
+        ],
+        "exceptional_sum": 42,
+        "c_norm": 77
+      },
+      {
+        "half_sums": [
+          2,
+          3,
+          3,
+          29
+        ],
+        "exceptional_sum": 4,
+        "c_norm": 1
+      },
+      {
+        "half_sums": [
+          2,
+          3,
+          3,
+          29
+        ],
+        "exceptional_sum": 6,
+        "c_norm": 5
+      },
+      {
+        "half_sums": [
+          2,
+          3,
+          3,
+          29
+        ],
+        "exceptional_sum": 58,
+        "c_norm": 109
+      },
+      {
+        "half_sums": [
+          2,
+          3,
+          11,
+          27
+        ],
+        "exceptional_sum": 4,
+        "c_norm": 1
+      },
+      {
+        "half_sums": [
+          2,
+          3,
+          11,
+          27
+        ],
+        "exceptional_sum": 6,
+        "c_norm": 5
+      },
+      {
+        "half_sums": [
+          2,
+          3,
+          11,
+          27
+        ],
+        "exceptional_sum": 22,
+        "c_norm": 37
+      },
+      {
+        "half_sums": [
+          2,
+          3,
+          11,
+          27
+        ],
+        "exceptional_sum": 54,
+        "c_norm": 101
+      },
+      {
+        "half_sums": [
+          2,
+          3,
+          15,
+          25
+        ],
+        "exceptional_sum": 4,
+        "c_norm": 1
+      },
+      {
+        "half_sums": [
+          2,
+          3,
+          15,
+          25
+        ],
+        "exceptional_sum": 6,
+        "c_norm": 5
+      },
+      {
+        "half_sums": [
+          2,
+          3,
+          15,
+          25
+        ],
+        "exceptional_sum": 30,
+        "c_norm": 53
+      },
+      {
+        "half_sums": [
+          2,
+          3,
+          15,
+          25
+        ],
+        "exceptional_sum": 50,
+        "c_norm": 93
+      },
+      {
+        "half_sums": [
+          2,
+          7,
+          9,
+          27
+        ],
+        "exceptional_sum": 4,
+        "c_norm": 1
+      },
+      {
+        "half_sums": [
+          2,
+          7,
+          9,
+          27
+        ],
+        "exceptional_sum": 14,
+        "c_norm": 21
+      },
+      {
+        "half_sums": [
+          2,
+          7,
+          9,
+          27
+        ],
+        "exceptional_sum": 18,
+        "c_norm": 29
+      },
+      {
+        "half_sums": [
+          2,
+          7,
+          9,
+          27
+        ],
+        "exceptional_sum": 54,
+        "c_norm": 101
+      },
+      {
+        "half_sums": [
+          3,
+          3,
+          13,
+          26
+        ],
+        "exceptional_sum": 6,
+        "c_norm": 5
+      },
+      {
+        "half_sums": [
+          3,
+          3,
+          13,
+          26
+        ],
+        "exceptional_sum": 26,
+        "c_norm": 45
+      },
+      {
+        "half_sums": [
+          3,
+          3,
+          13,
+          26
+        ],
+        "exceptional_sum": 52,
+        "c_norm": 97
+      },
+      {
+        "half_sums": [
+          3,
+          3,
+          19,
+          22
+        ],
+        "exceptional_sum": 6,
+        "c_norm": 5
+      },
+      {
+        "half_sums": [
+          3,
+          3,
+          19,
+          22
+        ],
+        "exceptional_sum": 38,
+        "c_norm": 69
+      },
+      {
+        "half_sums": [
+          3,
+          3,
+          19,
+          22
+        ],
+        "exceptional_sum": 44,
+        "c_norm": 81
+      },
+      {
+        "half_sums": [
+          3,
+          5,
+          10,
+          27
+        ],
+        "exceptional_sum": 6,
+        "c_norm": 5
+      },
+      {
+        "half_sums": [
+          3,
+          5,
+          10,
+          27
+        ],
+        "exceptional_sum": 10,
+        "c_norm": 13
+      },
+      {
+        "half_sums": [
+          3,
+          5,
+          10,
+          27
+        ],
+        "exceptional_sum": 20,
+        "c_norm": 33
+      },
+      {
+        "half_sums": [
+          3,
+          5,
+          10,
+          27
+        ],
+        "exceptional_sum": 54,
+        "c_norm": 101
+      },
+      {
+        "half_sums": [
+          3,
+          6,
+          17,
+          23
+        ],
+        "exceptional_sum": 6,
+        "c_norm": 5
+      },
+      {
+        "half_sums": [
+          3,
+          6,
+          17,
+          23
+        ],
+        "exceptional_sum": 12,
+        "c_norm": 17
+      },
+      {
+        "half_sums": [
+          3,
+          6,
+          17,
+          23
+        ],
+        "exceptional_sum": 34,
+        "c_norm": 61
+      },
+      {
+        "half_sums": [
+          3,
+          6,
+          17,
+          23
+        ],
+        "exceptional_sum": 46,
+        "c_norm": 85
+      },
+      {
+        "half_sums": [
+          3,
+          9,
+          17,
+          22
+        ],
+        "exceptional_sum": 6,
+        "c_norm": 5
+      },
+      {
+        "half_sums": [
+          3,
+          9,
+          17,
+          22
+        ],
+        "exceptional_sum": 18,
+        "c_norm": 29
+      },
+      {
+        "half_sums": [
+          3,
+          9,
+          17,
+          22
+        ],
+        "exceptional_sum": 34,
+        "c_norm": 61
+      },
+      {
+        "half_sums": [
+          3,
+          9,
+          17,
+          22
+        ],
+        "exceptional_sum": 44,
+        "c_norm": 81
+      },
+      {
+        "half_sums": [
+          3,
+          10,
+          15,
+          23
+        ],
+        "exceptional_sum": 6,
+        "c_norm": 5
+      },
+      {
+        "half_sums": [
+          3,
+          10,
+          15,
+          23
+        ],
+        "exceptional_sum": 20,
+        "c_norm": 33
+      },
+      {
+        "half_sums": [
+          3,
+          10,
+          15,
+          23
+        ],
+        "exceptional_sum": 30,
+        "c_norm": 53
+      },
+      {
+        "half_sums": [
+          3,
+          10,
+          15,
+          23
+        ],
+        "exceptional_sum": 46,
+        "c_norm": 85
+      },
+      {
+        "half_sums": [
+          3,
+          13,
+          18,
+          19
+        ],
+        "exceptional_sum": 6,
+        "c_norm": 5
+      },
+      {
+        "half_sums": [
+          3,
+          13,
+          18,
+          19
+        ],
+        "exceptional_sum": 26,
+        "c_norm": 45
+      },
+      {
+        "half_sums": [
+          3,
+          13,
+          18,
+          19
+        ],
+        "exceptional_sum": 36,
+        "c_norm": 65
+      },
+      {
+        "half_sums": [
+          3,
+          13,
+          18,
+          19
+        ],
+        "exceptional_sum": 38,
+        "c_norm": 69
+      },
+      {
+        "half_sums": [
+          5,
+          6,
+          19,
+          21
+        ],
+        "exceptional_sum": 10,
+        "c_norm": 13
+      },
+      {
+        "half_sums": [
+          5,
+          6,
+          19,
+          21
+        ],
+        "exceptional_sum": 12,
+        "c_norm": 17
+      },
+      {
+        "half_sums": [
+          5,
+          6,
+          19,
+          21
+        ],
+        "exceptional_sum": 38,
+        "c_norm": 69
+      },
+      {
+        "half_sums": [
+          5,
+          6,
+          19,
+          21
+        ],
+        "exceptional_sum": 42,
+        "c_norm": 77
+      },
+      {
+        "half_sums": [
+          5,
+          9,
+          9,
+          26
+        ],
+        "exceptional_sum": 10,
+        "c_norm": 13
+      },
+      {
+        "half_sums": [
+          5,
+          9,
+          9,
+          26
+        ],
+        "exceptional_sum": 18,
+        "c_norm": 29
+      },
+      {
+        "half_sums": [
+          5,
+          9,
+          9,
+          26
+        ],
+        "exceptional_sum": 52,
+        "c_norm": 97
+      },
+      {
+        "half_sums": [
+          5,
+          15,
+          17,
+          18
+        ],
+        "exceptional_sum": 10,
+        "c_norm": 13
+      },
+      {
+        "half_sums": [
+          5,
+          15,
+          17,
+          18
+        ],
+        "exceptional_sum": 30,
+        "c_norm": 53
+      },
+      {
+        "half_sums": [
+          5,
+          15,
+          17,
+          18
+        ],
+        "exceptional_sum": 34,
+        "c_norm": 61
+      },
+      {
+        "half_sums": [
+          5,
+          15,
+          17,
+          18
+        ],
+        "exceptional_sum": 36,
+        "c_norm": 65
+      },
+      {
+        "half_sums": [
+          6,
+          7,
+          7,
+          27
+        ],
+        "exceptional_sum": 12,
+        "c_norm": 17
+      },
+      {
+        "half_sums": [
+          6,
+          7,
+          7,
+          27
+        ],
+        "exceptional_sum": 14,
+        "c_norm": 21
+      },
+      {
+        "half_sums": [
+          6,
+          7,
+          7,
+          27
+        ],
+        "exceptional_sum": 54,
+        "c_norm": 101
+      },
+      {
+        "half_sums": [
+          6,
+          9,
+          11,
+          25
+        ],
+        "exceptional_sum": 12,
+        "c_norm": 17
+      },
+      {
+        "half_sums": [
+          6,
+          9,
+          11,
+          25
+        ],
+        "exceptional_sum": 18,
+        "c_norm": 29
+      },
+      {
+        "half_sums": [
+          6,
+          9,
+          11,
+          25
+        ],
+        "exceptional_sum": 22,
+        "c_norm": 37
+      },
+      {
+        "half_sums": [
+          6,
+          9,
+          11,
+          25
+        ],
+        "exceptional_sum": 50,
+        "c_norm": 93
+      },
+      {
+        "half_sums": [
+          7,
+          7,
+          18,
+          21
+        ],
+        "exceptional_sum": 14,
+        "c_norm": 21
+      },
+      {
+        "half_sums": [
+          7,
+          7,
+          18,
+          21
+        ],
+        "exceptional_sum": 36,
+        "c_norm": 65
+      },
+      {
+        "half_sums": [
+          7,
+          7,
+          18,
+          21
+        ],
+        "exceptional_sum": 42,
+        "c_norm": 77
+      },
+      {
+        "half_sums": [
+          9,
+          13,
+          17,
+          18
+        ],
+        "exceptional_sum": 18,
+        "c_norm": 29
+      },
+      {
+        "half_sums": [
+          9,
+          13,
+          17,
+          18
+        ],
+        "exceptional_sum": 26,
+        "c_norm": 45
+      },
+      {
+        "half_sums": [
+          9,
+          13,
+          17,
+          18
+        ],
+        "exceptional_sum": 34,
+        "c_norm": 61
+      },
+      {
+        "half_sums": [
+          9,
+          13,
+          17,
+          18
+        ],
+        "exceptional_sum": 36,
+        "c_norm": 65
+      },
+      {
+        "half_sums": [
+          9,
+          14,
+          15,
+          19
+        ],
+        "exceptional_sum": 18,
+        "c_norm": 29
+      },
+      {
+        "half_sums": [
+          9,
+          14,
+          15,
+          19
+        ],
+        "exceptional_sum": 28,
+        "c_norm": 49
+      },
+      {
+        "half_sums": [
+          9,
+          14,
+          15,
+          19
+        ],
+        "exceptional_sum": 30,
+        "c_norm": 53
+      },
+      {
+        "half_sums": [
+          9,
+          14,
+          15,
+          19
+        ],
+        "exceptional_sum": 38,
+        "c_norm": 69
+      }
+    ]
+  },
+  "length862": {
+    "1": [
+      [
+        1,
+        3,
+        18,
+        23
+      ],
+      [
+        1,
+        14,
+        15,
+        21
+      ],
+      [
+        2,
+        3,
+        3,
+        29
+      ],
+      [
+        2,
+        3,
+        11,
+        27
+      ],
+      [
+        2,
+        3,
+        15,
+        25
+      ],
+      [
+        2,
+        7,
+        9,
+        27
+      ],
+      [
+        3,
+        3,
+        13,
+        26
+      ],
+      [
+        3,
+        3,
+        19,
+        22
+      ],
+      [
+        3,
+        5,
+        10,
+        27
+      ],
+      [
+        3,
+        6,
+        17,
+        23
+      ],
+      [
+        3,
+        9,
+        17,
+        22
+      ],
+      [
+        3,
+        10,
+        15,
+        23
+      ],
+      [
+        3,
+        13,
+        18,
+        19
+      ],
+      [
+        5,
+        6,
+        19,
+        21
+      ],
+      [
+        5,
+        9,
+        9,
+        26
+      ],
+      [
+        5,
+        15,
+        17,
+        18
+      ],
+      [
+        6,
+        7,
+        7,
+        27
+      ],
+      [
+        6,
+        9,
+        11,
+        25
+      ],
+      [
+        7,
+        7,
+        18,
+        21
+      ],
+      [
+        9,
+        13,
+        17,
+        18
+      ],
+      [
+        9,
+        14,
+        15,
+        19
+      ]
+    ],
+    "2": [
+      [
+        1,
+        3,
+        18,
+        23
+      ],
+      [
+        1,
+        14,
+        15,
+        21
+      ],
+      [
+        2,
+        3,
+        3,
+        29
+      ],
+      [
+        2,
+        3,
+        11,
+        27
+      ],
+      [
+        2,
+        3,
+        15,
+        25
+      ],
+      [
+        2,
+        7,
+        9,
+        27
+      ],
+      [
+        3,
+        3,
+        13,
+        26
+      ],
+      [
+        3,
+        3,
+        19,
+        22
+      ],
+      [
+        3,
+        5,
+        10,
+        27
+      ],
+      [
+        3,
+        6,
+        17,
+        23
+      ],
+      [
+        3,
+        9,
+        17,
+        22
+      ],
+      [
+        3,
+        10,
+        15,
+        23
+      ],
+      [
+        3,
+        13,
+        18,
+        19
+      ],
+      [
+        5,
+        6,
+        19,
+        21
+      ],
+      [
+        5,
+        9,
+        9,
+        26
+      ],
+      [
+        5,
+        15,
+        17,
+        18
+      ],
+      [
+        6,
+        7,
+        7,
+        27
+      ],
+      [
+        6,
+        9,
+        11,
+        25
+      ],
+      [
+        7,
+        7,
+        18,
+        21
+      ],
+      [
+        9,
+        13,
+        17,
+        18
+      ],
+      [
+        9,
+        14,
+        15,
+        19
+      ]
+    ],
+    "5": [
+      [
+        1,
+        14,
+        15,
+        21
+      ],
+      [
+        5,
+        6,
+        19,
+        21
+      ],
+      [
+        5,
+        9,
+        9,
+        26
+      ],
+      [
+        6,
+        9,
+        11,
+        25
+      ],
+      [
+        9,
+        14,
+        15,
+        19
+      ]
+    ],
+    "10": [],
+    "43": [],
+    "86": [],
+    "215": [],
+    "430": []
+  },
+  "small": {
+    "ordered_inputs": 16777216,
+    "ordered_hits": 124416
+  }
+}

@@ -1,0 +1,233 @@
+{
+  "source_sha256": {
+    "large_factor.py": "26929c0674c9cf2cb3e5defcda5c4b1e374d3c22d266e95dca37e929cf39aa48",
+    "twin_completion.py": "a17f2587ad8d01787814b5dce3ed1ec6d75c9ef2a7f04ea45717a98ec144714a",
+    "reflection_pair.py": "9493aa8761cd22c788d9f5b27135ee774e677c54ad0ebcba9a6956e3333890b1",
+    "colour_lift.py": "e85606edb70787a568faa30392f88c8b47b18ac07dfca5decdec99aaa02d02f7",
+    "moment_orbits.py": "896eccbd86e27c8f6a375b8c75c4a7fa67838c7c5b30cba0328adca5be05d118"
+  },
+  "known_inputs": [
+    {
+      "p": 7,
+      "m": 3,
+      "unknown_products": 3,
+      "rank": 3,
+      "status": "recovered",
+      "coefficients": [
+        1,
+        4
+      ],
+      "q": 41,
+      "n": 21,
+      "order": 84,
+      "H": 3,
+      "predicted_mod16": 4,
+      "gram_off_diagonal_pairs": 3486,
+      "enumerated_mod16": 4,
+      "enumerated_exact": 1
+    },
+    {
+      "p": 17,
+      "m": 3,
+      "unknown_products": 3,
+      "rank": 3,
+      "status": "recovered",
+      "coefficients": [
+        1,
+        2
+      ],
+      "q": 101,
+      "n": 51,
+      "order": 204,
+      "H": 5,
+      "predicted_mod16": 16,
+      "gram_off_diagonal_pairs": 20706,
+      "enumerated_mod16": 16,
+      "enumerated_exact": 1
+    },
+    {
+      "p": 11,
+      "m": 5,
+      "unknown_products": 6,
+      "rank": 6,
+      "status": "recovered",
+      "coefficients": [
+        2,
+        5,
+        10
+      ],
+      "q": 109,
+      "n": 55,
+      "order": 220,
+      "H": 3,
+      "predicted_mod16": 4,
+      "gram_off_diagonal_pairs": 24090,
+      "enumerated_mod16": 4,
+      "enumerated_exact": 1
+    },
+    {
+      "p": 43,
+      "m": 3,
+      "unknown_products": 3,
+      "rank": 3,
+      "status": "recovered",
+      "coefficients": [
+        2,
+        3
+      ],
+      "q": 257,
+      "n": 129,
+      "order": 516,
+      "H": 10,
+      "predicted_mod16": 512,
+      "gram_off_diagonal_pairs": 132870,
+      "enumerated_mod16": 512,
+      "enumerated_exact": 1
+    },
+    {
+      "p": 41,
+      "m": 5,
+      "unknown_products": 6,
+      "rank": 6,
+      "status": "recovered",
+      "coefficients": [
+        16,
+        6,
+        26
+      ],
+      "q": 409,
+      "n": 205,
+      "order": 820,
+      "H": 11,
+      "predicted_mod16": 1024,
+      "gram_off_diagonal_pairs": 335790,
+      "enumerated_mod16": 1024,
+      "enumerated_exact": 1
+    },
+    {
+      "p": 31,
+      "m": 7,
+      "unknown_products": 10,
+      "rank": 10,
+      "status": "recovered",
+      "coefficients": [
+        14,
+        14,
+        30,
+        20
+      ],
+      "q": 433,
+      "n": 217,
+      "order": 868,
+      "H": 10,
+      "predicted_mod16": 512,
+      "gram_off_diagonal_pairs": 376278,
+      "enumerated_mod16": 512,
+      "enumerated_exact": 1
+    },
+    {
+      "p": 29,
+      "m": 9,
+      "unknown_products": 15,
+      "rank": 15,
+      "status": "recovered",
+      "coefficients": [
+        11,
+        16,
+        10,
+        23,
+        10
+      ],
+      "q": 521,
+      "n": 261,
+      "order": 1044,
+      "H": 5,
+      "predicted_mod16": 16,
+      "gram_off_diagonal_pairs": 544446,
+      "enumerated_mod16": 16,
+      "enumerated_exact": 1
+    },
+    {
+      "p": 31,
+      "m": 9,
+      "unknown_products": 15,
+      "rank": 15,
+      "status": "recovered",
+      "coefficients": [
+        3,
+        21,
+        21,
+        1,
+        12
+      ],
+      "q": 557,
+      "n": 279,
+      "order": 1116,
+      "H": 11,
+      "predicted_mod16": 1024,
+      "gram_off_diagonal_pairs": 622170,
+      "enumerated_mod16": 1024,
+      "enumerated_exact": 1
+    },
+    {
+      "p": 127,
+      "m": 3,
+      "unknown_products": 3,
+      "rank": 3,
+      "status": "recovered",
+      "coefficients": [
+        7,
+        114
+      ],
+      "q": 761,
+      "n": 381,
+      "order": 1524,
+      "H": 19,
+      "predicted_mod16": 262144,
+      "gram_off_diagonal_pairs": 1160526
+    },
+    {
+      "p": 43,
+      "m": 9,
+      "unknown_products": 15,
+      "rank": 15,
+      "status": "recovered",
+      "coefficients": [
+        21,
+        42,
+        38,
+        13,
+        5
+      ],
+      "q": 773,
+      "n": 387,
+      "order": 1548,
+      "H": 17,
+      "predicted_mod16": 65536,
+      "gram_off_diagonal_pairs": 1197378
+    },
+    {
+      "p": 31,
+      "m": 15,
+      "unknown_products": 36,
+      "rank": 36,
+      "status": "recovered",
+      "coefficients": [
+        7,
+        17,
+        1,
+        16,
+        17,
+        1,
+        28,
+        1
+      ],
+      "q": 929,
+      "n": 465,
+      "order": 1860,
+      "H": 18,
+      "predicted_mod16": 131072,
+      "gram_off_diagonal_pairs": 1728870
+    }
+  ]
+}

@@ -1,0 +1,793 @@
+{
+  "version": "Lean (version 4.22.0, x86_64-w64-windows-gnu, commit ba2cbbf09d4978f416e0ebd1fceeebc2c4138c05, Release)",
+  "mathlib": "79e94a093aff4a60fb1b1f92d9681e407124c2ca",
+  "freshBuild": false,
+  "files": {
+    "Band.lean": {
+      "command": [
+        "<workspace>/.tooling/lean-4.22.0-windows/bin/lean.exe",
+        "-DwarningAsError=true",
+        "--root=<workspace>/hadamard/lean",
+        "-o",
+        "<workspace>/tmp/hadamard-kg1im3ho/Band.olean",
+        "<workspace>/hadamard/lean/Band.lean"
+      ],
+      "exitCode": 0,
+      "stdout": "'Band.synchronize' depends on axioms: [propext, Quot.sound]\n'Band.separated' depends on axioms: [propext, Quot.sound]\n'Band.noParallel' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Band.gramMargin' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Band.energyEnd' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "sourceSHA256": "157006b464dfdd7e6bad41a28891b307de869b2608ca51112d8ea4aa456bfacc",
+      "objectSHA256": "ff5b1c78d238a32456d6030b1194ffef886f582853db3fc44e366311af173281"
+    },
+    "Border.lean": {
+      "command": [
+        "<workspace>/.tooling/lean-4.22.0-windows/bin/lean.exe",
+        "-DwarningAsError=true",
+        "--root=<workspace>/hadamard/lean",
+        "-o",
+        "<workspace>/tmp/hadamard-kg1im3ho/Border.olean",
+        "<workspace>/hadamard/lean/Border.lean"
+      ],
+      "exitCode": 0,
+      "stdout": "'Border.projection' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Border.tightFrame' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Border.columnGram' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Border.parityBudget' depends on axioms: [propext, Quot.sound]\n'Border.disjoint' depends on axioms: [propext, Quot.sound]\n'Border.rayBound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Border.saturation' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Border.transversal' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Border.borderCross' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Border.assembled' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "sourceSHA256": "b7e0a697478989ab0213de6e0f9430e047136efdaa4fbb01b8e257c2d9bf48b8",
+      "objectSHA256": "562fd4a5615e1f8110fb203631b8b4288f738ebd032760fbf0db75b9009b03ca"
+    },
+    "ColourLift.lean": {
+      "command": [
+        "<workspace>/.tooling/lean-4.22.0-windows/bin/lean.exe",
+        "-DwarningAsError=true",
+        "--root=<workspace>/hadamard/lean",
+        "-o",
+        "<workspace>/tmp/hadamard-kg1im3ho/ColourLift.olean",
+        "<workspace>/hadamard/lean/ColourLift.lean"
+      ],
+      "exitCode": 0,
+      "stdout": "'ColourLift.edge' depends on axioms: [propext, Quot.sound]\n'ColourLift.orientation' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ColourLift.pairCount' depends on axioms: [propext, Quot.sound]\n'ColourLift.pathSign' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ColourLift.pathResidual' depends on axioms: [propext, Quot.sound]\n'ColourLift.modEight' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ColourLift.digit' depends on axioms: [propext, Quot.sound]\n",
+      "stderr": "",
+      "sourceSHA256": "b9fc414ec1c806b31531a35caae88ae9f2662d7aa6112a64381ea6dcf495ed2e",
+      "objectSHA256": "4a677ead260b818fe272db381f1c2ba631805f788511d54ae8807cb611820b0c"
+    },
+    "CompressedFamily.lean": {
+      "command": [
+        "<workspace>/.tooling/lean-4.22.0-windows/bin/lean.exe",
+        "-DwarningAsError=true",
+        "--root=<workspace>/hadamard/lean",
+        "-o",
+        "<workspace>/tmp/hadamard-kg1im3ho/CompressedFamily.olean",
+        "<workspace>/hadamard/lean/CompressedFamily.lean"
+      ],
+      "exitCode": 0,
+      "stdout": "'CompressedFamily.signLock' depends on axioms: [propext, Classical.choice, Quot.sound]\n'CompressedFamily.pureLock' depends on axioms: [propext, Classical.choice, Quot.sound]\n'CompressedFamily.properCompression' depends on axioms: [propext, Quot.sound]\n'CompressedFamily.lastPure' depends on axioms: [propext, Classical.choice, Quot.sound]\n'CompressedFamily.peakExclusion' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "sourceSHA256": "471a04e746ff8952955358c76c78a512ed07a2971976c3e4540e3918cb86e13d",
+      "objectSHA256": "17031237ca1e88c58a76d8e59c892037ecee652199b21f7cf950e7c1ef42a206"
+    },
+    "CubicShell.lean": {
+      "command": [
+        "<workspace>/.tooling/lean-4.22.0-windows/bin/lean.exe",
+        "-DwarningAsError=true",
+        "--root=<workspace>/hadamard/lean",
+        "-o",
+        "<workspace>/tmp/hadamard-kg1im3ho/CubicShell.olean",
+        "<workspace>/hadamard/lean/CubicShell.lean"
+      ],
+      "exitCode": 0,
+      "stdout": "'CubicShell.oneCoset' depends on axioms: [propext, Classical.choice, Quot.sound]\n'CubicShell.cubicKernel' depends on axioms: [propext, Quot.sound]\n'CubicShell.orbitBound' depends on axioms: [propext, Quot.sound]\n'CubicShell.shellBound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'CubicShell.cubicGap' depends on axioms: [propext, Classical.choice, Quot.sound]\n'CubicShell.deficit' depends on axioms: [propext, Classical.choice, Quot.sound]\n'CubicShell.orbitLift' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "sourceSHA256": "16a815261dc9c23373d94782219a0d59411370fa41612d266f18da926d108922",
+      "objectSHA256": "da3dc70f0a3a49b87904c80a893f5602cb8b4b4ccf89cb5ff41ac0268576186a"
+    },
+    "CycleShell.lean": {
+      "command": [
+        "<workspace>/.tooling/lean-4.22.0-windows/bin/lean.exe",
+        "-DwarningAsError=true",
+        "--root=<workspace>/hadamard/lean",
+        "-o",
+        "<workspace>/tmp/hadamard-kg1im3ho/CycleShell.olean",
+        "<workspace>/hadamard/lean/CycleShell.lean"
+      ],
+      "exitCode": 0,
+      "stdout": "'CycleShell.thresholdSum' depends on axioms: [propext, Classical.choice, Quot.sound]\n'CycleShell.averageDrop' depends on axioms: [propext, Classical.choice, Quot.sound]\n'CycleShell.someZero' depends on axioms: [propext, Classical.choice, Quot.sound]\n'CycleShell.blockParity' depends on axioms: [propext, Quot.sound]\n'CycleShell.glueWeight' depends on axioms: [propext, Quot.sound]\n'CycleShell.rootDegree' depends on axioms: [propext, Quot.sound]\n'CycleShell.negativeDegree' depends on axioms: [propext, Classical.choice, Quot.sound]\n'CycleShell.lineCount' depends on axioms: [propext, Quot.sound]\n'CycleShell.traceBound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'CycleShell.spectralBound' depends on axioms: [propext, Quot.sound]\n'CycleShell.rootTerm' depends on axioms: [propext, Classical.choice, Quot.sound]\n'CycleShell.impossible' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "sourceSHA256": "532dbf3ec0f0c92f71f79750123a7028869e336a983b29ed1655684b81cf27d9",
+      "objectSHA256": "89fdda0d958a5df17f9b7f69311e763e758a04f1f40c862b0e03cb6d4bceb19f"
+    },
+    "CyclicRows.lean": {
+      "command": [
+        "<workspace>/.tooling/lean-4.22.0-windows/bin/lean.exe",
+        "-DwarningAsError=true",
+        "--root=<workspace>/hadamard/lean",
+        "-o",
+        "<workspace>/tmp/hadamard-kg1im3ho/CyclicRows.olean",
+        "<workspace>/hadamard/lean/CyclicRows.lean"
+      ],
+      "exitCode": 0,
+      "stdout": "'CyclicRows.periodTest' depends on axioms: [propext, Classical.choice, Quot.sound]\n'CyclicRows.shortPeriods' depends on axioms: [propext, Classical.choice, Quot.sound]\n'CyclicRows.threeLayers' depends on axioms: [propext, Classical.choice, Quot.sound]\n'CyclicRows.primeCase' depends on axioms: [propext, Quot.sound]\n'CyclicRows.fullRank' depends on axioms: [propext, Classical.choice, Quot.sound]\n'CyclicRows.fixedBound' depends on axioms: [propext, Quot.sound]\n'CyclicRows.firstOdd' depends on axioms: [propext, Classical.choice, Quot.sound]\n'CyclicRows.average' depends on axioms: [propext, Classical.choice, Quot.sound]\n'CyclicRows.oddThreshold' depends on axioms: [propext, Classical.choice, Quot.sound]\n'CyclicRows.triangle' depends on axioms: [propext, Quot.sound]\n'CyclicRows.highDigit' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "sourceSHA256": "f615ce1ae8b36b1bf61bd313aea24344f40fe1e3a68943782c6cd4ced92aee79",
+      "objectSHA256": "16a981602a2759523a8b5f465dc95c0751bf0f4fba38bc8790b4493409f71514"
+    },
+    "DirectHalf.lean": {
+      "command": [
+        "<workspace>/.tooling/lean-4.22.0-windows/bin/lean.exe",
+        "-DwarningAsError=true",
+        "--root=<workspace>/hadamard/lean",
+        "-o",
+        "<workspace>/tmp/hadamard-kg1im3ho/DirectHalf.olean",
+        "<workspace>/hadamard/lean/DirectHalf.lean"
+      ],
+      "exitCode": 0,
+      "stdout": "'DirectHalf.signCarry' depends on axioms: [propext, Quot.sound]\n'DirectHalf.pairProduct' depends on axioms: [propext, Classical.choice, Quot.sound]\n'DirectHalf.halfWeight' depends on axioms: [propext, Quot.sound]\n'DirectHalf.carryEliminate' depends on axioms: [propext, Quot.sound]\n'DirectHalf.signProduct' depends on axioms: [propext]\n'DirectHalf.repeatedRowImpossible' depends on axioms: [propext, Quot.sound]\n",
+      "stderr": "",
+      "sourceSHA256": "2a019699b8d71e7e27abba9ca3ecded1a34f1e8cd2796007cd31dff4d8bd80a5",
+      "objectSHA256": "f27dc7a8500ab09c800c11257c2a6ed4ecd7c30cf9688f44d228597627c056ca"
+    },
+    "DirectTransfer.lean": {
+      "command": [
+        "<workspace>/.tooling/lean-4.22.0-windows/bin/lean.exe",
+        "-DwarningAsError=true",
+        "--root=<workspace>/hadamard/lean",
+        "-o",
+        "<workspace>/tmp/hadamard-kg1im3ho/DirectTransfer.olean",
+        "<workspace>/hadamard/lean/DirectTransfer.lean"
+      ],
+      "exitCode": 0,
+      "stdout": "'DirectTransfer.recover' depends on axioms: [propext, Classical.choice, Quot.sound]\n'DirectTransfer.expandRow' depends on axioms: [propext, Quot.sound]\n'DirectTransfer.recoverParity' depends on axioms: [propext, Classical.choice, Quot.sound]\n'DirectTransfer.singleColour' depends on axioms: [propext, Quot.sound]\n'DirectTransfer.rowTransfer' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "sourceSHA256": "5d4775e2097e9528da445034a3e770df4979a61e31ee590145ee7ee4d326ac37",
+      "objectSHA256": "28318a6235755d3ebd273fabe2fe1e23686d0f68a58c6cb5bdd945a0c1d948d9"
+    },
+    "Fiber13.lean": {
+      "command": [
+        "<workspace>/.tooling/lean-4.22.0-windows/bin/lean.exe",
+        "-DwarningAsError=true",
+        "--root=<workspace>/hadamard/lean",
+        "-o",
+        "<workspace>/tmp/hadamard-kg1im3ho/Fiber13.olean",
+        "<workspace>/hadamard/lean/Fiber13.lean"
+      ],
+      "exitCode": 0,
+      "stdout": "'Fiber13.symmetricCross' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Fiber13.crossParity' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Fiber13.mod48' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Fiber13.fixedBudget' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Fiber13.energyGap' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "sourceSHA256": "c858eb3d77cb9193716fc2bf6e5964eaeb0623766516fe3ec9759d6a52f73a78",
+      "objectSHA256": "ae12d03b96784eeadf12a5481276d18168bdd5a8de9d913b6ce1ae4418d6d186"
+    },
+    "Fiber23.lean": {
+      "command": [
+        "<workspace>/.tooling/lean-4.22.0-windows/bin/lean.exe",
+        "-DwarningAsError=true",
+        "--root=<workspace>/hadamard/lean",
+        "-o",
+        "<workspace>/tmp/hadamard-kg1im3ho/Fiber23.olean",
+        "<workspace>/hadamard/lean/Fiber23.lean"
+      ],
+      "exitCode": 0,
+      "stdout": "'Fiber23.expand' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Fiber23.total' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Fiber23.seven' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Fiber23.curvature' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Fiber23.crossBound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Fiber23.impossible' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Fiber23.compress' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Fiber23.noPair' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "sourceSHA256": "d73a823d7511a7101fdd7a7037bad5db17e7e5af682cb3cdb6dbd9259e0c5c30",
+      "objectSHA256": "bf1fc7f98a3d15268904d09d8d2970b8f1236cf535bbf68d157ebc4e5c6fd126"
+    },
+    "FiveFiber.lean": {
+      "command": [
+        "<workspace>/.tooling/lean-4.22.0-windows/bin/lean.exe",
+        "-DwarningAsError=true",
+        "--root=<workspace>/hadamard/lean",
+        "-o",
+        "<workspace>/tmp/hadamard-kg1im3ho/FiveFiber.olean",
+        "<workspace>/hadamard/lean/FiveFiber.lean"
+      ],
+      "exitCode": 0,
+      "stdout": "'FiveFiber.threeExceptions' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FiveFiber.centerCount' depends on axioms: [propext, Quot.sound]\n'FiveFiber.skewPair' depends on axioms: [propext, Quot.sound]\n'FiveFiber.noInvolution' depends on axioms: [propext, Quot.sound]\n'FiveFiber.scalarLimit' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FiveFiber.fourLimit' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FiveFiber.widthLimit' depends on axioms: [propext, Quot.sound]\n'FiveFiber.cycleLimit' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FiveFiber.twoFive' depends on axioms: [propext, Quot.sound]\n",
+      "stderr": "",
+      "sourceSHA256": "5546e5373852ef4b731793d7ab5b5b3112abf813f311ae8017edf12d2fc0fa9b",
+      "objectSHA256": "149d843a2d98758762a9916412dd5aaab28eb52086ba625c8d28b4c8ef9744d0"
+    },
+    "FixedQuartet.lean": {
+      "command": [
+        "<workspace>/.tooling/lean-4.22.0-windows/bin/lean.exe",
+        "-DwarningAsError=true",
+        "--root=<workspace>/hadamard/lean",
+        "-o",
+        "<workspace>/tmp/hadamard-kg1im3ho/FixedQuartet.olean",
+        "<workspace>/hadamard/lean/FixedQuartet.lean"
+      ],
+      "exitCode": 0,
+      "stdout": "'FixedQuartet.exceptionalParity' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FixedQuartet.exceptionalOrth' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "sourceSHA256": "4cd3510249e550000c42fd4f8ca39c90ef656499c2a1aeae78f0e36df24f84de",
+      "objectSHA256": "9e073191330f586daaa4f9d05d7129a2a9a16382295f0950fee5bbd5c56345af"
+    },
+    "FourRoots.lean": {
+      "command": [
+        "<workspace>/.tooling/lean-4.22.0-windows/bin/lean.exe",
+        "-DwarningAsError=true",
+        "--root=<workspace>/hadamard/lean",
+        "-o",
+        "<workspace>/tmp/hadamard-kg1im3ho/FourRoots.olean",
+        "<workspace>/hadamard/lean/FourRoots.lean"
+      ],
+      "exitCode": 0,
+      "stdout": "'FourRoots.threeSquares' depends on axioms: [propext]\n'FourRoots.compressionGaps' depends on axioms: [propext, Quot.sound]\n'FourRoots.compressionRange' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FourRoots.changes' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FourRoots.repeatedBlocks' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FourRoots.residualPrimes' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FourRoots.sixPoints' depends on axioms: [propext, Quot.sound]\n",
+      "stderr": "",
+      "sourceSHA256": "b2271d29994c00530b4238deaa6d541f1503ecc51ff2197fa7b46888ddf7a471",
+      "objectSHA256": "313b3b32446f7a1cc36f1757868eaabbb3d674a8bb8079812e0264e1b52806f4"
+    },
+    "Frequency.lean": {
+      "command": [
+        "<workspace>/.tooling/lean-4.22.0-windows/bin/lean.exe",
+        "-DwarningAsError=true",
+        "--root=<workspace>/hadamard/lean",
+        "-o",
+        "<workspace>/tmp/hadamard-kg1im3ho/Frequency.olean",
+        "<workspace>/hadamard/lean/Frequency.lean"
+      ],
+      "exitCode": 0,
+      "stdout": "'Frequency.sumParity' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Frequency.oddRow' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Frequency.binaryWeights' depends on axioms: [propext, Quot.sound]\n'Frequency.ticketBound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Frequency.noDiagonal' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Frequency.liftPair' depends on axioms: [propext, Quot.sound]\n'Frequency.jointGram' depends on axioms: [propext, Quot.sound]\n'Frequency.contrast' depends on axioms: [propext]\n'Frequency.line' depends on axioms: [propext]\n",
+      "stderr": "",
+      "sourceSHA256": "14866c089f2fe809516848715a5b4fca658903b1ee86b31048643c91045bcfe1",
+      "objectSHA256": "936555b660b2b17864866108265fd56aa664eb4f879e9d5bef17a3e0bd5ffaf8"
+    },
+    "GeneralTail.lean": {
+      "command": [
+        "<workspace>/.tooling/lean-4.22.0-windows/bin/lean.exe",
+        "-DwarningAsError=true",
+        "--root=<workspace>/hadamard/lean",
+        "-o",
+        "<workspace>/tmp/hadamard-kg1im3ho/GeneralTail.olean",
+        "<workspace>/hadamard/lean/GeneralTail.lean"
+      ],
+      "exitCode": 0,
+      "stdout": "'GeneralTail.overlap' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GeneralTail.evenRow' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GeneralTail.commonSupport' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GeneralTail.mixedProduct' depends on axioms: [propext, Quot.sound]\n'GeneralTail.projected' depends on axioms: [propext]\n'GeneralTail.halves' depends on axioms: [propext, Classical.choice, Quot.sound]\n'GeneralTail.noSplit' depends on axioms: [propext, Quot.sound]\n'GeneralTail.crossParity' depends on axioms: [propext, Quot.sound]\n'GeneralTail.uniformTile' depends on axioms: [propext, Quot.sound]\n",
+      "stderr": "",
+      "sourceSHA256": "82b616fec29848bad3cc0736b4225d9e334bdb72547684ee50e6be23fec89ac0",
+      "objectSHA256": "41d17dc5e56fd492242e6ae9af34aa81b1cbf895a50a324ac4b6c33c6a4ad2cc"
+    },
+    "LargeFactor.lean": {
+      "command": [
+        "<workspace>/.tooling/lean-4.22.0-windows/bin/lean.exe",
+        "-DwarningAsError=true",
+        "--root=<workspace>/hadamard/lean",
+        "-o",
+        "<workspace>/tmp/hadamard-kg1im3ho/LargeFactor.olean",
+        "<workspace>/hadamard/lean/LargeFactor.lean"
+      ],
+      "exitCode": 0,
+      "stdout": "'LargeFactor.sameRootFromResidue' depends on axioms: [propext, Classical.choice, Quot.sound]\n'LargeFactor.oddMultipleFourForcesEqual' depends on axioms: [propext, Quot.sound]\n'LargeFactor.oddMultipleFourForcesEqualOn' depends on axioms: [propext, Quot.sound]\n'LargeFactor.centerEnergyContradiction' depends on axioms: [propext, Classical.choice, Quot.sound]\n'LargeFactor.zmodZeroGivesDvd' depends on axioms: [propext, Classical.choice, Quot.sound]\n'LargeFactor.smallMultipleIsZero' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "sourceSHA256": "f621ffcdb35de6d6b76b92f2502358a4f25b2287ffa45863792a7a3c3d761c35",
+      "objectSHA256": "3d76f44dbdcd90871e938799e919fc98e1dc9d4c4378b28cfb1ccae99e2059b4"
+    },
+    "Lift.lean": {
+      "command": [
+        "<workspace>/.tooling/lean-4.22.0-windows/bin/lean.exe",
+        "-DwarningAsError=true",
+        "--root=<workspace>/hadamard/lean",
+        "-o",
+        "<workspace>/tmp/hadamard-kg1im3ho/Lift.olean",
+        "<workspace>/hadamard/lean/Lift.lean"
+      ],
+      "exitCode": 0,
+      "stdout": "'Lift.actSkew' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Lift.actNorm' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Lift.actSquare' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Lift.projectionDot' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Lift.mixedProjection' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Lift.tiltedNorm' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "sourceSHA256": "1e1fbb5c9bd6a1b8d5ba56c9b4ea96c99b407bb162e0b2ff575c2d9e949aa2cb",
+      "objectSHA256": "39a94193d8169c9fb50634fe1349c9aad5c7766cf1d5df165f2cf2d8af6477fa"
+    },
+    "LongChains.lean": {
+      "command": [
+        "<workspace>/.tooling/lean-4.22.0-windows/bin/lean.exe",
+        "-DwarningAsError=true",
+        "--root=<workspace>/hadamard/lean",
+        "-o",
+        "<workspace>/tmp/hadamard-kg1im3ho/LongChains.olean",
+        "<workspace>/hadamard/lean/LongChains.lean"
+      ],
+      "exitCode": 0,
+      "stdout": "'LongChains.centralRun' depends on axioms: [propext, Classical.choice, Quot.sound]\n'LongChains.nonreturn' depends on axioms: [propext, Classical.choice, Quot.sound]\n'LongChains.noOrdinaryExit' depends on axioms: [propext, Classical.choice, Quot.sound]\n'LongChains.noEarlyV' depends on axioms: [propext, Classical.choice, Quot.sound]\n'LongChains.qCompression' depends on axioms: [propext, Classical.choice, Quot.sound]\n'LongChains.mixedBudget' depends on axioms: [propext, Quot.sound]\n'LongChains.pairedBudget' depends on axioms: [propext, Quot.sound]\n'LongChains.threeQuarters' depends on axioms: [propext, Quot.sound]\n'LongChains.firstW' depends on axioms: [propext, Quot.sound]\n'LongChains.residueLine' depends on axioms: [propext, Classical.choice, Quot.sound]\n'LongChains.jointEnergy' depends on axioms: [propext, Classical.choice, Quot.sound]\n'LongChains.enoughColumns' depends on axioms: [propext, Quot.sound]\n'LongChains.twoThirds' depends on axioms: [propext, Quot.sound]\n'LongChains.firstShellBudget' depends on axioms: [propext, Classical.choice, Quot.sound]\n'LongChains.tightCase' depends on axioms: [propext, Classical.choice, Quot.sound]\n'LongChains.oppositeCase' depends on axioms: [propext, Classical.choice, Quot.sound]\n'LongChains.strongJointEnergy' depends on axioms: [propext, Classical.choice, Quot.sound]\n'LongChains.combinedContradiction' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "sourceSHA256": "7c198e0b3dff4fa5703156f52da814427a81ec8f6c1ff82adce28d4cf542c191",
+      "objectSHA256": "48f11d1f066eec83caf44de6ac0d2e77e5d8d78b71fa9dba5c39ef5f1af9b1ce"
+    },
+    "MomentOrbits.lean": {
+      "command": [
+        "<workspace>/.tooling/lean-4.22.0-windows/bin/lean.exe",
+        "-DwarningAsError=true",
+        "--root=<workspace>/hadamard/lean",
+        "-o",
+        "<workspace>/tmp/hadamard-kg1im3ho/MomentOrbits.olean",
+        "<workspace>/hadamard/lean/MomentOrbits.lean"
+      ],
+      "exitCode": 0,
+      "stdout": "'MomentOrbits.rationalGap' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MomentOrbits.smallOrbitGap' depends on axioms: [propext]\n",
+      "stderr": "",
+      "sourceSHA256": "c67d8f75d2fc10fee3aab4b5fe6ec8f798824d167e0a7154035d9fbd17b62941",
+      "objectSHA256": "de0252245867c8bf9955a372d8efd6f42a10838975e5742842bc3ee9b1fa6d16"
+    },
+    "OddLayers.lean": {
+      "command": [
+        "<workspace>/.tooling/lean-4.22.0-windows/bin/lean.exe",
+        "-DwarningAsError=true",
+        "--root=<workspace>/hadamard/lean",
+        "-o",
+        "<workspace>/tmp/hadamard-kg1im3ho/OddLayers.olean",
+        "<workspace>/hadamard/lean/OddLayers.lean"
+      ],
+      "exitCode": 0,
+      "stdout": "'OddLayers.midpoint' depends on axioms: [propext, Classical.choice, Quot.sound]\n'OddLayers.flip' depends on axioms: [propext, Classical.choice, Quot.sound]\n'OddLayers.layerCount' depends on axioms: [propext, Quot.sound]\n'OddLayers.roots' depends on axioms: [propext, Quot.sound]\n'OddLayers.firstRow' depends on axioms: [propext, Classical.choice, Quot.sound]\n'OddLayers.neighbor' depends on axioms: [propext, Quot.sound]\n'OddLayers.fourCycles' depends on axioms: [propext, Classical.choice, Quot.sound]\n'OddLayers.cyclic3452' depends on axioms: [propext, Quot.sound]\n'OddLayers.projection' depends on axioms: [propext, Classical.choice, Quot.sound]\n'OddLayers.evenColumn' depends on axioms: [propext, Quot.sound]\n'OddLayers.volumeFactor' depends on axioms: [propext, Classical.choice, Quot.sound]\n'OddLayers.twelve' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "sourceSHA256": "2d5bedc7c90e7ee1ee53d7f01a6c5a26eb8523989669d66163f09cff60cc7513",
+      "objectSHA256": "31c753475f8011a2a04260c0131dd63e18812c6e8618130e01a79f89b81aeb87"
+    },
+    "OddShells.lean": {
+      "command": [
+        "<workspace>/.tooling/lean-4.22.0-windows/bin/lean.exe",
+        "-DwarningAsError=true",
+        "--root=<workspace>/hadamard/lean",
+        "-o",
+        "<workspace>/tmp/hadamard-kg1im3ho/OddShells.olean",
+        "<workspace>/hadamard/lean/OddShells.lean"
+      ],
+      "exitCode": 0,
+      "stdout": "'OddShells.projectionMean' depends on axioms: [propext, Classical.choice, Quot.sound]\n'OddShells.shiftProduct' depends on axioms: [propext, Classical.choice, Quot.sound]\n'OddShells.informationBound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'OddShells.walshVanish' depends on axioms: [propext, Classical.choice, Quot.sound]\n'OddShells.highRank' depends on axioms: [propext, Classical.choice, Quot.sound]\n'OddShells.lowRank' depends on axioms: [propext, Classical.choice, Quot.sound]\n'OddShells.uniformError' depends on axioms: [propext, Classical.choice, Quot.sound]\n'OddShells.relativeError' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "sourceSHA256": "3d8b70a913cf84383902b924e2c8166fe937d1d49dd4cd61043b2f8df45ddd8d",
+      "objectSHA256": "a4e29a2ea76b19d9a6bdbf82a60edeb17cc50e54ebc5fc4bc655e81ff2398f89"
+    },
+    "Period.lean": {
+      "command": [
+        "<workspace>/.tooling/lean-4.22.0-windows/bin/lean.exe",
+        "-DwarningAsError=true",
+        "--root=<workspace>/hadamard/lean",
+        "-o",
+        "<workspace>/tmp/hadamard-kg1im3ho/Period.olean",
+        "<workspace>/hadamard/lean/Period.lean"
+      ],
+      "exitCode": 0,
+      "stdout": "'Period.fixedTable' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Period.propagate' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Period.induced' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Period.nonsquare' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Period.skewDet' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Period.skewNotTwo' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Period.normAnisotropic' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Period.polarIdentity' depends on axioms: [propext, Quot.sound]\n'Period.lineFree' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "sourceSHA256": "1c5a5bd3c7494efbcdb8b5237f690d412ed7d19ef62b2d2ad761a7ea1ddfa333",
+      "objectSHA256": "f9459100714a53e43232f3812d76e4c2ad344944fbc5b8076f063cc359fcd89f"
+    },
+    "PrefixBound.lean": {
+      "command": [
+        "<workspace>/.tooling/lean-4.22.0-windows/bin/lean.exe",
+        "-DwarningAsError=true",
+        "--root=<workspace>/hadamard/lean",
+        "-o",
+        "<workspace>/tmp/hadamard-kg1im3ho/PrefixBound.olean",
+        "<workspace>/hadamard/lean/PrefixBound.lean"
+      ],
+      "exitCode": 0,
+      "stdout": "'PrefixBound.minorant' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PrefixBound.totalBudget' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PrefixBound.zeroFibre' depends on axioms: [propext, Quot.sound]\n'PrefixBound.normalizedOverlap' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PrefixBound.sparseAverage' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PrefixBound.scaledBudget' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PrefixBound.walshBudget' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PrefixBound.linearGain' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PrefixBound.threeWeights' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PrefixBound.entropyCorrection' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "sourceSHA256": "b65bef555dfbf62725a8ec8bd3633a262a734778a967f210312b85746a41d529",
+      "objectSHA256": "65ce4a9cfc13cfff736054500b2ed115e8dd48922054ed2dfe7f4d4bdd41871a"
+    },
+    "PrimeRigidity.lean": {
+      "command": [
+        "<workspace>/.tooling/lean-4.22.0-windows/bin/lean.exe",
+        "-DwarningAsError=true",
+        "--root=<workspace>/hadamard/lean",
+        "-o",
+        "<workspace>/tmp/hadamard-kg1im3ho/PrimeRigidity.olean",
+        "<workspace>/hadamard/lean/PrimeRigidity.lean"
+      ],
+      "exitCode": 0,
+      "stdout": "'PrimeRigidity.localRoot' depends on axioms: [propext]\n'PrimeRigidity.smallDifference' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PrimeRigidity.squareGap' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PrimeRigidity.evenObstruction' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PrimeRigidity.descent' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PrimeRigidity.inverseStep' depends on axioms: [propext, Quot.sound]\n",
+      "stderr": "",
+      "sourceSHA256": "6e8d5ea404371cb5b2c6ada122d46e4ff60bf41cbbfe928895651da25f1bdf28",
+      "objectSHA256": "57b730c027e8291944f8f714c3505fa06ef7f2ff86a4d741f6377fa1a9f1d752"
+    },
+    "ProperWalsh.lean": {
+      "command": [
+        "<workspace>/.tooling/lean-4.22.0-windows/bin/lean.exe",
+        "-DwarningAsError=true",
+        "--root=<workspace>/hadamard/lean",
+        "-o",
+        "<workspace>/tmp/hadamard-kg1im3ho/ProperWalsh.olean",
+        "<workspace>/hadamard/lean/ProperWalsh.lean"
+      ],
+      "exitCode": 0,
+      "stdout": "'ProperWalsh.constantDistance' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ProperWalsh.differenceRank' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ProperWalsh.sumRank' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ProperWalsh.diagonalRepair' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ProperWalsh.basisAverage' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ProperWalsh.majorityRank' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ProperWalsh.rankExponents' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ProperWalsh.pairExpansion' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ProperWalsh.exceptionalMass' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ProperWalsh.threeSmallBiases' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ProperWalsh.highRankSum' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ProperWalsh.rowShell' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "sourceSHA256": "e273875f1143ebd3c61dc9d5b2224e8262a9abc03c2dd9e51356fb1457fec405",
+      "objectSHA256": "a4d896ac72afa58bf48856914971443c42eab5e09e956ff1f441a6656e315951"
+    },
+    "QuarterParity.lean": {
+      "command": [
+        "<workspace>/.tooling/lean-4.22.0-windows/bin/lean.exe",
+        "-DwarningAsError=true",
+        "--root=<workspace>/hadamard/lean",
+        "-o",
+        "<workspace>/tmp/hadamard-kg1im3ho/QuarterParity.olean",
+        "<workspace>/hadamard/lean/QuarterParity.lean"
+      ],
+      "exitCode": 0,
+      "stdout": "'QuarterParity.tile' depends on axioms: [propext, Classical.choice, Quot.sound]\n'QuarterParity.signedParity' depends on axioms: [propext, Classical.choice, Quot.sound]\n'QuarterParity.impossibleRow' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "sourceSHA256": "e6f9d1aa2325ecc4144b613e34a4f688d524fea14131c0c795a7cee3c80a0b36",
+      "objectSHA256": "013e771a7af1e6a6a0c5ebe4deaa90284db1178877554de3d790d3e06810b09d"
+    },
+    "QuarterTable.lean": {
+      "command": [
+        "<workspace>/.tooling/lean-4.22.0-windows/bin/lean.exe",
+        "-DwarningAsError=true",
+        "--root=<workspace>/hadamard/lean",
+        "-o",
+        "<workspace>/tmp/hadamard-kg1im3ho/QuarterTable.olean",
+        "<workspace>/hadamard/lean/QuarterTable.lean"
+      ],
+      "exitCode": 0,
+      "stdout": "'QuarterTable.noWhole' depends on axioms: [propext, Classical.choice, Quot.sound]\n'QuarterTable.noHalves' depends on axioms: [propext, Classical.choice, Quot.sound]\n'QuarterTable.liftedDifferences' depends on axioms: [propext, Classical.choice, Quot.sound]\n'QuarterTable.integralNumerator' depends on axioms: [propext, Classical.choice, Quot.sound]\n'QuarterTable.positiveColumns' depends on axioms: [propext, Classical.choice, Quot.sound]\n'QuarterTable.margins' depends on axioms: [propext, Classical.choice, Quot.sound]\n'QuarterTable.allDirections' depends on axioms: [propext, Quot.sound]\n'QuarterTable.widths' depends on axioms: [propext, Classical.choice, Quot.sound]\n'QuarterTable.size' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "sourceSHA256": "a234b5b5679a39ff9936c502e5cbd7974ccbd6243a275d3865af4433183dec9e",
+      "objectSHA256": "98d778ab97b39c817dbacb4561822e172272ce9a726fd3fbad1ff718ee97faa4"
+    },
+    "QuarticShell.lean": {
+      "command": [
+        "<workspace>/.tooling/lean-4.22.0-windows/bin/lean.exe",
+        "-DwarningAsError=true",
+        "--root=<workspace>/hadamard/lean",
+        "-o",
+        "<workspace>/tmp/hadamard-kg1im3ho/QuarticShell.olean",
+        "<workspace>/hadamard/lean/QuarticShell.lean"
+      ],
+      "exitCode": 0,
+      "stdout": "'QuarticShell.midpoint' depends on axioms: [propext, Classical.choice, Quot.sound]\n'QuarticShell.perpendicular' depends on axioms: [propext, Quot.sound]\n'QuarticShell.projectedD' depends on axioms: [propext, Classical.choice, Quot.sound]\n'QuarticShell.centerBound' depends on axioms: [propext, Quot.sound]\n'QuarticShell.neighborBound' depends on axioms: [propext, Quot.sound]\n'QuarticShell.varianceBound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'QuarticShell.secondShell' depends on axioms: [propext, Classical.choice, Quot.sound]\n'QuarticShell.polynomialOrder' depends on axioms: [propext, Classical.choice, Quot.sound]\n'QuarticShell.oneSlot' depends on axioms: [propext, Classical.choice, Quot.sound]\n'QuarticShell.cubicRank' depends on axioms: [propext, Quot.sound]\n",
+      "stderr": "",
+      "sourceSHA256": "0be8b606ef172d2738370050caed7f30e80b349eb1b63706e3633478833e642a",
+      "objectSHA256": "f3c0558a4267d532093f8be26ecd5cbcce2d9b8e548c5a2a9e82029dca144b26"
+    },
+    "ReflectionPair.lean": {
+      "command": [
+        "<workspace>/.tooling/lean-4.22.0-windows/bin/lean.exe",
+        "-DwarningAsError=true",
+        "--root=<workspace>/hadamard/lean",
+        "-o",
+        "<workspace>/tmp/hadamard-kg1im3ho/ReflectionPair.olean",
+        "<workspace>/hadamard/lean/ReflectionPair.lean"
+      ],
+      "exitCode": 0,
+      "stdout": "'ReflectionPair.liftSquares' depends on axioms: [propext, Quot.sound]\n'ReflectionPair.weightCarry' depends on axioms: [propext, Quot.sound]\n'ReflectionPair.twoRoots' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ReflectionPair.zeroBranch' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ReflectionPair.fixedTwice' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ReflectionPair.compressionGap' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ReflectionPair.traceGap' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ReflectionPair.squareModNine' depends on axioms: [propext, Quot.sound]\n'ReflectionPair.noTwoSquares' depends on axioms: [propext, Quot.sound]\n",
+      "stderr": "",
+      "sourceSHA256": "d5bee367b20e59d9bded46a48fd6003144b3f3ebdac1012be4d8fcb69f558fb1",
+      "objectSHA256": "41e325f48de03b6ec6b5b3f6bcc5bf939497d57f564067267e00374ae7ceb38e"
+    },
+    "Regular.lean": {
+      "command": [
+        "<workspace>/.tooling/lean-4.22.0-windows/bin/lean.exe",
+        "-DwarningAsError=true",
+        "--root=<workspace>/hadamard/lean",
+        "-o",
+        "<workspace>/tmp/hadamard-kg1im3ho/Regular.olean",
+        "<workspace>/hadamard/lean/Regular.lean"
+      ],
+      "exitCode": 0,
+      "stdout": "'Regular.nn' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Regular.pp' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Regular.cc' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Regular.nc' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Regular.pc' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Regular.np' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Regular.pn' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Regular.negateLeft' depends on axioms: [propext, Quot.sound]\n'Regular.negateRight' depends on axioms: [propext, Quot.sound]\n'Regular.gram' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Regular.plusSum' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Regular.minusSum' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Regular.rightSum' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Regular.reflectedSum' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Regular.rowSums' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Regular.columnSums' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Regular.signs' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "sourceSHA256": "78a28e653658979cf13c1973c3ee350372e17132e1e5a5e42b506e6781f4df11",
+      "objectSHA256": "feb61b2bb0510dfe668a7cf06843ea71ca4f8a1abeb04e22649cb2e45a9c9ebe"
+    },
+    "RepairBounds.lean": {
+      "command": [
+        "<workspace>/.tooling/lean-4.22.0-windows/bin/lean.exe",
+        "-DwarningAsError=true",
+        "--root=<workspace>/hadamard/lean",
+        "-o",
+        "<workspace>/tmp/hadamard-kg1im3ho/RepairBounds.olean",
+        "<workspace>/hadamard/lean/RepairBounds.lean"
+      ],
+      "exitCode": 0,
+      "stdout": "'RepairBounds.oneCoefficient' depends on axioms: [propext, Classical.choice, Quot.sound]\n'RepairBounds.columnBudget' depends on axioms: [propext, Classical.choice, Quot.sound]\n'RepairBounds.independenceMargins' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "sourceSHA256": "e926f4d5d9f70b096f0fdd5720ba39b69b279ddc637d1f2c57a413b7aeb88192",
+      "objectSHA256": "334379c175f774cac91d0b92b99da9d68cdceb8cd281a053e42c668f125e458c"
+    },
+    "Residual.lean": {
+      "command": [
+        "<workspace>/.tooling/lean-4.22.0-windows/bin/lean.exe",
+        "-DwarningAsError=true",
+        "--root=<workspace>/hadamard/lean",
+        "-o",
+        "<workspace>/tmp/hadamard-kg1im3ho/Residual.olean",
+        "<workspace>/hadamard/lean/Residual.lean"
+      ],
+      "exitCode": 0,
+      "stdout": "'Residual.oddSquare' depends on axioms: [propext, Quot.sound]\n'Residual.reducedSquare' depends on axioms: [propext, Quot.sound]\n'Residual.noSingleSquare' depends on axioms: [propext, Quot.sound]\n'Residual.noBalancedPairEnd' depends on axioms: [propext, Quot.sound]\n",
+      "stderr": "",
+      "sourceSHA256": "9053450f8dc583b005973f8553f339a78dae566b576d9a8cd01e281351e112eb",
+      "objectSHA256": "7e87ffbb32787491d6781cfce2cb06fe45f30452e2f4d17eb663776b1e09d887"
+    },
+    "Semiprime.lean": {
+      "command": [
+        "<workspace>/.tooling/lean-4.22.0-windows/bin/lean.exe",
+        "-DwarningAsError=true",
+        "--root=<workspace>/hadamard/lean",
+        "-o",
+        "<workspace>/tmp/hadamard-kg1im3ho/Semiprime.olean",
+        "<workspace>/hadamard/lean/Semiprime.lean"
+      ],
+      "exitCode": 0,
+      "stdout": "'Semiprime.adjacentCoprime' depends on axioms: [propext]\n'Semiprime.coprimeFourthFactors' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Semiprime.quarticAdjacentBranches' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Semiprime.fourthModThree' depends on axioms: [propext]\n'Semiprime.firstQuarticBranchForcesThree' depends on axioms: [propext, Quot.sound]\n'Semiprime.squareGap' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Semiprime.secondQuarticBranchImpossible' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Semiprime.semiprimeEndpoint' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "sourceSHA256": "0d46080fa0e83d9fd58e333e8879f371ff515c23ea65aa04ee983e55196c96e8",
+      "objectSHA256": "e16aaedd79e9d2ce44d45c46453775724e3c0c90759f77686f3daf464d02100a"
+    },
+    "ShadowDistance.lean": {
+      "command": [
+        "<workspace>/.tooling/lean-4.22.0-windows/bin/lean.exe",
+        "-DwarningAsError=true",
+        "--root=<workspace>/hadamard/lean",
+        "-o",
+        "<workspace>/tmp/hadamard-kg1im3ho/ShadowDistance.olean",
+        "<workspace>/hadamard/lean/ShadowDistance.lean"
+      ],
+      "exitCode": 0,
+      "stdout": "'ShadowDistance.cosets' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ShadowDistance.momentDegree' depends on axioms: [propext, Quot.sound]\n'ShadowDistance.shellPoint' depends on axioms: [propext, Quot.sound]\n'ShadowDistance.rankLayer' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ShadowDistance.positiveInner' depends on axioms: [propext, Quot.sound]\n'ShadowDistance.matchDegree' depends on axioms: [propext, Quot.sound]\n'ShadowDistance.traceCap' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ShadowDistance.topTerms' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ShadowDistance.nodeGap' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ShadowDistance.nodeRatio' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ShadowDistance.rankRatio' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ShadowDistance.correctedBasis' depends on axioms: [propext, Quot.sound]\n'ShadowDistance.threshold' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ShadowDistance.target' does not depend on any axioms\n",
+      "stderr": "",
+      "sourceSHA256": "cbfad6b8781f4f741ecfc501622436950043d35e95bc58150dd13000193e3848",
+      "objectSHA256": "3dc8260f4e54f0cbe53d091959223fcd94fde204f02ea6d96951bdc0b0bec02b"
+    },
+    "ShadowPositive.lean": {
+      "command": [
+        "<workspace>/.tooling/lean-4.22.0-windows/bin/lean.exe",
+        "-DwarningAsError=true",
+        "--root=<workspace>/hadamard/lean",
+        "-o",
+        "<workspace>/tmp/hadamard-kg1im3ho/ShadowPositive.olean",
+        "<workspace>/hadamard/lean/ShadowPositive.lean"
+      ],
+      "exitCode": 0,
+      "stdout": "'ShadowPositive.dropWeight' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ShadowPositive.dropUnique' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ShadowPositive.localCost' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ShadowPositive.productCost' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ShadowPositive.kernelCount' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ShadowPositive.truncate' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ShadowPositive.fiveLower' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ShadowPositive.oppositeOrbits' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "sourceSHA256": "e359e1e2877398607ef8a0f10faffdca39a900cc2636ed25f02d94931bae6c31",
+      "objectSHA256": "977f8369b866ba5764d1cafada7a62d120abbbed90c5a37d74e2c0e242c6c8c8"
+    },
+    "ShellEnergy.lean": {
+      "command": [
+        "<workspace>/.tooling/lean-4.22.0-windows/bin/lean.exe",
+        "-DwarningAsError=true",
+        "--root=<workspace>/hadamard/lean",
+        "-o",
+        "<workspace>/tmp/hadamard-kg1im3ho/ShellEnergy.olean",
+        "<workspace>/hadamard/lean/ShellEnergy.lean"
+      ],
+      "exitCode": 0,
+      "stdout": "'ShellEnergy.centralConstraint' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ShellEnergy.centralStep' depends on axioms: [propext, Quot.sound]\n'ShellEnergy.treeDivisibility' depends on axioms: [propext, Quot.sound]\n'ShellEnergy.classEnergy' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ShellEnergy.strictExponent' depends on axioms: [propext, Quot.sound]\n'ShellEnergy.componentBound' depends on axioms: [propext, Quot.sound]\n'ShellEnergy.energyRatio' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ShellEnergy.ternaryEdge' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ShellEnergy.witnessNine' depends on axioms: [propext]\n'ShellEnergy.ternaryGap' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ShellEnergy.order125' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "sourceSHA256": "05d893be8c87aa702294ccbf4714023168abfd80503bd3b87077b9397b66f8b8",
+      "objectSHA256": "0b783f4b419b5a4f908d074310d01d062a05dae311d5df094ae22d74195c7e50"
+    },
+    "ShiftBounds.lean": {
+      "command": [
+        "<workspace>/.tooling/lean-4.22.0-windows/bin/lean.exe",
+        "-DwarningAsError=true",
+        "--root=<workspace>/hadamard/lean",
+        "-o",
+        "<workspace>/tmp/hadamard-kg1im3ho/ShiftBounds.olean",
+        "<workspace>/hadamard/lean/ShiftBounds.lean"
+      ],
+      "exitCode": 0,
+      "stdout": "'ShiftBounds.symNormalize' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ShiftBounds.overlay' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ShiftBounds.antiNormalize' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ShiftBounds.involution' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ShiftBounds.traceZero' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ShiftBounds.localCost' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ShiftBounds.cutGap' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ShiftBounds.smallDimension' depends on axioms: [propext, Quot.sound]\n",
+      "stderr": "",
+      "sourceSHA256": "4a77065b7fcac912ad08879bcbb5e3ddb7d9715b8939f0b2be8e0fb572f7003d",
+      "objectSHA256": "0caab99ec51d08081ca2fc505e0d4f0c07c809485605f83349fc228d7ab56767"
+    },
+    "SliceBounds.lean": {
+      "command": [
+        "<workspace>/.tooling/lean-4.22.0-windows/bin/lean.exe",
+        "-DwarningAsError=true",
+        "--root=<workspace>/hadamard/lean",
+        "-o",
+        "<workspace>/tmp/hadamard-xa7mtdfm/SliceBounds.olean",
+        "<workspace>/hadamard/lean/SliceBounds.lean"
+      ],
+      "exitCode": 0,
+      "stdout": "'SliceBounds.maskLoss' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SliceBounds.centeredMass' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SliceBounds.zeroMass' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SliceBounds.conditionalMass' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SliceBounds.positiveMass' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "sourceSHA256": "f823bb032f211c931750cdcb71c50d8bee069060fcb1806d81ff61521be6364b",
+      "objectSHA256": "c3a2490486d0edb4d28a35f3e79613fa2b2fced132d2d3114909f00f7984ea81"
+    },
+    "SliceSpacing.lean": {
+      "command": [
+        "<workspace>/.tooling/lean-4.22.0-windows/bin/lean.exe",
+        "-DwarningAsError=true",
+        "--root=<workspace>/hadamard/lean",
+        "-o",
+        "<workspace>/tmp/hadamard-xa7mtdfm/SliceSpacing.olean",
+        "<workspace>/hadamard/lean/SliceSpacing.lean"
+      ],
+      "exitCode": 0,
+      "stdout": "'SliceSpacing.energy' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SliceSpacing.correlationTransform' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SliceSpacing.fourthMoment' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SliceSpacing.alternating' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SliceSpacing.evenKernelOrthogonal' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "sourceSHA256": "6599e761735a261ea6162460bcb7f520c833d9e26799f64817ce7505857a5d53",
+      "objectSHA256": "aa3f2b454a6cd6a71fe74908824dc80f6aceb009037a82c6b9ede23325212186"
+    },
+    "Spacing.lean": {
+      "command": [
+        "<workspace>/.tooling/lean-4.22.0-windows/bin/lean.exe",
+        "-DwarningAsError=true",
+        "--root=<workspace>/hadamard/lean",
+        "-o",
+        "<workspace>/tmp/hadamard-kg1im3ho/Spacing.olean",
+        "<workspace>/hadamard/lean/Spacing.lean"
+      ],
+      "exitCode": 0,
+      "stdout": "'Spacing.doubleExpansion' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Spacing.groupedPhase' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Spacing.activeCount' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "sourceSHA256": "5f6ea3399aeb70101c25ba1a4b7f1826570a5f75c311795d959f5dcf58d81804",
+      "objectSHA256": "2ef6c0ad5bfc28c14d8f84aeb5940f20f49c7e25b9483088210e7efbaf26bc77"
+    },
+    "SparseCover.lean": {
+      "command": [
+        "<workspace>/.tooling/lean-4.22.0-windows/bin/lean.exe",
+        "-DwarningAsError=true",
+        "--root=<workspace>/hadamard/lean",
+        "-o",
+        "<workspace>/tmp/hadamard-48z24f7s/SparseCover.olean",
+        "<workspace>/hadamard/lean/SparseCover.lean"
+      ],
+      "exitCode": 0,
+      "stdout": "'SparseCover.equalLabelMass' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseCover.weightedCS' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseCover.allocatedMass' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseCover.reverseMask' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseCover.reverseMass' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseCover.targetCS' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseCover.coverBound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseCover.labelBudget' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseCover.maskSecondMoment' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SparseCover.cubicCover' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "sourceSHA256": "d095adb97138d614e633b7ca6909d941953b75cba4a2d1fe6df7d3105b3dea66",
+      "objectSHA256": "6f96a66730670a4a7c164f3b2c90b3e8879980b06d2bf3ac250ea5b0e52f7433"
+    },
+    "Split.lean": {
+      "command": [
+        "<workspace>/.tooling/lean-4.22.0-windows/bin/lean.exe",
+        "-DwarningAsError=true",
+        "--root=<workspace>/hadamard/lean",
+        "-o",
+        "<workspace>/tmp/hadamard-kg1im3ho/Split.olean",
+        "<workspace>/hadamard/lean/Split.lean"
+      ],
+      "exitCode": 0,
+      "stdout": "'Split.tensorGram' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Split.mate' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Split.skewMate' depends on axioms: [propext, Quot.sound]\n'Split.sumSquares' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Split.coefficientBounds' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Split.oneDirection' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Split.imbalance' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Split.oddTemplate' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Split.balancedSquares' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Split.balancedOrdinary' depends on axioms: [propext, Quot.sound]\n",
+      "stderr": "",
+      "sourceSHA256": "e24937e7d83a130e60ac00d2b5cac40d6baaac39647e7da4b7fe6a8e4cfc3738",
+      "objectSHA256": "9e5b2e3720b9f96e1455db5bd3b532961ff0b249d7c3ed4afdd8a8b7b6a2873f"
+    },
+    "Tail.lean": {
+      "command": [
+        "<workspace>/.tooling/lean-4.22.0-windows/bin/lean.exe",
+        "-DwarningAsError=true",
+        "--root=<workspace>/hadamard/lean",
+        "-o",
+        "<workspace>/tmp/hadamard-kg1im3ho/Tail.olean",
+        "<workspace>/hadamard/lean/Tail.lean"
+      ],
+      "exitCode": 0,
+      "stdout": "'Tail.entries' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Tail.positive' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Tail.flipped' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Tail.double' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Tail.parallelogram' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Tail.squareGap' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Tail.scaleLeft' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Tail.tileBound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Tail.triangular' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Tail.balancedImpossible' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Tail.energyGap' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "sourceSHA256": "b25ce4d9d326e91a77a58613526a16118e767488e348e12c51b948ca3d6e0f63",
+      "objectSHA256": "e70deb6c7cc37731957228a3894e2c561dc599dea29346a9ee9102aff801583f"
+    },
+    "TurynCompression.lean": {
+      "command": [
+        "<workspace>/.tooling/lean-4.22.0-windows/bin/lean.exe",
+        "-DwarningAsError=true",
+        "--root=<workspace>/hadamard/lean",
+        "-o",
+        "<workspace>/tmp/hadamard-kg1im3ho/TurynCompression.olean",
+        "<workspace>/hadamard/lean/TurynCompression.lean"
+      ],
+      "exitCode": 0,
+      "stdout": "'TurynCompression.transfer' depends on axioms: [propext, Quot.sound]\n'TurynCompression.wrapSign' depends on axioms: [propext, Quot.sound]\n'TurynCompression.localOrders' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TurynCompression.fieldBudget' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TurynCompression.highOrder' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TurynCompression.collisionCount' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TurynCompression.robustPeak' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TurynCompression.blockGram' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TurynCompression.oddBlockGap' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "sourceSHA256": "29ced939ab7c5a62c15010cd30293d2e19a7d315931f9dade0c48059727145d7",
+      "objectSHA256": "1f5aec8c6b94b166b3c111e6ac7286265c38ab62465f6baec8f03f250246e292"
+    },
+    "TwinCompletion.lean": {
+      "command": [
+        "<workspace>/.tooling/lean-4.22.0-windows/bin/lean.exe",
+        "-DwarningAsError=true",
+        "--root=<workspace>/hadamard/lean",
+        "-o",
+        "<workspace>/tmp/hadamard-kg1im3ho/TwinCompletion.olean",
+        "<workspace>/hadamard/lean/TwinCompletion.lean"
+      ],
+      "exitCode": 0,
+      "stdout": "'TwinCompletion.tailIdentity' depends on axioms: [propext, Quot.sound]\n'TwinCompletion.rootChoices' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TwinCompletion.nonzeroAt' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TwinCompletion.symbolRecovery' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TwinCompletion.sameSign' depends on axioms: [propext]\n'TwinCompletion.pathLock' does not depend on any axioms\n'TwinCompletion.glue' depends on axioms: [propext, Quot.sound]\n'TwinCompletion.tripleLock' depends on axioms: [propext]\n'TwinCompletion.recoverPower' depends on axioms: [propext, Quot.sound]\n'TwinCompletion.powerSquare' depends on axioms: [propext, Quot.sound]\n'TwinCompletion.primeLift' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "sourceSHA256": "af4b2d2b4a78dfd7c67c20bd2bd1698b126a343608d271ad7fcaa2d5739ae7d7",
+      "objectSHA256": "f26e10d13f57af58b8b90ba767fac591f66c7f95f5602c81dda254c2d66bf45a"
+    },
+    "TwinEnergy.lean": {
+      "command": [
+        "<workspace>/.tooling/lean-4.22.0-windows/bin/lean.exe",
+        "-DwarningAsError=true",
+        "--root=<workspace>/hadamard/lean",
+        "-o",
+        "<workspace>/tmp/hadamard-kg1im3ho/TwinEnergy.olean",
+        "<workspace>/hadamard/lean/TwinEnergy.lean"
+      ],
+      "exitCode": 0,
+      "stdout": "'TwinEnergy.pairing' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TwinEnergy.split' depends on axioms: [propext, Quot.sound]\n'TwinEnergy.splitBound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TwinEnergy.stripTooLarge' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TwinEnergy.ratioBound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TwinEnergy.fiveCycle' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TwinEnergy.order35' depends on axioms: [propext, Quot.sound]\n",
+      "stderr": "",
+      "sourceSHA256": "8c3fd8262801a691f9fbd5f733350c23505844ce0cfd25a21be7efbb759e7e9a",
+      "objectSHA256": "ccf869f2360be2ff1e8f3bf0117c37a2492a76e85b17206047a1e9ecd2a449bd"
+    },
+    "TwoDirections.lean": {
+      "command": [
+        "<workspace>/.tooling/lean-4.22.0-windows/bin/lean.exe",
+        "-DwarningAsError=true",
+        "--root=<workspace>/hadamard/lean",
+        "-o",
+        "<workspace>/tmp/hadamard-kg1im3ho/TwoDirections.olean",
+        "<workspace>/hadamard/lean/TwoDirections.lean"
+      ],
+      "exitCode": 0,
+      "stdout": "'TwoDirections.allSigns' depends on axioms: [propext, Quot.sound]\n'TwoDirections.sumCongr' depends on axioms: [propext, Quot.sound]\n'TwoDirections.rowCongr' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TwoDirections.fixedParity' depends on axioms: [propext, Quot.sound]\n'TwoDirections.energy' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TwoDirections.channelParity' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TwoDirections.noExtraRow' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TwoDirections.differenceCost' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TwoDirections.exchangeBound' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+      "stderr": "",
+      "sourceSHA256": "7335a408a4307f155e2a69b381b98ce647472b63d8ce4e8f33e25caf7301948a",
+      "objectSHA256": "1ee756e75b94b6166223f1e30029491607cb3200bb0b702aac22cb0477ddc58d"
+    },
+    "Widths.lean": {
+      "command": [
+        "<workspace>/.tooling/lean-4.22.0-windows/bin/lean.exe",
+        "-DwarningAsError=true",
+        "--root=<workspace>/hadamard/lean",
+        "-o",
+        "<workspace>/tmp/hadamard-kg1im3ho/Widths.olean",
+        "<workspace>/hadamard/lean/Widths.lean"
+      ],
+      "exitCode": 0,
+      "stdout": "'Widths.upper' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Widths.lower' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Widths.height' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Widths.energyGap' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Widths.oddGram' depends on axioms: [propext, Quot.sound]\n",
+      "stderr": "",
+      "sourceSHA256": "383a89d75084f4173ffd2e07c2ee8f9a82f3afa8114088601a2f2f09577e8b5e",
+      "objectSHA256": "16327d43b010a88bbf85784ee601727014e68d15e2469760bc01f289bea3f040"
+    }
+  },
+  "reused": [
+    "Band.lean",
+    "Border.lean",
+    "ColourLift.lean",
+    "CompressedFamily.lean",
+    "CubicShell.lean",
+    "CycleShell.lean",
+    "CyclicRows.lean",
+    "DirectHalf.lean",
+    "DirectTransfer.lean",
+    "Fiber13.lean",
+    "Fiber23.lean",
+    "FiveFiber.lean",
+    "FixedQuartet.lean",
+    "FourRoots.lean",
+    "Frequency.lean",
+    "GeneralTail.lean",
+    "LargeFactor.lean",
+    "Lift.lean",
+    "LongChains.lean",
+    "MomentOrbits.lean",
+    "OddLayers.lean",
+    "OddShells.lean",
+    "Period.lean",
+    "PrefixBound.lean",
+    "PrimeRigidity.lean",
+    "ProperWalsh.lean",
+    "QuarterParity.lean",
+    "QuarterTable.lean",
+    "QuarticShell.lean",
+    "ReflectionPair.lean",
+    "Regular.lean",
+    "RepairBounds.lean",
+    "Residual.lean",
+    "Semiprime.lean",
+    "ShadowDistance.lean",
+    "ShadowPositive.lean",
+    "ShellEnergy.lean",
+    "ShiftBounds.lean",
+    "SliceBounds.lean",
+    "SliceSpacing.lean",
+    "Spacing.lean",
+    "Split.lean",
+    "Tail.lean",
+    "TurynCompression.lean",
+    "TwinCompletion.lean",
+    "TwinEnergy.lean",
+    "TwoDirections.lean",
+    "Widths.lean"
+  ],
+  "exitCode": 0
+}

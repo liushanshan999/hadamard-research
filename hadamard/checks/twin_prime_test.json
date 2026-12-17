@@ -1,0 +1,133 @@
+{
+  "source_sha256": {
+    "twin_prime_test.py": "65eb97118a58c9ef0837a0b28b72f9ea8dfa5644ed569e0ca8a2e7bbad3fcd26",
+    "twin_completion.json": "b0c674f142955d37147e57e7d602d5fcb7b26b1fa4d2656a7213ef42d3974a61"
+  },
+  "exhaustive": [
+    {
+      "p": 3,
+      "row_pairs": 10,
+      "positive_even_square_augmentation": {
+        "yes": 6
+      },
+      "distinct_targets_tested": 1
+    },
+    {
+      "p": 5,
+      "row_pairs": 136,
+      "positive_even_square_augmentation": {
+        "no": 50
+      },
+      "distinct_targets_tested": 2
+    },
+    {
+      "p": 7,
+      "row_pairs": 2080,
+      "positive_even_square_augmentation": {
+        "yes": 84,
+        "no": 147
+      },
+      "distinct_targets_tested": 6
+    },
+    {
+      "p": 11,
+      "row_pairs": 524800,
+      "positive_even_square_augmentation": {
+        "no": 206910
+      },
+      "distinct_targets_tested": 350
+    }
+  ],
+  "order3452_samples_only": [
+    {
+      "abs_sums": [
+        1,
+        57,
+        10
+      ],
+      "constant_coefficient_mod_p": 545,
+      "failed_pairs_out_of_431": 431
+    },
+    {
+      "abs_sums": [
+        7,
+        33,
+        34
+      ],
+      "constant_coefficient_mod_p": 372,
+      "failed_pairs_out_of_431": 431
+    },
+    {
+      "abs_sums": [
+        9,
+        49,
+        22
+      ],
+      "constant_coefficient_mod_p": 631,
+      "failed_pairs_out_of_431": 431
+    },
+    {
+      "abs_sums": [
+        11,
+        21,
+        38
+      ],
+      "constant_coefficient_mod_p": 589,
+      "failed_pairs_out_of_431": 431
+    },
+    {
+      "abs_sums": [
+        15,
+        55,
+        10
+      ],
+      "constant_coefficient_mod_p": 334,
+      "failed_pairs_out_of_431": 429
+    },
+    {
+      "abs_sums": [
+        21,
+        53,
+        10
+      ],
+      "constant_coefficient_mod_p": 826,
+      "failed_pairs_out_of_431": 430
+    },
+    {
+      "abs_sums": [
+        27,
+        37,
+        26
+      ],
+      "constant_coefficient_mod_p": 235,
+      "failed_pairs_out_of_431": 430
+    },
+    {
+      "abs_sums": [
+        29,
+        51,
+        2
+      ],
+      "constant_coefficient_mod_p": 158,
+      "failed_pairs_out_of_431": 429
+    },
+    {
+      "abs_sums": [
+        31,
+        39,
+        22
+      ],
+      "constant_coefficient_mod_p": 94,
+      "failed_pairs_out_of_431": 430
+    },
+    {
+      "abs_sums": [
+        35,
+        45,
+        10
+      ],
+      "constant_coefficient_mod_p": 499,
+      "failed_pairs_out_of_431": 431
+    }
+  ]
+}

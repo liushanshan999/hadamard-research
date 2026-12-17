@@ -1,0 +1,333 @@
+{
+  "method": "Bareiss, gcd of maximal minors, all odd characteristics",
+  "testedSets": 180371,
+  "testedMinors": 411888,
+  "outsideRange": null,
+  "rankFailures": 0,
+  "records": [
+    {
+      "p": 5,
+      "a": 1,
+      "normalizedSets": 1,
+      "minors": 1
+    },
+    {
+      "p": 5,
+      "a": 2,
+      "normalizedSets": 1,
+      "minors": 1
+    },
+    {
+      "p": 13,
+      "a": 1,
+      "normalizedSets": 1,
+      "minors": 1
+    },
+    {
+      "p": 13,
+      "a": 2,
+      "normalizedSets": 1,
+      "minors": 1
+    },
+    {
+      "p": 13,
+      "a": 3,
+      "normalizedSets": 11,
+      "minors": 14
+    },
+    {
+      "p": 17,
+      "a": 1,
+      "normalizedSets": 1,
+      "minors": 2
+    },
+    {
+      "p": 17,
+      "a": 2,
+      "normalizedSets": 1,
+      "minors": 1
+    },
+    {
+      "p": 17,
+      "a": 3,
+      "normalizedSets": 15,
+      "minors": 31
+    },
+    {
+      "p": 17,
+      "a": 4,
+      "normalizedSets": 105,
+      "minors": 203
+    },
+    {
+      "p": 29,
+      "a": 1,
+      "normalizedSets": 1,
+      "minors": 1
+    },
+    {
+      "p": 29,
+      "a": 2,
+      "normalizedSets": 1,
+      "minors": 1
+    },
+    {
+      "p": 29,
+      "a": 3,
+      "normalizedSets": 27,
+      "minors": 39
+    },
+    {
+      "p": 29,
+      "a": 4,
+      "normalizedSets": 351,
+      "minors": 896
+    },
+    {
+      "p": 29,
+      "a": 5,
+      "normalizedSets": 2925,
+      "minors": 6832
+    },
+    {
+      "p": 37,
+      "a": 1,
+      "normalizedSets": 1,
+      "minors": 1
+    },
+    {
+      "p": 37,
+      "a": 2,
+      "normalizedSets": 1,
+      "minors": 1
+    },
+    {
+      "p": 37,
+      "a": 3,
+      "normalizedSets": 35,
+      "minors": 59
+    },
+    {
+      "p": 37,
+      "a": 4,
+      "normalizedSets": 595,
+      "minors": 1258
+    },
+    {
+      "p": 37,
+      "a": 5,
+      "normalizedSets": 6545,
+      "minors": 14706
+    },
+    {
+      "p": 37,
+      "a": 6,
+      "normalizedSets": 52360,
+      "minors": 120528
+    },
+    {
+      "p": 41,
+      "a": 1,
+      "normalizedSets": 1,
+      "minors": 2
+    },
+    {
+      "p": 41,
+      "a": 2,
+      "normalizedSets": 1,
+      "minors": 1
+    },
+    {
+      "p": 41,
+      "a": 3,
+      "normalizedSets": 39,
+      "minors": 66
+    },
+    {
+      "p": 41,
+      "a": 4,
+      "normalizedSets": 741,
+      "minors": 1410
+    },
+    {
+      "p": 41,
+      "a": 5,
+      "normalizedSets": 9139,
+      "minors": 18986
+    },
+    {
+      "p": 41,
+      "a": 6,
+      "normalizedSets": 82251,
+      "minors": 180436
+    },
+    {
+      "p": 53,
+      "a": 1,
+      "normalizedSets": 1,
+      "minors": 1
+    },
+    {
+      "p": 53,
+      "a": 2,
+      "normalizedSets": 1,
+      "minors": 1
+    },
+    {
+      "p": 53,
+      "a": 3,
+      "normalizedSets": 51,
+      "minors": 114
+    },
+    {
+      "p": 53,
+      "a": 4,
+      "normalizedSets": 1275,
+      "minors": 3204
+    },
+    {
+      "p": 61,
+      "a": 1,
+      "normalizedSets": 1,
+      "minors": 1
+    },
+    {
+      "p": 61,
+      "a": 2,
+      "normalizedSets": 1,
+      "minors": 1
+    },
+    {
+      "p": 61,
+      "a": 3,
+      "normalizedSets": 59,
+      "minors": 188
+    },
+    {
+      "p": 61,
+      "a": 4,
+      "normalizedSets": 1711,
+      "minors": 4434
+    },
+    {
+      "p": 73,
+      "a": 1,
+      "normalizedSets": 1,
+      "minors": 4
+    },
+    {
+      "p": 73,
+      "a": 2,
+      "normalizedSets": 1,
+      "minors": 3
+    },
+    {
+      "p": 73,
+      "a": 3,
+      "normalizedSets": 71,
+      "minors": 224
+    },
+    {
+      "p": 73,
+      "a": 4,
+      "normalizedSets": 2485,
+      "minors": 7191
+    },
+    {
+      "p": 89,
+      "a": 1,
+      "normalizedSets": 1,
+      "minors": 2
+    },
+    {
+      "p": 89,
+      "a": 2,
+      "normalizedSets": 1,
+      "minors": 1
+    },
+    {
+      "p": 89,
+      "a": 3,
+      "normalizedSets": 87,
+      "minors": 159
+    },
+    {
+      "p": 89,
+      "a": 4,
+      "normalizedSets": 3741,
+      "minors": 8807
+    },
+    {
+      "p": 97,
+      "a": 1,
+      "normalizedSets": 1,
+      "minors": 4
+    },
+    {
+      "p": 97,
+      "a": 2,
+      "normalizedSets": 1,
+      "minors": 3
+    },
+    {
+      "p": 97,
+      "a": 3,
+      "normalizedSets": 95,
+      "minors": 313
+    },
+    {
+      "p": 97,
+      "a": 4,
+      "normalizedSets": 4465,
+      "minors": 12998
+    },
+    {
+      "p": 101,
+      "a": 1,
+      "normalizedSets": 1,
+      "minors": 1
+    },
+    {
+      "p": 101,
+      "a": 2,
+      "normalizedSets": 1,
+      "minors": 1
+    },
+    {
+      "p": 101,
+      "a": 3,
+      "normalizedSets": 99,
+      "minors": 223
+    },
+    {
+      "p": 101,
+      "a": 4,
+      "normalizedSets": 4851,
+      "minors": 14802
+    },
+    {
+      "p": 113,
+      "a": 1,
+      "normalizedSets": 1,
+      "minors": 2
+    },
+    {
+      "p": 113,
+      "a": 2,
+      "normalizedSets": 1,
+      "minors": 1
+    },
+    {
+      "p": 113,
+      "a": 3,
+      "normalizedSets": 111,
+      "minors": 246
+    },
+    {
+      "p": 113,
+      "a": 4,
+      "normalizedSets": 6105,
+      "minors": 13481
+    }
+  ]
+}

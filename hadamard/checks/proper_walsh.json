@@ -1,0 +1,4023 @@
+{
+  "command": "python -B -X utf8 hadamard/checks/proper_walsh.py",
+  "source_sha256": {
+    "proper_walsh.py": "f6eb390b454320775a072cc1264a79e49b7f382fa0691154fe9ba15d9a75f64c",
+    "twin_completion.py": "a17f2587ad8d01787814b5dce3ed1ec6d75c9ef2a7f04ea45717a98ec144714a",
+    "reflection_pair.py": "9493aa8761cd22c788d9f5b27135ee774e677c54ad0ebcba9a6956e3333890b1",
+    "colour_lift.py": "e85606edb70787a568faa30392f88c8b47b18ac07dfca5decdec99aaa02d02f7",
+    "moment_orbits.py": "896eccbd86e27c8f6a375b8c75c4a7fa67838c7c5b30cba0328adca5be05d118"
+  },
+  "numpy": "2.4.6",
+  "cases": [
+    {
+      "n": 3,
+      "reference": {
+        "q": 5,
+        "nonsquare": 2,
+        "generator": [
+          2,
+          3
+        ],
+        "masks": [
+          "0x6",
+          "0x6",
+          "0x6",
+          "0x0"
+        ],
+        "sums": [
+          -1,
+          -1,
+          -1,
+          3
+        ]
+      },
+      "proper_divisors": [
+        1
+      ],
+      "rows": {
+        "A": {
+          "cardinality": 3,
+          "outputs": 1,
+          "integer_outputs": 1
+        },
+        "C": {
+          "cardinality": 3,
+          "outputs": 1,
+          "integer_outputs": 1
+        },
+        "D": {
+          "cardinality": 1,
+          "outputs": 1,
+          "integer_outputs": 1
+        }
+      },
+      "total": 27,
+      "hits": 27,
+      "packed_bins": 1,
+      "mod8_completions_fixing_one": {
+        "A": {
+          "minimum": 9,
+          "maximum": 9,
+          "fixed_inputs": 3,
+          "fixed_inputs_without_completion": 0
+        },
+        "C": {
+          "minimum": 9,
+          "maximum": 9,
+          "fixed_inputs": 3,
+          "fixed_inputs_without_completion": 0
+        },
+        "D": {
+          "minimum": 27,
+          "maximum": 27,
+          "fixed_inputs": 1,
+          "fixed_inputs_without_completion": 0
+        }
+      },
+      "mod8_completions_fixing_two": {
+        "AA": {
+          "minimum": 3,
+          "maximum": 3,
+          "fixed_inputs": 9,
+          "fixed_inputs_without_completion": 0
+        },
+        "CD": {
+          "minimum": 9,
+          "maximum": 9,
+          "fixed_inputs": 3,
+          "fixed_inputs_without_completion": 0
+        },
+        "AC": {
+          "minimum": 3,
+          "maximum": 3,
+          "fixed_inputs": 9,
+          "fixed_inputs_without_completion": 0
+        },
+        "AD": {
+          "minimum": 9,
+          "maximum": 9,
+          "fixed_inputs": 3,
+          "fixed_inputs_without_completion": 0
+        }
+      },
+      "exact_hits": 27
+    },
+    {
+      "n": 7,
+      "reference": {
+        "q": 13,
+        "nonsquare": 2,
+        "generator": [
+          4,
+          1
+        ],
+        "masks": [
+          "0x24",
+          "0x24",
+          "0x3c",
+          "0x42"
+        ],
+        "sums": [
+          3,
+          3,
+          -1,
+          3
+        ]
+      },
+      "proper_divisors": [
+        1
+      ],
+      "rows": {
+        "A": {
+          "cardinality": 21,
+          "outputs": 3,
+          "integer_outputs": 3
+        },
+        "C": {
+          "cardinality": 35,
+          "outputs": 4,
+          "integer_outputs": 4
+        },
+        "D": {
+          "cardinality": 21,
+          "outputs": 3,
+          "integer_outputs": 3
+        }
+      },
+      "total": 324135,
+      "hits": 79233,
+      "packed_bins": 4,
+      "mod8_completions_fixing_one": {
+        "A": {
+          "minimum": 3773,
+          "maximum": 3773,
+          "fixed_inputs": 21,
+          "fixed_inputs_without_completion": 0
+        },
+        "C": {
+          "minimum": 2058,
+          "maximum": 2401,
+          "fixed_inputs": 35,
+          "fixed_inputs_without_completion": 0
+        },
+        "D": {
+          "minimum": 3773,
+          "maximum": 3773,
+          "fixed_inputs": 21,
+          "fixed_inputs_without_completion": 0
+        }
+      },
+      "mod8_completions_fixing_two": {
+        "AA": {
+          "minimum": 147,
+          "maximum": 196,
+          "fixed_inputs": 441,
+          "fixed_inputs_without_completion": 0
+        },
+        "CD": {
+          "minimum": 98,
+          "maximum": 147,
+          "fixed_inputs": 735,
+          "fixed_inputs_without_completion": 0
+        },
+        "AC": {
+          "minimum": 98,
+          "maximum": 147,
+          "fixed_inputs": 735,
+          "fixed_inputs_without_completion": 0
+        },
+        "AD": {
+          "minimum": 147,
+          "maximum": 196,
+          "fixed_inputs": 441,
+          "fixed_inputs_without_completion": 0
+        }
+      },
+      "exact_hits": 50421
+    },
+    {
+      "n": 9,
+      "reference": {
+        "q": 17,
+        "nonsquare": 3,
+        "generator": [
+          7,
+          13
+        ],
+        "masks": [
+          "0x186",
+          "0x186",
+          "0x84",
+          "0x17a"
+        ],
+        "sums": [
+          1,
+          1,
+          5,
+          -3
+        ]
+      },
+      "proper_divisors": [
+        1,
+        3
+      ],
+      "rows": {
+        "A": {
+          "cardinality": 9,
+          "outputs": 3,
+          "integer_outputs": 3
+        },
+        "C": {
+          "cardinality": 9,
+          "outputs": 3,
+          "integer_outputs": 3
+        },
+        "D": {
+          "cardinality": 27,
+          "outputs": 3,
+          "integer_outputs": 3
+        }
+      },
+      "total": 19683,
+      "hits": 5103,
+      "packed_bins": 4,
+      "mod8_completions_fixing_one": {
+        "A": {
+          "minimum": 567,
+          "maximum": 567,
+          "fixed_inputs": 9,
+          "fixed_inputs_without_completion": 0
+        },
+        "C": {
+          "minimum": 567,
+          "maximum": 567,
+          "fixed_inputs": 9,
+          "fixed_inputs_without_completion": 0
+        },
+        "D": {
+          "minimum": 189,
+          "maximum": 189,
+          "fixed_inputs": 27,
+          "fixed_inputs_without_completion": 0
+        }
+      },
+      "mod8_completions_fixing_two": {
+        "AA": {
+          "minimum": 54,
+          "maximum": 81,
+          "fixed_inputs": 81,
+          "fixed_inputs_without_completion": 0
+        },
+        "CD": {
+          "minimum": 18,
+          "maximum": 27,
+          "fixed_inputs": 243,
+          "fixed_inputs_without_completion": 0
+        },
+        "AC": {
+          "minimum": 54,
+          "maximum": 81,
+          "fixed_inputs": 81,
+          "fixed_inputs_without_completion": 0
+        },
+        "AD": {
+          "minimum": 18,
+          "maximum": 27,
+          "fixed_inputs": 243,
+          "fixed_inputs_without_completion": 0
+        }
+      },
+      "exact_hits": 2187
+    },
+    {
+      "n": 15,
+      "reference": {
+        "q": 29,
+        "nonsquare": 2,
+        "generator": [
+          10,
+          8
+        ],
+        "masks": [
+          "0x5e7a",
+          "0x5e7a",
+          "0x724e",
+          "0xdb0"
+        ],
+        "sums": [
+          -5,
+          -5,
+          -1,
+          3
+        ]
+      },
+      "proper_divisors": [
+        1,
+        3,
+        5
+      ],
+      "rows": {
+        "A": {
+          "cardinality": 5,
+          "outputs": 3,
+          "integer_outputs": 3
+        },
+        "C": {
+          "cardinality": 6,
+          "outputs": 5,
+          "integer_outputs": 5
+        },
+        "D": {
+          "cardinality": 6,
+          "outputs": 5,
+          "integer_outputs": 5
+        }
+      },
+      "total": 900,
+      "hits": 132,
+      "packed_bins": 8,
+      "mod8_completions_fixing_one": {
+        "A": {
+          "minimum": 20,
+          "maximum": 28,
+          "fixed_inputs": 5,
+          "fixed_inputs_without_completion": 0
+        },
+        "C": {
+          "minimum": 17,
+          "maximum": 25,
+          "fixed_inputs": 6,
+          "fixed_inputs_without_completion": 0
+        },
+        "D": {
+          "minimum": 17,
+          "maximum": 25,
+          "fixed_inputs": 6,
+          "fixed_inputs_without_completion": 0
+        }
+      },
+      "mod8_completions_fixing_two": {
+        "AA": {
+          "minimum": 4,
+          "maximum": 8,
+          "fixed_inputs": 25,
+          "fixed_inputs_without_completion": 0
+        },
+        "CD": {
+          "minimum": 0,
+          "maximum": 9,
+          "fixed_inputs": 36,
+          "fixed_inputs_without_completion": 16
+        },
+        "AC": {
+          "minimum": 1,
+          "maximum": 6,
+          "fixed_inputs": 30,
+          "fixed_inputs_without_completion": 0
+        },
+        "AD": {
+          "minimum": 1,
+          "maximum": 6,
+          "fixed_inputs": 30,
+          "fixed_inputs_without_completion": 0
+        }
+      },
+      "exact_hits": 34
+    },
+    {
+      "n": 21,
+      "reference": {
+        "q": 41,
+        "nonsquare": 3,
+        "generator": [
+          4,
+          13
+        ],
+        "masks": [
+          "0x2b350",
+          "0x2b350",
+          "0x1b1e36",
+          "0x4e1c8"
+        ],
+        "sums": [
+          5,
+          5,
+          -3,
+          5
+        ]
+      },
+      "proper_divisors": [
+        1,
+        3,
+        7
+      ],
+      "rows": {
+        "A": {
+          "cardinality": 53,
+          "outputs": 26,
+          "integer_outputs": 31
+        },
+        "C": {
+          "cardinality": 2,
+          "outputs": 2,
+          "integer_outputs": 2
+        },
+        "D": {
+          "cardinality": 18,
+          "outputs": 10,
+          "integer_outputs": 10
+        }
+      },
+      "total": 101124,
+      "hits": 3186,
+      "packed_bins": 32,
+      "mod8_completions_fixing_one": {
+        "A": {
+          "minimum": 42,
+          "maximum": 76,
+          "fixed_inputs": 53,
+          "fixed_inputs_without_completion": 0
+        },
+        "C": {
+          "minimum": 1593,
+          "maximum": 1593,
+          "fixed_inputs": 2,
+          "fixed_inputs_without_completion": 0
+        },
+        "D": {
+          "minimum": 168,
+          "maximum": 209,
+          "fixed_inputs": 18,
+          "fixed_inputs_without_completion": 0
+        }
+      },
+      "mod8_completions_fixing_two": {
+        "AA": {
+          "minimum": 0,
+          "maximum": 4,
+          "fixed_inputs": 2809,
+          "fixed_inputs_without_completion": 1736
+        },
+        "CD": {
+          "minimum": 80,
+          "maximum": 121,
+          "fixed_inputs": 36,
+          "fixed_inputs_without_completion": 0
+        },
+        "AC": {
+          "minimum": 21,
+          "maximum": 38,
+          "fixed_inputs": 106,
+          "fixed_inputs_without_completion": 0
+        },
+        "AD": {
+          "minimum": 0,
+          "maximum": 6,
+          "fixed_inputs": 954,
+          "fixed_inputs_without_completion": 52
+        }
+      },
+      "exact_hits": 114
+    },
+    {
+      "n": 27,
+      "reference": {
+        "q": 53,
+        "nonsquare": 2,
+        "generator": [
+          17,
+          41
+        ],
+        "masks": [
+          "0xb462d0",
+          "0xb462d0",
+          "0x5d861ba",
+          "0x2279e44"
+        ],
+        "sums": [
+          7,
+          7,
+          -1,
+          3
+        ]
+      },
+      "proper_divisors": [
+        1,
+        3,
+        9
+      ],
+      "rows": {
+        "A": {
+          "cardinality": 2187,
+          "outputs": 221,
+          "integer_outputs": 378
+        },
+        "C": {
+          "cardinality": 729,
+          "outputs": 123,
+          "integer_outputs": 135
+        },
+        "D": {
+          "cardinality": 2187,
+          "outputs": 221,
+          "integer_outputs": 360
+        }
+      },
+      "total": 7625597484987,
+      "hits": 29777850099,
+      "packed_bins": 256,
+      "mod8_completions_fixing_one": {
+        "A": {
+          "minimum": 13569282,
+          "maximum": 13686381,
+          "fixed_inputs": 2187,
+          "fixed_inputs_without_completion": 0
+        },
+        "C": {
+          "minimum": 40722642,
+          "maximum": 41057847,
+          "fixed_inputs": 729,
+          "fixed_inputs_without_completion": 0
+        },
+        "D": {
+          "minimum": 13522626,
+          "maximum": 13812201,
+          "fixed_inputs": 2187,
+          "fixed_inputs_without_completion": 0
+        }
+      },
+      "mod8_completions_fixing_two": {
+        "AA": {
+          "minimum": 5472,
+          "maximum": 7020,
+          "fixed_inputs": 4782969,
+          "fixed_inputs_without_completion": 0
+        },
+        "CD": {
+          "minimum": 17100,
+          "maximum": 26487,
+          "fixed_inputs": 1594323,
+          "fixed_inputs_without_completion": 0
+        },
+        "AC": {
+          "minimum": 17010,
+          "maximum": 19836,
+          "fixed_inputs": 1594323,
+          "fixed_inputs_without_completion": 0
+        },
+        "AD": {
+          "minimum": 5400,
+          "maximum": 6876,
+          "fixed_inputs": 4782969,
+          "fixed_inputs_without_completion": 0
+        }
+      },
+      "exact_hits": 18777339
+    },
+    {
+      "n": 45,
+      "reference": {
+        "q": 89,
+        "nonsquare": 3,
+        "generator": [
+          7,
+          85
+        ],
+        "masks": [
+          "0x12c8373b04d2",
+          "0x12c8373b04d2",
+          "0xa03973a7014",
+          "0x15fc68c58fea"
+        ],
+        "sums": [
+          5,
+          5,
+          9,
+          -7
+        ]
+      },
+      "proper_divisors": [
+        1,
+        3,
+        5,
+        9,
+        15
+      ],
+      "rows": {
+        "A": {
+          "cardinality": 121,
+          "outputs": 65,
+          "integer_outputs": 66
+        },
+        "C": {
+          "cardinality": 150,
+          "outputs": 83,
+          "integer_outputs": 85
+        },
+        "D": {
+          "cardinality": 750,
+          "outputs": 347,
+          "integer_outputs": 385
+        }
+      },
+      "total": 1647112500,
+      "hits": 808130,
+      "packed_bins": 2048,
+      "mod8_completions_fixing_one": {
+        "A": {
+          "minimum": 6240,
+          "maximum": 7316,
+          "fixed_inputs": 121,
+          "fixed_inputs_without_completion": 0
+        },
+        "C": {
+          "minimum": 4468,
+          "maximum": 6396,
+          "fixed_inputs": 150,
+          "fixed_inputs_without_completion": 0
+        },
+        "D": {
+          "minimum": 732,
+          "maximum": 1734,
+          "fixed_inputs": 750,
+          "fixed_inputs_without_completion": 0
+        }
+      },
+      "mod8_completions_fixing_two": {
+        "AA": {
+          "minimum": 14,
+          "maximum": 366,
+          "fixed_inputs": 14641,
+          "fixed_inputs_without_completion": 0
+        },
+        "CD": {
+          "minimum": 0,
+          "maximum": 235,
+          "fixed_inputs": 112500,
+          "fixed_inputs_without_completion": 39850
+        },
+        "AC": {
+          "minimum": 8,
+          "maximum": 92,
+          "fixed_inputs": 18150,
+          "fixed_inputs_without_completion": 0
+        },
+        "AD": {
+          "minimum": 0,
+          "maximum": 31,
+          "fixed_inputs": 90750,
+          "fixed_inputs_without_completion": 5760
+        }
+      },
+      "exact_hits": 1
+    },
+    {
+      "n": 51,
+      "reference": {
+        "q": 101,
+        "nonsquare": 2,
+        "generator": [
+          17,
+          89
+        ],
+        "masks": [
+          "0x30d566f66ab0c",
+          "0x30d566f66ab0c",
+          "0x41fda76e5bf82",
+          "0x3e025891a407c"
+        ],
+        "sums": [
+          -1,
+          -1,
+          -9,
+          11
+        ]
+      },
+      "proper_divisors": [
+        1,
+        3,
+        17
+      ],
+      "rows": {
+        "A": {
+          "cardinality": 163805,
+          "outputs": 29812,
+          "integer_outputs": 82003
+        },
+        "C": {
+          "cardinality": 4620,
+          "outputs": 812,
+          "integer_outputs": 814
+        },
+        "D": {
+          "cardinality": 11676,
+          "outputs": 5358,
+          "integer_outputs": 5882
+        }
+      },
+      "total": 1447406004751938000,
+      "hits": 44171569385976,
+      "packed_bins": 32768,
+      "mod8_completions_fixing_one": {
+        "A": {
+          "minimum": 269328600,
+          "maximum": 270005736,
+          "fixed_inputs": 163805,
+          "fixed_inputs_without_completion": 0
+        },
+        "C": {
+          "minimum": 9558732232,
+          "maximum": 9563607478,
+          "fixed_inputs": 4620,
+          "fixed_inputs_without_completion": 0
+        },
+        "D": {
+          "minimum": 3781034232,
+          "maximum": 3786598722,
+          "fixed_inputs": 11676,
+          "fixed_inputs_without_completion": 0
+        }
+      },
+      "mod8_completions_fixing_two": {
+        "AA": {
+          "minimum": 996,
+          "maximum": 2364,
+          "fixed_inputs": 26832078025,
+          "fixed_inputs_without_completion": 0
+        },
+        "CD": {
+          "minimum": 806208,
+          "maximum": 1175753,
+          "fixed_inputs": 53943120,
+          "fixed_inputs_without_completion": 0
+        },
+        "AC": {
+          "minimum": 55740,
+          "maximum": 60796,
+          "fixed_inputs": 756779100,
+          "fixed_inputs_without_completion": 0
+        },
+        "AD": {
+          "minimum": 20760,
+          "maximum": 25422,
+          "fixed_inputs": 1912587180,
+          "fixed_inputs_without_completion": 0
+        }
+      }
+    }
+  ],
+  "boxes": [
+    {
+      "n": 27,
+      "reference": {
+        "q": 53,
+        "nonsquare": 2,
+        "generator": [
+          17,
+          41
+        ],
+        "masks": [
+          "0xb462d0",
+          "0xb462d0",
+          "0x5d861ba",
+          "0x2279e44"
+        ],
+        "sums": [
+          7,
+          7,
+          -1,
+          3
+        ]
+      },
+      "axes": [
+        3
+      ],
+      "proper_divisors": [
+        1,
+        3,
+        9
+      ],
+      "tests": [
+        {
+          "b": 2,
+          "cells": 2,
+          "boxes": 9,
+          "covered": 18,
+          "uniform_line_sum_groups": 3,
+          "rows": {
+            "A": {
+              "anchor_multiplicity_histogram": [
+                [
+                  1,
+                  13
+                ],
+                [
+                  2,
+                  14
+                ]
+              ],
+              "translated_products_histogram": [
+                [
+                  8,
+                  4
+                ],
+                [
+                  16,
+                  12
+                ],
+                [
+                  32,
+                  4
+                ],
+                [
+                  64,
+                  3
+                ],
+                [
+                  128,
+                  4
+                ]
+              ],
+              "shift": 17,
+              "certified_rows": 128,
+              "replaced_anchors": [
+                18,
+                20,
+                21,
+                22,
+                23,
+                24,
+                25
+              ],
+              "alternate_mask": "0x340622d"
+            },
+            "C": {
+              "anchor_multiplicity_histogram": [
+                [
+                  1,
+                  15
+                ],
+                [
+                  2,
+                  12
+                ]
+              ],
+              "translated_products_histogram": [
+                [
+                  8,
+                  4
+                ],
+                [
+                  16,
+                  19
+                ],
+                [
+                  32,
+                  4
+                ]
+              ],
+              "shift": 3,
+              "certified_rows": 32,
+              "replaced_anchors": [
+                3,
+                7,
+                8,
+                10,
+                11
+              ],
+              "alternate_mask": "0x5c37c32"
+            },
+            "D": {
+              "anchor_multiplicity_histogram": [
+                [
+                  1,
+                  13
+                ],
+                [
+                  2,
+                  14
+                ]
+              ],
+              "translated_products_histogram": [
+                [
+                  16,
+                  11
+                ],
+                [
+                  32,
+                  14
+                ],
+                [
+                  64,
+                  2
+                ]
+              ],
+              "shift": 17,
+              "certified_rows": 64,
+              "replaced_anchors": [
+                17,
+                18,
+                20,
+                21,
+                24,
+                25
+              ],
+              "alternate_mask": "0x5119e89"
+            }
+          }
+        },
+        {
+          "b": 3,
+          "cells": 3,
+          "boxes": 9,
+          "covered": 27,
+          "uniform_line_sum_groups": 4,
+          "rows": {
+            "A": {
+              "anchor_multiplicity_histogram": [
+                [
+                  1,
+                  6
+                ],
+                [
+                  3,
+                  21
+                ]
+              ],
+              "translated_products_histogram": [
+                [
+                  2187,
+                  27
+                ]
+              ],
+              "shift": 0,
+              "certified_rows": 2187,
+              "replaced_anchors": [
+                0,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7
+              ],
+              "alternate_mask": "0x41c23d"
+            },
+            "C": {
+              "anchor_multiplicity_histogram": [
+                [
+                  1,
+                  9
+                ],
+                [
+                  3,
+                  18
+                ]
+              ],
+              "translated_products_histogram": [
+                [
+                  729,
+                  27
+                ]
+              ],
+              "shift": 0,
+              "certified_rows": 729,
+              "replaced_anchors": [
+                1,
+                2,
+                3,
+                6,
+                7,
+                8
+              ],
+              "alternate_mask": "0xc37576"
+            },
+            "D": {
+              "anchor_multiplicity_histogram": [
+                [
+                  1,
+                  6
+                ],
+                [
+                  3,
+                  21
+                ]
+              ],
+              "translated_products_histogram": [
+                [
+                  2187,
+                  27
+                ]
+              ],
+              "shift": 0,
+              "certified_rows": 2187,
+              "replaced_anchors": [
+                0,
+                1,
+                2,
+                3,
+                6,
+                7,
+                8
+              ],
+              "alternate_mask": "0x11113cf"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "n": 45,
+      "reference": {
+        "q": 89,
+        "nonsquare": 3,
+        "generator": [
+          7,
+          85
+        ],
+        "masks": [
+          "0x12c8373b04d2",
+          "0x12c8373b04d2",
+          "0xa03973a7014",
+          "0x15fc68c58fea"
+        ],
+        "sums": [
+          5,
+          5,
+          9,
+          -7
+        ]
+      },
+      "axes": [
+        3,
+        5
+      ],
+      "proper_divisors": [
+        1,
+        3,
+        5,
+        9,
+        15
+      ],
+      "tests": [
+        {
+          "b": 2,
+          "cells": 4,
+          "boxes": 6,
+          "covered": 24,
+          "uniform_line_sum_groups": 15,
+          "rows": {
+            "A": {
+              "anchor_multiplicity_histogram": [
+                [
+                  1,
+                  41
+                ],
+                [
+                  2,
+                  4
+                ]
+              ],
+              "translated_products_histogram": [
+                [
+                  1,
+                  22
+                ],
+                [
+                  2,
+                  22
+                ],
+                [
+                  4,
+                  1
+                ]
+              ],
+              "shift": 23,
+              "certified_rows": 4,
+              "replaced_anchors": [
+                41,
+                25
+              ],
+              "alternate_mask": "0x11cc352b0ce2"
+            },
+            "C": {
+              "anchor_multiplicity_histogram": [
+                [
+                  1,
+                  38
+                ],
+                [
+                  2,
+                  7
+                ]
+              ],
+              "translated_products_histogram": [
+                [
+                  1,
+                  14
+                ],
+                [
+                  2,
+                  20
+                ],
+                [
+                  4,
+                  11
+                ]
+              ],
+              "shift": 5,
+              "certified_rows": 4,
+              "replaced_anchors": [
+                5,
+                25
+              ],
+              "alternate_mask": "0xb07b52a3024"
+            },
+            "D": {
+              "anchor_multiplicity_histogram": [
+                [
+                  1,
+                  36
+                ],
+                [
+                  2,
+                  9
+                ]
+              ],
+              "translated_products_histogram": [
+                [
+                  1,
+                  6
+                ],
+                [
+                  2,
+                  24
+                ],
+                [
+                  4,
+                  15
+                ]
+              ],
+              "shift": 3,
+              "certified_rows": 4,
+              "replaced_anchors": [
+                21,
+                5
+              ],
+              "alternate_mask": "0x15ec08f5cfcb"
+            }
+          }
+        },
+        {
+          "b": 3,
+          "cells": 9,
+          "boxes": 3,
+          "covered": 27,
+          "uniform_line_sum_groups": 328,
+          "rows": {
+            "A": {
+              "anchor_multiplicity_histogram": [
+                [
+                  1,
+                  21
+                ],
+                [
+                  2,
+                  12
+                ],
+                [
+                  3,
+                  6
+                ],
+                [
+                  5,
+                  6
+                ]
+              ],
+              "translated_products_histogram": [
+                [
+                  1,
+                  3
+                ],
+                [
+                  4,
+                  6
+                ],
+                [
+                  5,
+                  12
+                ],
+                [
+                  6,
+                  18
+                ],
+                [
+                  10,
+                  6
+                ]
+              ],
+              "shift": 2,
+              "certified_rows": 10,
+              "replaced_anchors": [
+                2,
+                4
+              ],
+              "alternate_mask": "0x18e8272b0c72"
+            },
+            "C": {
+              "anchor_multiplicity_histogram": [
+                [
+                  1,
+                  18
+                ],
+                [
+                  2,
+                  9
+                ],
+                [
+                  3,
+                  12
+                ],
+                [
+                  5,
+                  6
+                ]
+              ],
+              "translated_products_histogram": [
+                [
+                  1,
+                  6
+                ],
+                [
+                  4,
+                  6
+                ],
+                [
+                  5,
+                  6
+                ],
+                [
+                  6,
+                  6
+                ],
+                [
+                  8,
+                  3
+                ],
+                [
+                  9,
+                  6
+                ],
+                [
+                  15,
+                  6
+                ],
+                [
+                  45,
+                  6
+                ]
+              ],
+              "shift": 1,
+              "certified_rows": 45,
+              "replaced_anchors": [
+                1,
+                2,
+                3
+              ],
+              "alternate_mask": "0x9051502787e"
+            },
+            "D": {
+              "anchor_multiplicity_histogram": [
+                [
+                  1,
+                  12
+                ],
+                [
+                  2,
+                  6
+                ],
+                [
+                  3,
+                  18
+                ],
+                [
+                  5,
+                  6
+                ],
+                [
+                  6,
+                  3
+                ]
+              ],
+              "translated_products_histogram": [
+                [
+                  3,
+                  6
+                ],
+                [
+                  6,
+                  6
+                ],
+                [
+                  9,
+                  6
+                ],
+                [
+                  12,
+                  6
+                ],
+                [
+                  15,
+                  6
+                ],
+                [
+                  24,
+                  3
+                ],
+                [
+                  45,
+                  12
+                ]
+              ],
+              "shift": 0,
+              "certified_rows": 45,
+              "replaced_anchors": [
+                0,
+                1,
+                2
+              ],
+              "alternate_mask": "0x14f26ed107fb"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "n": 51,
+      "reference": {
+        "q": 101,
+        "nonsquare": 2,
+        "generator": [
+          17,
+          89
+        ],
+        "masks": [
+          "0x30d566f66ab0c",
+          "0x30d566f66ab0c",
+          "0x41fda76e5bf82",
+          "0x3e025891a407c"
+        ],
+        "sums": [
+          -1,
+          -1,
+          -9,
+          11
+        ]
+      },
+      "axes": [
+        3,
+        17
+      ],
+      "proper_divisors": [
+        1,
+        3,
+        17
+      ],
+      "tests": [
+        {
+          "b": 2,
+          "cells": 4,
+          "boxes": 8,
+          "covered": 32,
+          "uniform_line_sum_groups": 15,
+          "rows": {
+            "A": {
+              "anchor_multiplicity_histogram": [
+                [
+                  1,
+                  41
+                ],
+                [
+                  2,
+                  10
+                ]
+              ],
+              "translated_products_histogram": [
+                [
+                  1,
+                  5
+                ],
+                [
+                  2,
+                  22
+                ],
+                [
+                  4,
+                  14
+                ],
+                [
+                  8,
+                  10
+                ]
+              ],
+              "shift": 1,
+              "certified_rows": 8,
+              "replaced_anchors": [
+                19,
+                31,
+                37
+              ],
+              "alternate_mask": "0x20ce2ef2eab45"
+            },
+            "C": {
+              "anchor_multiplicity_histogram": [
+                [
+                  1,
+                  49
+                ],
+                [
+                  2,
+                  2
+                ]
+              ],
+              "translated_products_histogram": [
+                [
+                  1,
+                  35
+                ],
+                [
+                  2,
+                  16
+                ]
+              ],
+              "shift": 3,
+              "certified_rows": 2,
+              "replaced_anchors": [
+                27
+              ],
+              "alternate_mask": "0x48fda3ee5bf82"
+            },
+            "D": {
+              "anchor_multiplicity_histogram": [
+                [
+                  1,
+                  49
+                ],
+                [
+                  2,
+                  2
+                ]
+              ],
+              "translated_products_histogram": [
+                [
+                  1,
+                  35
+                ],
+                [
+                  2,
+                  16
+                ]
+              ],
+              "shift": 3,
+              "certified_rows": 2,
+              "replaced_anchors": [
+                27
+              ],
+              "alternate_mask": "0x37025c11a407c"
+            }
+          }
+        },
+        {
+          "b": 3,
+          "cells": 9,
+          "boxes": 5,
+          "covered": 45,
+          "uniform_line_sum_groups": 328,
+          "rows": {
+            "A": {
+              "anchor_multiplicity_histogram": [
+                [
+                  1,
+                  12
+                ],
+                [
+                  2,
+                  18
+                ],
+                [
+                  3,
+                  6
+                ],
+                [
+                  5,
+                  15
+                ]
+              ],
+              "translated_products_histogram": [
+                [
+                  30,
+                  6
+                ],
+                [
+                  40,
+                  12
+                ],
+                [
+                  45,
+                  6
+                ],
+                [
+                  80,
+                  3
+                ],
+                [
+                  100,
+                  12
+                ],
+                [
+                  150,
+                  12
+                ]
+              ],
+              "shift": 2,
+              "certified_rows": 150,
+              "replaced_anchors": [
+                2,
+                11,
+                20,
+                29
+              ],
+              "alternate_mask": "0x4ce74f2ceb45"
+            },
+            "C": {
+              "anchor_multiplicity_histogram": [
+                [
+                  1,
+                  33
+                ],
+                [
+                  2,
+                  12
+                ],
+                [
+                  3,
+                  6
+                ]
+              ],
+              "translated_products_histogram": [
+                [
+                  2,
+                  6
+                ],
+                [
+                  3,
+                  12
+                ],
+                [
+                  4,
+                  15
+                ],
+                [
+                  6,
+                  12
+                ],
+                [
+                  12,
+                  6
+                ]
+              ],
+              "shift": 4,
+              "certified_rows": 12,
+              "replaced_anchors": [
+                4,
+                22,
+                40
+              ],
+              "alternate_mask": "0x47e5a7ec5a3f2"
+            },
+            "D": {
+              "anchor_multiplicity_histogram": [
+                [
+                  1,
+                  27
+                ],
+                [
+                  2,
+                  12
+                ],
+                [
+                  3,
+                  12
+                ]
+              ],
+              "translated_products_histogram": [
+                [
+                  4,
+                  3
+                ],
+                [
+                  6,
+                  18
+                ],
+                [
+                  9,
+                  12
+                ],
+                [
+                  12,
+                  18
+                ]
+              ],
+              "shift": 0,
+              "certified_rows": 12,
+              "replaced_anchors": [
+                0,
+                18,
+                27
+              ],
+              "alternate_mask": "0x37121c03a40ad"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "n": 715,
+      "reference": {
+        "q": 1429,
+        "nonsquare": 2,
+        "generator": [
+          17,
+          1417
+        ],
+        "masks": [
+          "0x48b707c83eb80118ec3574844bbf69a312e5670d278b42f2a31b3d8df09b7234dd1135068b053d4bcef6cc979e9336f73d2bca0d160ac88bb2c4ed90fb1bcd8c54f42d1e4b0e6a748c596fdd2212eac3718801d7c13e0ed120",
+          "0x48b707c83eb80118ec3574844bbf69a312e5670d278b42f2a31b3d8df09b7234dd1135068b053d4bcef6cc979e9336f73d2bca0d160ac88bb2c4ed90fb1bcd8c54f42d1e4b0e6a748c596fdd2212eac3718801d7c13e0ed120",
+          "0x34aab3b85ba01f8a482bde61694068351bc7423b3b7cf268e208103579026754b6630628fccbca754728bf9e9f979fd14e2ae53d33f1460c66d2ae6409eac081047164f3edcdc42e3d8ac160296867bd41251f805da1dcd552c",
+          "0x4b554c47a45fe075b7d4219e96bf97cae438bdc4c4830d971df7efca86fd98ab499cf9d70334358ab8d740616068602eb1d51ac2cc0eb9f3992d519bf6153f7efb8e9b0c12323bd1c2753e9fd6979842bedae07fa25e232aad2"
+        ],
+        "sums": [
+          23,
+          23,
+          31,
+          -29
+        ]
+      },
+      "axes": [
+        5,
+        11,
+        13
+      ],
+      "proper_divisors": [
+        1,
+        5,
+        11,
+        13,
+        55,
+        65,
+        143
+      ],
+      "tests": [
+        {
+          "b": 2,
+          "cells": 8,
+          "boxes": 60,
+          "covered": 480,
+          "uniform_line_sum_groups": 255,
+          "rows": {
+            "A": {
+              "anchor_multiplicity_histogram": [
+                [
+                  1,
+                  713
+                ],
+                [
+                  2,
+                  2
+                ]
+              ],
+              "translated_products_histogram": [
+                [
+                  1,
+                  595
+                ],
+                [
+                  2,
+                  120
+                ]
+              ],
+              "shift": 1,
+              "certified_rows": 2,
+              "replaced_anchors": [
+                637
+              ],
+              "alternate_mask": "0x48f717c83eb80118ec1574844bbf69a312e5670d278b42f2a31b3d8df09b7234dd1135068b053d4bcef6cc979e9336f73d2bca0d160ac88bb2c4ed90fb1bcd8c54f62d1e4b0e6a7488586fdd2212eac3738801d3c13e0ed120"
+            },
+            "C": {
+              "anchor_multiplicity_histogram": [
+                [
+                  1,
+                  707
+                ],
+                [
+                  2,
+                  8
+                ]
+              ],
+              "translated_products_histogram": [
+                [
+                  1,
+                  413
+                ],
+                [
+                  2,
+                  144
+                ],
+                [
+                  4,
+                  138
+                ],
+                [
+                  8,
+                  20
+                ]
+              ],
+              "shift": 28,
+              "certified_rows": 8,
+              "replaced_anchors": [
+                53,
+                169,
+                559
+              ],
+              "alternate_mask": "0x34aeb3b853a01f8a482bde716d4068351bc742333b7cf268e208103579026754b6630638fccbca7547289f969f979fd14e2bf53d33d1460c64d22e6449fac081057164f1cdcdc42e3d8ac561a96867bd41251c801da1dcd552c"
+            },
+            "D": {
+              "anchor_multiplicity_histogram": [
+                [
+                  1,
+                  707
+                ],
+                [
+                  2,
+                  8
+                ]
+              ],
+              "translated_products_histogram": [
+                [
+                  1,
+                  413
+                ],
+                [
+                  2,
+                  144
+                ],
+                [
+                  4,
+                  138
+                ],
+                [
+                  8,
+                  20
+                ]
+              ],
+              "shift": 28,
+              "certified_rows": 8,
+              "replaced_anchors": [
+                53,
+                169,
+                559
+              ],
+              "alternate_mask": "0x4b514c47ac5fe075b7d4218e92bf97cae438bdccc4830d971df7efca86fd98ab499cf9c70334358ab8d760696068602eb1d40ac2cc2eb9f39b2dd19bb6053f7efa8e9b0e32323bd1c2753a9e56979842bedae37fe25e232aad2"
+            }
+          }
+        },
+        {
+          "b": 3,
+          "cells": 27,
+          "boxes": 12,
+          "covered": 324,
+          "uniform_line_sum_groups": null,
+          "rows": {
+            "A": {
+              "anchor_multiplicity_histogram": [
+                [
+                  1,
+                  639
+                ],
+                [
+                  2,
+                  62
+                ],
+                [
+                  3,
+                  12
+                ],
+                [
+                  4,
+                  2
+                ]
+              ],
+              "translated_products_histogram": [
+                [
+                  1,
+                  178
+                ],
+                [
+                  2,
+                  220
+                ],
+                [
+                  3,
+                  50
+                ],
+                [
+                  4,
+                  112
+                ],
+                [
+                  6,
+                  54
+                ],
+                [
+                  8,
+                  56
+                ],
+                [
+                  9,
+                  2
+                ],
+                [
+                  12,
+                  18
+                ],
+                [
+                  16,
+                  11
+                ],
+                [
+                  32,
+                  2
+                ],
+                [
+                  36,
+                  6
+                ],
+                [
+                  48,
+                  6
+                ]
+              ],
+              "shift": 67,
+              "certified_rows": 48,
+              "replaced_anchors": [
+                397,
+                562,
+                72,
+                237
+              ],
+              "alternate_mask": "0x48b717c03eb80118ec3574864bbf69a352e5430d278b6272a35b3d8df09b6234cd113d064b053d6bcee6cc17de9336f73d2bca0d060ac88bb2e46db0fb1bcd8c14e46d9e4b0c6a76ac586f9d2612eac2718881d7c03e8ed120"
+            },
+            "C": {
+              "anchor_multiplicity_histogram": [
+                [
+                  1,
+                  560
+                ],
+                [
+                  2,
+                  115
+                ],
+                [
+                  3,
+                  20
+                ],
+                [
+                  4,
+                  12
+                ],
+                [
+                  5,
+                  8
+                ]
+              ],
+              "translated_products_histogram": [
+                [
+                  1,
+                  39
+                ],
+                [
+                  2,
+                  78
+                ],
+                [
+                  3,
+                  16
+                ],
+                [
+                  4,
+                  104
+                ],
+                [
+                  5,
+                  2
+                ],
+                [
+                  6,
+                  70
+                ],
+                [
+                  8,
+                  70
+                ],
+                [
+                  9,
+                  2
+                ],
+                [
+                  10,
+                  32
+                ],
+                [
+                  12,
+                  40
+                ],
+                [
+                  16,
+                  72
+                ],
+                [
+                  18,
+                  10
+                ],
+                [
+                  20,
+                  14
+                ],
+                [
+                  24,
+                  26
+                ],
+                [
+                  30,
+                  2
+                ],
+                [
+                  32,
+                  40
+                ],
+                [
+                  36,
+                  6
+                ],
+                [
+                  40,
+                  16
+                ],
+                [
+                  48,
+                  16
+                ],
+                [
+                  60,
+                  12
+                ],
+                [
+                  64,
+                  16
+                ],
+                [
+                  72,
+                  2
+                ],
+                [
+                  80,
+                  4
+                ],
+                [
+                  96,
+                  6
+                ],
+                [
+                  100,
+                  2
+                ],
+                [
+                  120,
+                  10
+                ],
+                [
+                  128,
+                  6
+                ],
+                [
+                  192,
+                  2
+                ]
+              ],
+              "shift": 38,
+              "certified_rows": 192,
+              "replaced_anchors": [
+                38,
+                233,
+                563,
+                593,
+                43,
+                208
+              ],
+              "alternate_mask": "0x34aab5b85b821fca482bdc71694068350bc742b3337cf268ea0a10357d026754b2732628bccbca7547202b9ebf979f914f2be53d33f1c62c74d22f6409e28081057164f1fdcdcc2e398ac561296a73bd41251d8059a1dc5542c"
+            },
+            "D": {
+              "anchor_multiplicity_histogram": [
+                [
+                  1,
+                  560
+                ],
+                [
+                  2,
+                  115
+                ],
+                [
+                  3,
+                  20
+                ],
+                [
+                  4,
+                  12
+                ],
+                [
+                  5,
+                  8
+                ]
+              ],
+              "translated_products_histogram": [
+                [
+                  1,
+                  39
+                ],
+                [
+                  2,
+                  78
+                ],
+                [
+                  3,
+                  16
+                ],
+                [
+                  4,
+                  104
+                ],
+                [
+                  5,
+                  2
+                ],
+                [
+                  6,
+                  70
+                ],
+                [
+                  8,
+                  70
+                ],
+                [
+                  9,
+                  2
+                ],
+                [
+                  10,
+                  32
+                ],
+                [
+                  12,
+                  40
+                ],
+                [
+                  16,
+                  72
+                ],
+                [
+                  18,
+                  10
+                ],
+                [
+                  20,
+                  14
+                ],
+                [
+                  24,
+                  26
+                ],
+                [
+                  30,
+                  2
+                ],
+                [
+                  32,
+                  40
+                ],
+                [
+                  36,
+                  6
+                ],
+                [
+                  40,
+                  16
+                ],
+                [
+                  48,
+                  16
+                ],
+                [
+                  60,
+                  12
+                ],
+                [
+                  64,
+                  16
+                ],
+                [
+                  72,
+                  2
+                ],
+                [
+                  80,
+                  4
+                ],
+                [
+                  96,
+                  6
+                ],
+                [
+                  100,
+                  2
+                ],
+                [
+                  120,
+                  10
+                ],
+                [
+                  128,
+                  6
+                ],
+                [
+                  192,
+                  2
+                ]
+              ],
+              "shift": 38,
+              "certified_rows": 192,
+              "replaced_anchors": [
+                38,
+                233,
+                563,
+                593,
+                43,
+                208
+              ],
+              "alternate_mask": "0x4b554a47a47de075b7d4238e96bf97caf438bd4ccc830d9715f5efca82fd98ab4d8cd9d74134358ab8dfd465406860eeb0d41ac2cc8e3d93892dd09af4157f7efa8e9b0e03323ad1c6f53e9ed6978c42bedae07fa65e21aaad2"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "n": 867,
+      "reference": {
+        "q": 1733,
+        "nonsquare": 2,
+        "generator": [
+          1454,
+          1412
+        ],
+        "masks": [
+          "0x1e804fee4dea1f2ed4bd68f556019e2bd8dbdbc519d80baeda4330d9f860d0b4dbd7aeebc571ae61f1c8153362524c448e30ef5a29a1f85945af70c7122324a46cca8138f86758ea3d775ebdb2d0b061f9b0cc25b75d01b98a3dbdb1bd479806aaf16bd2b74f857b277f20178",
+          "0x1e804fee4dea1f2ed4bd68f556019e2bd8dbdbc519d80baeda4330d9f860d0b4dbd7aeebc571ae61f1c8153362524c448e30ef5a29a1f85945af70c7122324a46cca8138f86758ea3d775ebdb2d0b061f9b0cc25b75d01b98a3dbdb1bd479806aaf16bd2b74f857b277f20178",
+          "0x2575008cde50d3a638a021235e4f7f2a431aa90c8b6c4992be2adb0303a9bbb82c754bf9d4f35b3c2cf6609a8fa7f04e93cf82680661086601641f3c9720fe5f159066f343cdacf2b9fd2ae341ddd95c0c0db547d499236d1309558c254fef27ac484051c65cb0a7b3100aea4",
+          "0x5a8aff7321af2c59c75fdedca1b080d5bce556f37493b66d41d524fcfc564447d38ab4062b0ca4c3d3099f6570580fb16c307d97f99ef799fe9be0c368df01a0ea6f990cbc32530d4602d51cbe2226a3f3f24ab82b66dc92ecf6aa73dab010d853b7bfae39a34f584ceff515a"
+        ],
+        "sums": [
+          -17,
+          -17,
+          39,
+          -37
+        ]
+      },
+      "axes": [
+        3,
+        17
+      ],
+      "proper_divisors": [
+        1,
+        3,
+        17,
+        51,
+        289
+      ],
+      "tests": [
+        {
+          "b": 2,
+          "cells": 4,
+          "boxes": 136,
+          "covered": 544,
+          "uniform_line_sum_groups": 15,
+          "rows": {
+            "A": {
+              "anchor_multiplicity_histogram": [
+                [
+                  1,
+                  765
+                ],
+                [
+                  2,
+                  102
+                ]
+              ],
+              "translated_products_histogram": [
+                [
+                  512,
+                  2
+                ],
+                [
+                  1024,
+                  10
+                ],
+                [
+                  2048,
+                  22
+                ],
+                [
+                  4096,
+                  66
+                ],
+                [
+                  8192,
+                  90
+                ],
+                [
+                  16384,
+                  99
+                ],
+                [
+                  32768,
+                  122
+                ],
+                [
+                  65536,
+                  100
+                ],
+                [
+                  131072,
+                  86
+                ],
+                [
+                  262144,
+                  82
+                ],
+                [
+                  524288,
+                  86
+                ],
+                [
+                  1048576,
+                  44
+                ],
+                [
+                  2097152,
+                  22
+                ],
+                [
+                  4194304,
+                  18
+                ],
+                [
+                  8388608,
+                  12
+                ],
+                [
+                  16777216,
+                  2
+                ],
+                [
+                  33554432,
+                  4
+                ]
+              ],
+              "shift": 23,
+              "certified_rows": 33554432,
+              "replaced_anchors": [
+                329,
+                126,
+                330,
+                534,
+                636,
+                738,
+                127,
+                332,
+                536,
+                231,
+                742,
+                29,
+                743,
+                234,
+                31,
+                235,
+                542,
+                135,
+                237,
+                341,
+                240,
+                241,
+                38,
+                243,
+                651
+              ],
+              "alternate_mask": "0x1e804fee45c21f2ed4df68f556019e2798dbdbc51dd8038ecc433059f964d274dbd78e40e9f1ae61f5dd70a362524c448eb02f5a29a1f8495daf70d7196384a46cc88050ec6758efab375ebdb2d002a9f9a84c25b71d61ba9a3dbdb9b0479a06aad13bf2b70f857f2d7f283f8"
+            },
+            "C": {
+              "anchor_multiplicity_histogram": [
+                [
+                  1,
+                  751
+                ],
+                [
+                  2,
+                  116
+                ]
+              ],
+              "translated_products_histogram": [
+                [
+                  256,
+                  2
+                ],
+                [
+                  512,
+                  4
+                ],
+                [
+                  1024,
+                  30
+                ],
+                [
+                  2048,
+                  26
+                ],
+                [
+                  4096,
+                  54
+                ],
+                [
+                  8192,
+                  36
+                ],
+                [
+                  16384,
+                  42
+                ],
+                [
+                  32768,
+                  46
+                ],
+                [
+                  65536,
+                  60
+                ],
+                [
+                  131072,
+                  46
+                ],
+                [
+                  262144,
+                  66
+                ],
+                [
+                  524288,
+                  70
+                ],
+                [
+                  1048576,
+                  100
+                ],
+                [
+                  2097152,
+                  80
+                ],
+                [
+                  4194304,
+                  74
+                ],
+                [
+                  8388608,
+                  40
+                ],
+                [
+                  16777216,
+                  47
+                ],
+                [
+                  33554432,
+                  28
+                ],
+                [
+                  67108864,
+                  6
+                ],
+                [
+                  134217728,
+                  8
+                ],
+                [
+                  268435456,
+                  2
+                ]
+              ],
+              "shift": 322,
+              "certified_rows": 268435456,
+              "replaced_anchors": [
+                628,
+                832,
+                527,
+                170,
+                834,
+                325,
+                733,
+                835,
+                326,
+                734,
+                71,
+                72,
+                73,
+                635,
+                177,
+                535,
+                637,
+                434,
+                639,
+                741,
+                78,
+                181,
+                845,
+                336,
+                744,
+                337,
+                439,
+                185
+              ],
+              "alternate_mask": "0x2575028c0e40c3a6383011a75e4f7f38450a290c8b6c1d99be4adb030928dbb42c754bb994f35b3c2cfe6ab88ba7f00c938bc2e80669486642e41f3d1710f62f159056f547cc0cf2b9fd2a6375ddd84d0e29b947d4bb03299289558c048ffa25ac484469c4fcf0a7b110dafa5"
+            },
+            "D": {
+              "anchor_multiplicity_histogram": [
+                [
+                  1,
+                  755
+                ],
+                [
+                  2,
+                  112
+                ]
+              ],
+              "translated_products_histogram": [
+                [
+                  128,
+                  2
+                ],
+                [
+                  256,
+                  4
+                ],
+                [
+                  512,
+                  30
+                ],
+                [
+                  1024,
+                  26
+                ],
+                [
+                  2048,
+                  54
+                ],
+                [
+                  4096,
+                  34
+                ],
+                [
+                  8192,
+                  42
+                ],
+                [
+                  16384,
+                  38
+                ],
+                [
+                  32768,
+                  50
+                ],
+                [
+                  65536,
+                  50
+                ],
+                [
+                  131072,
+                  52
+                ],
+                [
+                  262144,
+                  72
+                ],
+                [
+                  524288,
+                  64
+                ],
+                [
+                  1048576,
+                  106
+                ],
+                [
+                  2097152,
+                  64
+                ],
+                [
+                  4194304,
+                  64
+                ],
+                [
+                  8388608,
+                  52
+                ],
+                [
+                  16777216,
+                  27
+                ],
+                [
+                  33554432,
+                  26
+                ],
+                [
+                  67108864,
+                  6
+                ],
+                [
+                  134217728,
+                  4
+                ]
+              ],
+              "shift": 25,
+              "certified_rows": 134217728,
+              "replaced_anchors": [
+                535,
+                637,
+                434,
+                639,
+                741,
+                29,
+                132,
+                336,
+                744,
+                133,
+                337,
+                439,
+                134,
+                135,
+                339,
+                239,
+                342,
+                37,
+                140,
+                650,
+                39,
+                243,
+                549,
+                346,
+                449,
+                653,
+                755
+              ],
+              "alternate_mask": "0x5a8aff7721bf2c5dc7cdde58a1b000c7fcf5d6f36693e22641d526bcf6df2447d39ab44eab0ca4c1d3008f6570590ff37cc07d97d996b587fe9be2e6e87f21a0ea2b2918b83253090602d51cbe22aea2f3d64ab8231efc966cf6ab7cde3004d853e7af3e3b234f524eebf505a"
+            }
+          }
+        },
+        {
+          "b": 3,
+          "cells": 9,
+          "boxes": 85,
+          "covered": 765,
+          "uniform_line_sum_groups": 328,
+          "rows": {
+            "A": {
+              "anchor_multiplicity_histogram": [
+                [
+                  1,
+                  438
+                ],
+                [
+                  2,
+                  186
+                ],
+                [
+                  3,
+                  48
+                ],
+                [
+                  5,
+                  177
+                ],
+                [
+                  6,
+                  18
+                ]
+              ],
+              "translated_products_histogram": [
+                [
+                  34560000000000000,
+                  6
+                ],
+                [
+                  69120000000000000,
+                  6
+                ],
+                [
+                  172800000000000000,
+                  18
+                ],
+                [
+                  311040000000000000,
+                  6
+                ],
+                [
+                  432000000000000000,
+                  6
+                ],
+                [
+                  1555200000000000000,
+                  6
+                ],
+                [
+                  1728000000000000000,
+                  6
+                ],
+                [
+                  4320000000000000000,
+                  6
+                ],
+                [
+                  7776000000000000000,
+                  6
+                ],
+                [
+                  8640000000000000000,
+                  6
+                ],
+                [
+                  15552000000000000000,
+                  6
+                ],
+                [
+                  17280000000000000000,
+                  6
+                ],
+                [
+                  46656000000000000000,
+                  6
+                ],
+                [
+                  51840000000000000000,
+                  18
+                ],
+                [
+                  64800000000000000000,
+                  15
+                ],
+                [
+                  77760000000000000000,
+                  6
+                ],
+                [
+                  98415000000000000000,
+                  6
+                ],
+                [
+                  103680000000000000000,
+                  12
+                ],
+                [
+                  118098000000000000000,
+                  6
+                ],
+                [
+                  157464000000000000000,
+                  12
+                ],
+                [
+                  207360000000000000000,
+                  6
+                ],
+                [
+                  236196000000000000000,
+                  6
+                ],
+                [
+                  243000000000000000000,
+                  18
+                ],
+                [
+                  259200000000000000000,
+                  12
+                ],
+                [
+                  324000000000000000000,
+                  24
+                ],
+                [
+                  388800000000000000000,
+                  6
+                ],
+                [
+                  393660000000000000000,
+                  12
+                ],
+                [
+                  472392000000000000000,
+                  12
+                ],
+                [
+                  486000000000000000000,
+                  12
+                ],
+                [
+                  518400000000000000000,
+                  6
+                ],
+                [
+                  583200000000000000000,
+                  12
+                ],
+                [
+                  590490000000000000000,
+                  6
+                ],
+                [
+                  648000000000000000000,
+                  18
+                ],
+                [
+                  656100000000000000000,
+                  6
+                ],
+                [
+                  777600000000000000000,
+                  6
+                ],
+                [
+                  787320000000000000000,
+                  6
+                ],
+                [
+                  944784000000000000000,
+                  6
+                ],
+                [
+                  1166400000000000000000,
+                  12
+                ],
+                [
+                  1180980000000000000000,
+                  12
+                ],
+                [
+                  1296000000000000000000,
+                  18
+                ],
+                [
+                  1312200000000000000000,
+                  6
+                ],
+                [
+                  1458000000000000000000,
+                  18
+                ],
+                [
+                  1620000000000000000000,
+                  12
+                ],
+                [
+                  1749600000000000000000,
+                  12
+                ],
+                [
+                  1944000000000000000000,
+                  6
+                ],
+                [
+                  1968300000000000000000,
+                  18
+                ],
+                [
+                  2592000000000000000000,
+                  6
+                ],
+                [
+                  2624400000000000000000,
+                  6
+                ],
+                [
+                  2916000000000000000000,
+                  6
+                ],
+                [
+                  3240000000000000000000,
+                  6
+                ],
+                [
+                  3888000000000000000000,
+                  6
+                ],
+                [
+                  3936600000000000000000,
+                  24
+                ],
+                [
+                  4723920000000000000000,
+                  6
+                ],
+                [
+                  5248800000000000000000,
+                  12
+                ],
+                [
+                  5904900000000000000000,
+                  18
+                ],
+                [
+                  6480000000000000000000,
+                  12
+                ],
+                [
+                  6561000000000000000000,
+                  6
+                ],
+                [
+                  7873200000000000000000,
+                  18
+                ],
+                [
+                  8100000000000000000000,
+                  6
+                ],
+                [
+                  8748000000000000000000,
+                  6
+                ],
+                [
+                  9720000000000000000000,
+                  12
+                ],
+                [
+                  13122000000000000000000,
+                  12
+                ],
+                [
+                  14580000000000000000000,
+                  6
+                ],
+                [
+                  15746400000000000000000,
+                  6
+                ],
+                [
+                  16200000000000000000000,
+                  6
+                ],
+                [
+                  17496000000000000000000,
+                  6
+                ],
+                [
+                  19440000000000000000000,
+                  18
+                ],
+                [
+                  34992000000000000000000,
+                  6
+                ],
+                [
+                  39366000000000000000000,
+                  12
+                ],
+                [
+                  40500000000000000000000,
+                  6
+                ],
+                [
+                  48600000000000000000000,
+                  6
+                ],
+                [
+                  52488000000000000000000,
+                  48
+                ],
+                [
+                  65610000000000000000000,
+                  6
+                ],
+                [
+                  72900000000000000000000,
+                  6
+                ],
+                [
+                  78732000000000000000000,
+                  18
+                ],
+                [
+                  81000000000000000000000,
+                  12
+                ],
+                [
+                  87480000000000000000000,
+                  6
+                ],
+                [
+                  104976000000000000000000,
+                  12
+                ],
+                [
+                  131220000000000000000000,
+                  6
+                ],
+                [
+                  157464000000000000000000,
+                  12
+                ],
+                [
+                  162000000000000000000000,
+                  6
+                ],
+                [
+                  196830000000000000000000,
+                  6
+                ],
+                [
+                  262440000000000000000000,
+                  24
+                ],
+                [
+                  393660000000000000000000,
+                  6
+                ],
+                [
+                  524880000000000000000000,
+                  6
+                ],
+                [
+                  787320000000000000000000,
+                  6
+                ]
+              ],
+              "shift": 158,
+              "certified_rows": 787320000000000000000000,
+              "replaced_anchors": [
+                158,
+                311,
+                617,
+                770,
+                159,
+                312,
+                465,
+                618,
+                160,
+                619,
+                772,
+                161,
+                467,
+                773,
+                315,
+                621,
+                774,
+                316,
+                469,
+                622,
+                775,
+                164,
+                317,
+                776,
+                165,
+                318,
+                777,
+                472,
+                778,
+                320,
+                473,
+                779,
+                474,
+                627,
+                780,
+                475,
+                323,
+                476,
+                630,
+                478,
+                631,
+                479,
+                632,
+                785,
+                174,
+                327,
+                633
+              ],
+              "alternate_mask": "0x3ec44ef643821826d4fde89d54618e27a8dad3869dd80b0ec9c23859f874d6e5f4d78ac08159aef375a571a762501c598fb2cf582cb1f87801af70551923a0a46ccc80586df750afb7725eb2f37c03e9f9a1c431370415bb94b5ffb1fe479867ab916bf2b749845f26772d3f9"
+            },
+            "C": {
+              "anchor_multiplicity_histogram": [
+                [
+                  1,
+                  348
+                ],
+                [
+                  2,
+                  210
+                ],
+                [
+                  3,
+                  132
+                ],
+                [
+                  5,
+                  153
+                ],
+                [
+                  6,
+                  24
+                ]
+              ],
+              "translated_products_histogram": [
+                [
+                  1160950579200000000000,
+                  6
+                ],
+                [
+                  1451188224000000000000,
+                  6
+                ],
+                [
+                  1741425868800000000000,
+                  3
+                ],
+                [
+                  2176782336000000000000,
+                  12
+                ],
+                [
+                  3482851737600000000000,
+                  12
+                ],
+                [
+                  3627970560000000000000,
+                  6
+                ],
+                [
+                  6530347008000000000000,
+                  6
+                ],
+                [
+                  11754624614400000000000,
+                  12
+                ],
+                [
+                  13060694016000000000000,
+                  12
+                ],
+                [
+                  14511882240000000000000,
+                  6
+                ],
+                [
+                  15672832819200000000000,
+                  6
+                ],
+                [
+                  17631936921600000000000,
+                  12
+                ],
+                [
+                  18139852800000000000000,
+                  6
+                ],
+                [
+                  21767823360000000000000,
+                  6
+                ],
+                [
+                  29386561536000000000000,
+                  12
+                ],
+                [
+                  31345665638400000000000,
+                  6
+                ],
+                [
+                  39182082048000000000000,
+                  12
+                ],
+                [
+                  58773123072000000000000,
+                  6
+                ],
+                [
+                  63474972917760000000000,
+                  6
+                ],
+                [
+                  65303470080000000000000,
+                  6
+                ],
+                [
+                  78364164096000000000000,
+                  6
+                ],
+                [
+                  79343716147200000000000,
+                  6
+                ],
+                [
+                  97955205120000000000000,
+                  6
+                ],
+                [
+                  146932807680000000000000,
+                  6
+                ],
+                [
+                  163258675200000000000000,
+                  6
+                ],
+                [
+                  190424918753280000000000,
+                  6
+                ],
+                [
+                  195910410240000000000000,
+                  6
+                ],
+                [
+                  261213880320000000000000,
+                  12
+                ],
+                [
+                  282110990745600000000000,
+                  6
+                ],
+                [
+                  396718580736000000000000,
+                  6
+                ],
+                [
+                  476062296883200000000000,
+                  12
+                ],
+                [
+                  564221981491200000000000,
+                  6
+                ],
+                [
+                  571274756259840000000000,
+                  6
+                ],
+                [
+                  783641640960000000000000,
+                  6
+                ],
+                [
+                  940369969152000000000000,
+                  12
+                ],
+                [
+                  952124593766400000000000,
+                  12
+                ],
+                [
+                  1410554953728000000000000,
+                  18
+                ],
+                [
+                  1428186890649600000000000,
+                  6
+                ],
+                [
+                  1692665944473600000000000,
+                  6
+                ],
+                [
+                  2538998916710400000000000,
+                  6
+                ],
+                [
+                  2821109907456000000000000,
+                  6
+                ],
+                [
+                  4760622968832000000000000,
+                  18
+                ],
+                [
+                  5077997833420800000000000,
+                  12
+                ],
+                [
+                  6643012500000000000000000,
+                  6
+                ],
+                [
+                  7934371614720000000000000,
+                  12
+                ],
+                [
+                  11071687500000000000000000,
+                  12
+                ],
+                [
+                  11479125600000000000000000,
+                  6
+                ],
+                [
+                  12694994583552000000000000,
+                  12
+                ],
+                [
+                  13223952691200000000000000,
+                  6
+                ],
+                [
+                  13286025000000000000000000,
+                  12
+                ],
+                [
+                  14105549537280000000000000,
+                  6
+                ],
+                [
+                  16607531250000000000000000,
+                  12
+                ],
+                [
+                  19929037500000000000000000,
+                  6
+                ],
+                [
+                  21158324305920000000000000,
+                  6
+                ],
+                [
+                  22143375000000000000000000,
+                  6
+                ],
+                [
+                  22958251200000000000000000,
+                  6
+                ],
+                [
+                  23803114844160000000000000,
+                  30
+                ],
+                [
+                  25389989167104000000000000,
+                  6
+                ],
+                [
+                  26572050000000000000000000,
+                  12
+                ],
+                [
+                  28697814000000000000000000,
+                  6
+                ],
+                [
+                  31737486458880000000000000,
+                  6
+                ],
+                [
+                  33215062500000000000000000,
+                  24
+                ],
+                [
+                  34437376800000000000000000,
+                  12
+                ],
+                [
+                  38263752000000000000000000,
+                  6
+                ],
+                [
+                  39671858073600000000000000,
+                  6
+                ],
+                [
+                  44286750000000000000000000,
+                  6
+                ],
+                [
+                  45916502400000000000000000,
+                  12
+                ],
+                [
+                  47606229688320000000000000,
+                  6
+                ],
+                [
+                  47829690000000000000000000,
+                  6
+                ],
+                [
+                  53144100000000000000000000,
+                  6
+                ],
+                [
+                  57395628000000000000000000,
+                  12
+                ],
+                [
+                  63772920000000000000000000,
+                  6
+                ],
+                [
+                  66119763456000000000000000,
+                  18
+                ],
+                [
+                  66430125000000000000000000,
+                  12
+                ],
+                [
+                  68874753600000000000000000,
+                  6
+                ],
+                [
+                  83037656250000000000000000,
+                  12
+                ],
+                [
+                  88573500000000000000000000,
+                  6
+                ],
+                [
+                  89261680665600000000000000,
+                  6
+                ],
+                [
+                  91833004800000000000000000,
+                  6
+                ],
+                [
+                  95212459376640000000000000,
+                  6
+                ],
+                [
+                  95659380000000000000000000,
+                  6
+                ],
+                [
+                  106288200000000000000000000,
+                  6
+                ],
+                [
+                  114791256000000000000000000,
+                  6
+                ],
+                [
+                  119015574220800000000000000,
+                  12
+                ],
+                [
+                  132860250000000000000000000,
+                  6
+                ],
+                [
+                  137749507200000000000000000,
+                  18
+                ],
+                [
+                  143489070000000000000000000,
+                  6
+                ],
+                [
+                  165299408640000000000000000,
+                  6
+                ],
+                [
+                  172186884000000000000000000,
+                  6
+                ],
+                [
+                  229582512000000000000000000,
+                  12
+                ],
+                [
+                  238031148441600000000000000,
+                  6
+                ],
+                [
+                  239148450000000000000000000,
+                  12
+                ],
+                [
+                  265720500000000000000000000,
+                  6
+                ],
+                [
+                  275499014400000000000000000,
+                  6
+                ],
+                [
+                  330598817280000000000000000,
+                  6
+                ],
+                [
+                  413248521600000000000000000,
+                  18
+                ],
+                [
+                  476062296883200000000000000,
+                  6
+                ],
+                [
+                  714093445324800000000000000,
+                  6
+                ],
+                [
+                  826497043200000000000000000,
+                  12
+                ],
+                [
+                  1190155742208000000000000000,
+                  6
+                ],
+                [
+                  3570467226624000000000000000,
+                  6
+                ]
+              ],
+              "shift": 34,
+              "certified_rows": 3570467226624000000000000000,
+              "replaced_anchors": [
+                34,
+                187,
+                340,
+                646,
+                188,
+                341,
+                494,
+                647,
+                36,
+                342,
+                495,
+                37,
+                190,
+                343,
+                496,
+                649,
+                191,
+                344,
+                650,
+                39,
+                192,
+                345,
+                498,
+                651,
+                40,
+                346,
+                500,
+                653,
+                42,
+                195,
+                348,
+                501,
+                502,
+                44,
+                350,
+                656,
+                198,
+                46,
+                199,
+                352,
+                505,
+                47,
+                506,
+                659,
+                48,
+                201,
+                507,
+                660,
+                202,
+                355,
+                508,
+                661,
+                50,
+                203,
+                509,
+                662
+              ],
+              "alternate_mask": "0x257536880b52c3a6382231111a0f44204e1efb4c9b6d5c79bd03d9ef0920ca94cde14bb554f3450eaaf6309a8fe7f08fab3f9fc800a1885e40641ccd1714360995f554f5572f05f499fd287b379d755c0c0d312bd9f1237f9328010001cfaba5ac9864c184cc75ef81045e7a7"
+            },
+            "D": {
+              "anchor_multiplicity_histogram": [
+                [
+                  1,
+                  357
+                ],
+                [
+                  2,
+                  210
+                ],
+                [
+                  3,
+                  126
+                ],
+                [
+                  5,
+                  150
+                ],
+                [
+                  6,
+                  24
+                ]
+              ],
+              "translated_products_histogram": [
+                [
+                  232190115840000000000,
+                  6
+                ],
+                [
+                  290237644800000000000,
+                  6
+                ],
+                [
+                  348285173760000000000,
+                  3
+                ],
+                [
+                  435356467200000000000,
+                  12
+                ],
+                [
+                  696570347520000000000,
+                  12
+                ],
+                [
+                  725594112000000000000,
+                  6
+                ],
+                [
+                  1306069401600000000000,
+                  6
+                ],
+                [
+                  2350924922880000000000,
+                  12
+                ],
+                [
+                  2612138803200000000000,
+                  12
+                ],
+                [
+                  2902376448000000000000,
+                  6
+                ],
+                [
+                  3134566563840000000000,
+                  6
+                ],
+                [
+                  3526387384320000000000,
+                  12
+                ],
+                [
+                  3627970560000000000000,
+                  6
+                ],
+                [
+                  4353564672000000000000,
+                  6
+                ],
+                [
+                  5877312307200000000000,
+                  12
+                ],
+                [
+                  6269133127680000000000,
+                  6
+                ],
+                [
+                  7836416409600000000000,
+                  12
+                ],
+                [
+                  11754624614400000000000,
+                  6
+                ],
+                [
+                  12694994583552000000000,
+                  6
+                ],
+                [
+                  13060694016000000000000,
+                  6
+                ],
+                [
+                  15672832819200000000000,
+                  6
+                ],
+                [
+                  15868743229440000000000,
+                  6
+                ],
+                [
+                  19591041024000000000000,
+                  6
+                ],
+                [
+                  29386561536000000000000,
+                  6
+                ],
+                [
+                  32651735040000000000000,
+                  6
+                ],
+                [
+                  38084983750656000000000,
+                  6
+                ],
+                [
+                  39182082048000000000000,
+                  6
+                ],
+                [
+                  52242776064000000000000,
+                  12
+                ],
+                [
+                  112844396298240000000000,
+                  6
+                ],
+                [
+                  132239526912000000000000,
+                  6
+                ],
+                [
+                  156728328192000000000000,
+                  6
+                ],
+                [
+                  158687432294400000000000,
+                  12
+                ],
+                [
+                  188073993830400000000000,
+                  12
+                ],
+                [
+                  190424918753280000000000,
+                  12
+                ],
+                [
+                  282110990745600000000000,
+                  18
+                ],
+                [
+                  317374864588800000000000,
+                  6
+                ],
+                [
+                  476062296883200000000000,
+                  6
+                ],
+                [
+                  1410554953728000000000000,
+                  6
+                ],
+                [
+                  1586874322944000000000000,
+                  18
+                ],
+                [
+                  1692665944473600000000000,
+                  6
+                ],
+                [
+                  2214337500000000000000000,
+                  6
+                ],
+                [
+                  2538998916710400000000000,
+                  6
+                ],
+                [
+                  2644790538240000000000000,
+                  12
+                ],
+                [
+                  2821109907456000000000000,
+                  6
+                ],
+                [
+                  3690562500000000000000000,
+                  12
+                ],
+                [
+                  3826375200000000000000000,
+                  6
+                ],
+                [
+                  4407984230400000000000000,
+                  6
+                ],
+                [
+                  4428675000000000000000000,
+                  12
+                ],
+                [
+                  5077997833420800000000000,
+                  12
+                ],
+                [
+                  5535843750000000000000000,
+                  12
+                ],
+                [
+                  6643012500000000000000000,
+                  6
+                ],
+                [
+                  7381125000000000000000000,
+                  6
+                ],
+                [
+                  7652750400000000000000000,
+                  6
+                ],
+                [
+                  7934371614720000000000000,
+                  30
+                ],
+                [
+                  8857350000000000000000000,
+                  12
+                ],
+                [
+                  9565938000000000000000000,
+                  6
+                ],
+                [
+                  11071687500000000000000000,
+                  24
+                ],
+                [
+                  11479125600000000000000000,
+                  12
+                ],
+                [
+                  12694994583552000000000000,
+                  12
+                ],
+                [
+                  12754584000000000000000000,
+                  6
+                ],
+                [
+                  13223952691200000000000000,
+                  6
+                ],
+                [
+                  14105549537280000000000000,
+                  6
+                ],
+                [
+                  14762250000000000000000000,
+                  6
+                ],
+                [
+                  15305500800000000000000000,
+                  12
+                ],
+                [
+                  15943230000000000000000000,
+                  6
+                ],
+                [
+                  17714700000000000000000000,
+                  6
+                ],
+                [
+                  19131876000000000000000000,
+                  12
+                ],
+                [
+                  21158324305920000000000000,
+                  6
+                ],
+                [
+                  21257640000000000000000000,
+                  6
+                ],
+                [
+                  22039921152000000000000000,
+                  18
+                ],
+                [
+                  22143375000000000000000000,
+                  12
+                ],
+                [
+                  22958251200000000000000000,
+                  6
+                ],
+                [
+                  25389989167104000000000000,
+                  6
+                ],
+                [
+                  27679218750000000000000000,
+                  12
+                ],
+                [
+                  29524500000000000000000000,
+                  6
+                ],
+                [
+                  29753893555200000000000000,
+                  6
+                ],
+                [
+                  30611001600000000000000000,
+                  6
+                ],
+                [
+                  31737486458880000000000000,
+                  6
+                ],
+                [
+                  31886460000000000000000000,
+                  6
+                ],
+                [
+                  35429400000000000000000000,
+                  6
+                ],
+                [
+                  38263752000000000000000000,
+                  6
+                ],
+                [
+                  39671858073600000000000000,
+                  12
+                ],
+                [
+                  44286750000000000000000000,
+                  6
+                ],
+                [
+                  45916502400000000000000000,
+                  18
+                ],
+                [
+                  47606229688320000000000000,
+                  6
+                ],
+                [
+                  47829690000000000000000000,
+                  6
+                ],
+                [
+                  55099802880000000000000000,
+                  6
+                ],
+                [
+                  57395628000000000000000000,
+                  6
+                ],
+                [
+                  76527504000000000000000000,
+                  12
+                ],
+                [
+                  79343716147200000000000000,
+                  6
+                ],
+                [
+                  79716150000000000000000000,
+                  12
+                ],
+                [
+                  88573500000000000000000000,
+                  6
+                ],
+                [
+                  91833004800000000000000000,
+                  6
+                ],
+                [
+                  95212459376640000000000000,
+                  6
+                ],
+                [
+                  110199605760000000000000000,
+                  6
+                ],
+                [
+                  137749507200000000000000000,
+                  18
+                ],
+                [
+                  238031148441600000000000000,
+                  6
+                ],
+                [
+                  275499014400000000000000000,
+                  12
+                ],
+                [
+                  476062296883200000000000000,
+                  6
+                ],
+                [
+                  1190155742208000000000000000,
+                  12
+                ]
+              ],
+              "shift": 34,
+              "certified_rows": 1190155742208000000000000000,
+              "replaced_anchors": [
+                34,
+                340,
+                646,
+                188,
+                341,
+                494,
+                647,
+                36,
+                342,
+                495,
+                37,
+                190,
+                343,
+                496,
+                649,
+                191,
+                344,
+                650,
+                39,
+                192,
+                345,
+                498,
+                651,
+                40,
+                346,
+                500,
+                653,
+                42,
+                195,
+                348,
+                501,
+                502,
+                44,
+                350,
+                656,
+                198,
+                46,
+                199,
+                352,
+                505,
+                47,
+                506,
+                659,
+                48,
+                201,
+                507,
+                660,
+                202,
+                355,
+                508,
+                661,
+                50,
+                203,
+                509,
+                662
+              ],
+              "alternate_mask": "0x5a8af977f4bf2c59c5dd5e6ca110029fb3f94fb374b2a38442dfa6f1f6d71443120ab44eab0ca2d155814f65739c5f6154d07cb2fa7a57adbd0be1b3ecfa09d67e4e1b08f8d3f2090602d794c8224ea3f2b0c2fc373efc92eec3fc39fb70551a51679b163113da5b5eff2585a"
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "comparison": {
+    "check_json_sha256": "02098d07dfaa09afd53bdb2d36621d105c99cc5e760bec4724d77eae9d4ae791",
+    "check_source_sha256": "f48fe41bc5649e10d63cce0d1b17adcf5c70c820c53c1a83fc8d8174b622fe91",
+    "unit_to_check_coordinates": {
+      "3": 1,
+      "7": 1,
+      "9": 1,
+      "15": 4,
+      "21": 1,
+      "27": 8,
+      "45": 13,
+      "51": 14
+    }
+  }
+}

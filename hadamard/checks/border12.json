@@ -1,0 +1,277 @@
+{
+  "source": "c1fcccafc35a5502c08ba855b2984c148997038b89b599f8a8e838dd5c6f9446",
+  "alignment_trials": 48,
+  "reject_bad_gram": true,
+  "examples": [
+    {
+      "words": [
+        "-+++",
+        "+-++",
+        "++-+",
+        "++++"
+      ],
+      "raw": {
+        "order": 28,
+        "core_preserved": true,
+        "both_grams": true,
+        "sha256_signed_bytes": "87ac7725002e4ee81b56af32d1152e152887de4154a0e6c74202d9bf36a98758"
+      },
+      "signed_column_permutation": {
+        "order": 28,
+        "core_preserved": true,
+        "both_grams": true,
+        "sha256_signed_bytes": "ebb03255e57cc3c1c6ab99f46707109647a042430a9bede6de1933fed028c749"
+      }
+    },
+    {
+      "words": [
+        "++-+--+-",
+        "+++++++-",
+        "+++++---",
+        "++++-+--"
+      ],
+      "raw": {
+        "order": 44,
+        "core_preserved": true,
+        "both_grams": true,
+        "sha256_signed_bytes": "07ab08e7fff9022b2f2abc30161fad9a2ecc7c50ce1c12f4d55c89f84aea5dbb"
+      },
+      "signed_column_permutation": {
+        "order": 44,
+        "core_preserved": true,
+        "both_grams": true,
+        "sha256_signed_bytes": "427a07f966bd5489267a1e6458a4f05b2636b235626bd2e6a1cce6fdd3f405f4"
+      }
+    },
+    {
+      "words": [
+        "++-+-++-+-+-",
+        "+++++-++-++-",
+        "+++++++-----",
+        "++++--++++--"
+      ],
+      "raw": {
+        "order": 60,
+        "core_preserved": true,
+        "both_grams": true,
+        "sha256_signed_bytes": "74c3bd56af4dff197e51350a3fb36b7e72cc26e2b7df894714de1379b1c66eaf"
+      },
+      "signed_column_permutation": {
+        "order": 60,
+        "core_preserved": true,
+        "both_grams": true,
+        "sha256_signed_bytes": "92d546a2d33bc85b1d145a693734063b58a86165d9fbe46018c0894a69b18542"
+      }
+    },
+    {
+      "words": [
+        "++-+-+--+-++--+-",
+        "+++++-++-+++-+--",
+        "+++++-++++------",
+        "++++-++++-+++---"
+      ],
+      "raw": {
+        "order": 76,
+        "core_preserved": true,
+        "both_grams": true,
+        "sha256_signed_bytes": "2676fee0c8593b4e0886cff9cba1937f29258795f1eb9e2bab735f15721fa52d"
+      },
+      "signed_column_permutation": {
+        "order": 76,
+        "core_preserved": true,
+        "both_grams": true,
+        "sha256_signed_bytes": "a6ccd454a697f80c9b8bc25e6461dddb8b13ae7ce6463a0284b51d5494625a1c"
+      }
+    },
+    {
+      "words": [
+        "+++-+-++--++-+--",
+        "+++++-++++-+-++-",
+        "+++++-++++------",
+        "+++++-+--+-++---"
+      ],
+      "raw": {
+        "order": 76,
+        "core_preserved": true,
+        "both_grams": true,
+        "sha256_signed_bytes": "d875e48014bd4f57e37f1e251411a3faacbbe8cf1c743f3afbe639db2204a64e"
+      },
+      "signed_column_permutation": {
+        "order": 76,
+        "core_preserved": true,
+        "both_grams": true,
+        "sha256_signed_bytes": "45129c8635afaa5b4c11069bd4c9eff37d2402fca01e85b8da08c5260894b246"
+      }
+    }
+  ],
+  "corner": [
+    [
+      1,
+      1,
+      -1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      -1,
+      1,
+      -1
+    ],
+    [
+      1,
+      1,
+      1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      1,
+      -1,
+      1,
+      -1
+    ],
+    [
+      1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      1,
+      1,
+      1,
+      -1,
+      -1,
+      1
+    ],
+    [
+      -1,
+      1,
+      -1,
+      -1,
+      1,
+      1,
+      -1,
+      -1,
+      1,
+      -1,
+      -1,
+      1
+    ],
+    [
+      1,
+      -1,
+      1,
+      -1,
+      1,
+      1,
+      -1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    [
+      1,
+      -1,
+      1,
+      -1,
+      1,
+      1,
+      1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1
+    ],
+    [
+      1,
+      -1,
+      -1,
+      1,
+      1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      1,
+      1
+    ],
+    [
+      1,
+      -1,
+      -1,
+      1,
+      -1,
+      1,
+      -1,
+      -1,
+      1,
+      1,
+      -1,
+      -1
+    ],
+    [
+      1,
+      1,
+      1,
+      1,
+      1,
+      -1,
+      1,
+      -1,
+      1,
+      1,
+      -1,
+      1
+    ],
+    [
+      -1,
+      -1,
+      -1,
+      -1,
+      1,
+      -1,
+      1,
+      -1,
+      1,
+      1,
+      1,
+      -1
+    ],
+    [
+      -1,
+      -1,
+      1,
+      1,
+      1,
+      -1,
+      -1,
+      1,
+      1,
+      -1,
+      -1,
+      -1
+    ],
+    [
+      1,
+      1,
+      -1,
+      -1,
+      1,
+      -1,
+      -1,
+      1,
+      -1,
+      1,
+      -1,
+      -1
+    ]
+  ]
+}

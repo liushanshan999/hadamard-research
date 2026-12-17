@@ -1,0 +1,69 @@
+{
+  "inputs": {
+    "overlay.py": "212d49184d3020ff65d63fcc4240ce2272b8b710d2e934d6d9fb377b116d1e09",
+    "split.py": "94b2de588a71b10c2769b482ebf5c4e86867173e0e6256845ed72fe01d92b241"
+  },
+  "direct": [
+    {
+      "order": 1440,
+      "offDiagonal": [
+        2,
+        1,
+        0,
+        1
+      ],
+      "diagonal": [
+        0,
+        1,
+        2,
+        1
+      ],
+      "q": 9,
+      "K": 4,
+      "P": 5,
+      "activePerGroup": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "gramDefect": 0,
+      "supportDefect": 0,
+      "excludedShifts": [
+        0,
+        9
+      ]
+    },
+    {
+      "order": 2080,
+      "offDiagonal": [
+        4,
+        2,
+        0,
+        0
+      ],
+      "diagonal": [
+        0,
+        0,
+        2,
+        4
+      ],
+      "q": 13,
+      "K": 4,
+      "P": 5,
+      "activePerGroup": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "gramDefect": 0,
+      "supportDefect": 0,
+      "excludedShifts": [
+        0,
+        13
+      ]
+    }
+  ],
+  "scope": "The two central slots are zero. Tests the shared skew part only; does not supply a compatible core or a Hadamard matrix."
+}

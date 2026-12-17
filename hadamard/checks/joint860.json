@@ -1,0 +1,101 @@
+[
+  {
+    "totals": [
+      2,
+      6,
+      36,
+      46
+    ],
+    "cost_patterns": 27,
+    "hits": 0,
+    "witness": null
+  },
+  {
+    "totals": [
+      4,
+      6,
+      6,
+      58
+    ],
+    "cost_patterns": 83,
+    "hits": 0,
+    "witness": null
+  },
+  {
+    "totals": [
+      4,
+      14,
+      18,
+      54
+    ],
+    "cost_patterns": 51,
+    "hits": 0,
+    "witness": null
+  },
+  {
+    "totals": [
+      6,
+      6,
+      38,
+      44
+    ],
+    "cost_patterns": 25,
+    "hits": 0,
+    "witness": null
+  },
+  {
+    "totals": [
+      6,
+      10,
+      20,
+      54
+    ],
+    "cost_patterns": 47,
+    "hits": 0,
+    "witness": null
+  },
+  {
+    "totals": [
+      10,
+      12,
+      38,
+      42
+    ],
+    "cost_patterns": 6,
+    "hits": 0,
+    "witness": null
+  },
+  {
+    "totals": [
+      10,
+      18,
+      18,
+      52
+    ],
+    "cost_patterns": 39,
+    "hits": 0,
+    "witness": null
+  },
+  {
+    "totals": [
+      12,
+      14,
+      14,
+      54
+    ],
+    "cost_patterns": 62,
+    "hits": 0,
+    "witness": null
+  },
+  {
+    "totals": [
+      14,
+      14,
+      36,
+      42
+    ],
+    "cost_patterns": 25,
+    "hits": 0,
+    "witness": null
+  }
+]

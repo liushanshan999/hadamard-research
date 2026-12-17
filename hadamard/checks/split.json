@@ -1,0 +1,177 @@
+{
+  "sourceSHA256": "94b2de588a71b10c2769b482ebf5c4e86867173e0e6256845ed72fe01d92b241",
+  "direct": [
+    {
+      "P": 5,
+      "g": 4,
+      "b": 0,
+      "order": 320,
+      "special": [
+        0,
+        0
+      ]
+    },
+    {
+      "P": 5,
+      "g": 4,
+      "b": 1,
+      "order": 320,
+      "special": [
+        28,
+        12
+      ]
+    },
+    {
+      "P": 5,
+      "g": 4,
+      "b": 2,
+      "order": 320,
+      "special": [
+        56,
+        24
+      ]
+    },
+    {
+      "P": 5,
+      "g": 4,
+      "b": 3,
+      "order": 320,
+      "special": [
+        84,
+        36
+      ]
+    },
+    {
+      "P": 5,
+      "g": 4,
+      "b": 4,
+      "order": 320,
+      "special": [
+        112,
+        48
+      ]
+    },
+    {
+      "P": 13,
+      "g": 2,
+      "b": 0,
+      "order": 416,
+      "special": [
+        0,
+        0
+      ]
+    },
+    {
+      "P": 13,
+      "g": 2,
+      "b": 1,
+      "order": 416,
+      "special": [
+        28,
+        12
+      ]
+    },
+    {
+      "P": 13,
+      "g": 2,
+      "b": 2,
+      "order": 416,
+      "special": [
+        56,
+        24
+      ]
+    },
+    {
+      "P": 17,
+      "g": 1,
+      "b": 0,
+      "order": 272,
+      "special": [
+        0,
+        0
+      ]
+    },
+    {
+      "P": 17,
+      "g": 1,
+      "b": 1,
+      "order": 272,
+      "special": [
+        28,
+        12
+      ]
+    }
+  ],
+  "seed": {
+    "order": 8,
+    "localOrder": 32,
+    "taggedOrder": 512,
+    "taggedWeight": 384
+  },
+  "factored": [
+    {
+      "r": 2,
+      "prefixBits": 19,
+      "sparseWeight": 131072,
+      "otherWeight": 393216,
+      "crossPairs": 3,
+      "tagCorrections": 1,
+      "checkedBinaryMasks": 19
+    },
+    {
+      "r": 4,
+      "prefixBits": 35,
+      "sparseWeight": 2147483648,
+      "otherWeight": 32212254720,
+      "crossPairs": 15,
+      "tagCorrections": 8,
+      "checkedBinaryMasks": 35
+    },
+    {
+      "r": 6,
+      "prefixBits": 51,
+      "sparseWeight": 35184372088832,
+      "otherWeight": 2216615441596416,
+      "crossPairs": 36,
+      "tagCorrections": 21,
+      "checkedBinaryMasks": 51
+    },
+    {
+      "r": 8,
+      "prefixBits": 67,
+      "sparseWeight": 576460752303423488,
+      "otherWeight": 146997491837372989440,
+      "crossPairs": 66,
+      "tagCorrections": 40,
+      "checkedBinaryMasks": 67
+    },
+    {
+      "r": 12,
+      "prefixBits": 99,
+      "sparseWeight": 154742504910672534362390528,
+      "otherWeight": 633670557609204028213989212160,
+      "crossPairs": 153,
+      "tagCorrections": 96,
+      "checkedBinaryMasks": 99
+    },
+    {
+      "r": 16,
+      "prefixBits": 131,
+      "sparseWeight": 41538374868278621028243970633760768,
+      "otherWeight": 2722217396992639429085968615483511930880,
+      "crossPairs": 276,
+      "tagCorrections": 176,
+      "checkedBinaryMasks": 131
+    },
+    {
+      "r": 32,
+      "prefixBits": 259,
+      "sparseWeight": 215679573337205118357336120696157045389097155380324579848828881993728,
+      "otherWeight": 926336713682849990051362761712167142130002831936027356935336092214476155125760,
+      "crossPairs": 1128,
+      "tagCorrections": 736,
+      "checkedBinaryMasks": 259
+    }
+  ],
+  "scope": "Dense amplifier and one marked pair; remaining masks by tensor factors only."
+}

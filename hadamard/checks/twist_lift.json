@@ -1,0 +1,192 @@
+{
+  "source": "7709e9ea25e6040db7dce03d73215b4071a83d9e28a6786fc5e2313792b5d6d4",
+  "inputs": "78572af3f419f91a939fcbc766041102c5b50bb4b9ee34262a90d1804b146bd2",
+  "dependency": "cdaedc4c2db1c72eb4cf05c2d854fc13fd1c5b4150540b99dee48656ec05899a",
+  "ranks": [
+    [
+      [
+        7,
+        7
+      ],
+      2016
+    ]
+  ],
+  "tables": [
+    {
+      "centers": 16,
+      "mid": [
+        1,
+        -3,
+        0,
+        -1
+      ],
+      "totals": [
+        1,
+        3,
+        18,
+        23
+      ],
+      "parity_patterns": 2016
+    },
+    {
+      "centers": 16,
+      "mid": [
+        1,
+        -3,
+        0,
+        -1
+      ],
+      "totals": [
+        1,
+        3,
+        18,
+        23
+      ],
+      "parity_patterns": 2016
+    },
+    {
+      "centers": 16,
+      "mid": [
+        1,
+        -3,
+        0,
+        -1
+      ],
+      "totals": [
+        1,
+        3,
+        18,
+        23
+      ],
+      "parity_patterns": 2016
+    },
+    {
+      "centers": 16,
+      "mid": [
+        1,
+        -3,
+        0,
+        -1
+      ],
+      "totals": [
+        1,
+        3,
+        18,
+        23
+      ],
+      "parity_patterns": 2016
+    },
+    {
+      "centers": 16,
+      "mid": [
+        1,
+        -3,
+        0,
+        -1
+      ],
+      "totals": [
+        1,
+        3,
+        18,
+        23
+      ],
+      "parity_patterns": 2016
+    },
+    {
+      "centers": 16,
+      "mid": [
+        1,
+        -3,
+        0,
+        -1
+      ],
+      "totals": [
+        1,
+        3,
+        18,
+        23
+      ],
+      "parity_patterns": 2016
+    },
+    {
+      "centers": 16,
+      "mid": [
+        1,
+        -3,
+        0,
+        -1
+      ],
+      "totals": [
+        1,
+        3,
+        18,
+        23
+      ],
+      "parity_patterns": 2016
+    },
+    {
+      "centers": 16,
+      "mid": [
+        -4,
+        -3,
+        3,
+        1
+      ],
+      "totals": [
+        2,
+        3,
+        15,
+        25
+      ],
+      "parity_patterns": 2016
+    },
+    {
+      "centers": 16,
+      "mid": [
+        -4,
+        -3,
+        3,
+        1
+      ],
+      "totals": [
+        2,
+        3,
+        15,
+        25
+      ],
+      "parity_patterns": 2016
+    },
+    {
+      "centers": 16,
+      "mid": [
+        -4,
+        -3,
+        3,
+        1
+      ],
+      "totals": [
+        2,
+        3,
+        15,
+        25
+      ],
+      "parity_patterns": 2016
+    },
+    {
+      "centers": 16,
+      "mid": [
+        -4,
+        -3,
+        3,
+        1
+      ],
+      "totals": [
+        2,
+        3,
+        15,
+        25
+      ],
+      "parity_patterns": 2016
+    }
+  ]
+}

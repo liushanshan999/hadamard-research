@@ -1,0 +1,182 @@
+{
+  "source_sha256": "896eccbd86e27c8f6a375b8c75c4a7fa67838c7c5b30cba0328adca5be05d118",
+  "small_orbits": {
+    "2": {
+      "positive_gap_bits": 230
+    },
+    "3": {
+      "positive_gap_bits": 466
+    },
+    "4": {
+      "positive_gap_bits": 787
+    },
+    "5": {
+      "positive_gap_bits": 1200
+    },
+    "6": {
+      "positive_gap_bits": 1712
+    },
+    "7": {
+      "positive_gap_bits": 2326
+    },
+    "8": {
+      "positive_gap_bits": 3045
+    },
+    "9": {
+      "positive_gap_bits": 3872
+    }
+  },
+  "noncomplementary_orbit_73": {
+    "proper_orbit_size": 2,
+    "S0_mod_p": 1,
+    "uniform_b": 0,
+    "checked_nontrivial_divisors": [
+      2,
+      3,
+      4,
+      6,
+      9,
+      12,
+      18,
+      36
+    ]
+  },
+  "witness_73": {
+    "p": 73,
+    "r": 36,
+    "r_factorization": "2^2 * 3^2",
+    "row_sums": [
+      1,
+      1,
+      -11,
+      13
+    ],
+    "aggregate_correlations": [
+      292,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "direct_integer_matches_packed_bit_method": true,
+    "canonical_rows_sha256": "94b4bf2b6c0ab6aa51a110c994dcef93a2ce5beeba9af3f5535b07580ec44ab7",
+    "rows": [
+      "1-1-111----1---11111-------11---11-1-1--1-1111-111111--1-1--11-1--1-1-11-",
+      "1-----11--1-111--1-11111-1---111--11--11--111---1-11111-1--111-1--11-----",
+      "1-1--11-------1-1-11111--1--1-1--11----11--1-1--1--11111-1-1-------11--1-",
+      "1---11-1--11-111-1--111---1-1111111-11-1111111-1---111--1-111-11--1-11---"
+    ],
+    "source": "https://www.cs.uleth.ca/~zaitsevv/nw/NW73.txt",
+    "paper": "https://arxiv.org/html/2605.08661v2"
+  },
+  "order_3452_bound": {
+    "p": 863,
+    "r": 431,
+    "a": 143,
+    "s": 573,
+    "max_b_for_this_a": 34,
+    "conditions": 397,
+    "degree": 792,
+    "b34_lhs_bits": 2260775,
+    "rhs_bits": 2262772,
+    "b35_lhs_bits": 2266363,
+    "b34_strict_inequality": true,
+    "b35_strict_inequality_fails": true,
+    "uniform_a4_bound": {
+      "b": 6,
+      "conditions": 425,
+      "log_bounds_certify_floor": true,
+      "log_series_terms": 40
+    }
+  },
+  "row_sum_flip_obstruction": {
+    "p": 863,
+    "required_row_sum_square_total": 3452,
+    "coarse_flip_lower_bound": 29,
+    "minimum_sum_of_four_odd_absolute_row_sums": 78,
+    "minimizing_sorted_absolute_row_sums": [
+      [
+        1,
+        9,
+        11,
+        57
+      ],
+      [
+        3,
+        5,
+        13,
+        57
+      ]
+    ],
+    "necessary_total_flip_lower_bound": 37,
+    "no_partition_with_sum_at_most_76": true
+  }
+}

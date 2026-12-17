@@ -1,0 +1,23 @@
+{
+  "order": 28,
+  "prime": 3,
+  "q": 4,
+  "directions": [
+    {
+      "name": "given",
+      "recovered": 12
+    },
+    {
+      "name": "column_cycle",
+      "recovered": 12
+    },
+    {
+      "name": "alternating_column_signs",
+      "recovered": 12
+    }
+  ],
+  "source_sha256": {
+    "border12.py": "c1fcccafc35a5502c08ba855b2984c148997038b89b599f8a8e838dd5c6f9446",
+    "corecode.py": "aa52d0b74902f936b59e206446dd2a183891f4444d5ec24017ec0a57f31c7172"
+  }
+}

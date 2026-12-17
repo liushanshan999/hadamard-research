@@ -1,0 +1,213 @@
+{
+  "inputs": {
+    "general_tail.py": "f822d53c7399b65f2dd7d741a55457788b955731b96f183f872fe158b6d36185",
+    "mixed_tail.py": "c60d56d53298ba74d80cb3a2c28e3a6c322b266dcf18c9a9102001b3743da360",
+    "split.py": "94b2de588a71b10c2769b482ebf5c4e86867173e0e6256845ed72fe01d92b241"
+  },
+  "signs": {
+    "free": 20,
+    "counts": {
+      "split": 224,
+      "mixed": 40,
+      "mixedOrthogonal": 40
+    },
+    "examples": {
+      "split": [
+        [
+          1,
+          -1,
+          -1,
+          -1,
+          1,
+          -1,
+          -1,
+          1
+        ],
+        [
+          -1,
+          -1,
+          1,
+          -1,
+          -1,
+          -1,
+          1,
+          1
+        ],
+        [
+          -1,
+          1,
+          -1,
+          1,
+          1,
+          -1,
+          -1,
+          1
+        ],
+        [
+          -1,
+          -1,
+          1,
+          1,
+          1,
+          1,
+          -1,
+          -1
+        ],
+        [
+          1,
+          -1,
+          1,
+          1,
+          1,
+          -1,
+          1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          1,
+          -1,
+          -1,
+          1,
+          -1,
+          1,
+          -1
+        ],
+        [
+          1,
+          1,
+          1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      ],
+      "mixed": [
+        [
+          1,
+          -1,
+          1,
+          1,
+          1,
+          -1,
+          -1,
+          1
+        ],
+        [
+          -1,
+          -1,
+          1,
+          -1,
+          -1,
+          -1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          -1,
+          1,
+          -1,
+          -1,
+          1,
+          1
+        ],
+        [
+          1,
+          -1,
+          1,
+          1,
+          -1,
+          1,
+          1,
+          -1
+        ],
+        [
+          1,
+          -1,
+          -1,
+          -1,
+          1,
+          -1,
+          1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          1,
+          1,
+          1,
+          1,
+          -1,
+          1,
+          -1
+        ],
+        [
+          1,
+          1,
+          1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      ]
+    },
+    "orderedPairs": 69696,
+    "afterBothParityTests": 1600
+  },
+  "parity": [
+    {
+      "K": 8,
+      "diagonalPairs": 4,
+      "crossBlocks": 2,
+      "fullSignsWithUniformParity": 8
+    },
+    {
+      "K": 16,
+      "diagonalPairs": 64,
+      "crossBlocks": 12,
+      "fullSignsWithUniformParity": 768
+    },
+    {
+      "K": 32,
+      "diagonalPairs": 92160,
+      "crossBlocks": 26768,
+      "fullSignsWithUniformParity": 2466938880
+    }
+  ],
+  "factors": [
+    8,
+    16,
+    32,
+    64,
+    128,
+    256,
+    512
+  ],
+  "scope": "K=8 all compatible signs and pairs; K=8,16,32 parity by independent blocks; larger orders only factor identities. General proof in general-tail.md."
+}

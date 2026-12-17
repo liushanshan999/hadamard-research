@@ -1,0 +1,16 @@
+{
+  "scope": "Bounded exact checks of symbolic identities; the asymptotic counting proof is in notes/period.md.",
+  "coefficientBox": [
+    -4,
+    4
+  ],
+  "checkedPeriodVectors": 6561,
+  "primeNormSolutions": 16,
+  "polarPairChecks": 256,
+  "fixedTableSolutions": 3,
+  "smallPrimePeriodParameters": [
+    7,
+    23
+  ],
+  "sourceSHA256": "ef735d32de1d644e548873a0c0b6f8878dca82af118a80b99e7c90097c662f1c"
+}

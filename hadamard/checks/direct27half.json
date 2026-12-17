@@ -1,0 +1,786 @@
+{
+  "command": "python -B -X utf8 hadamard/checks/direct27half.py tmp/direct27half.exe",
+  "exitCode": 0,
+  "timeOffsets": [
+    0,
+    19,
+    19,
+    0
+  ],
+  "binaryOffsetsWithNonzeroSum": 3840,
+  "sides": 2,
+  "walshClasses": 2,
+  "timeOrigin": 4,
+  "projectionTypes": 16,
+  "distinctEnumerations": 8,
+  "cases": [
+    {
+      "representative": [
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "multiplicity": 1280,
+      "operatorsSHA256": "210ab85b60994b849eaa3e37c1a9ebd92236e6c0d35b954ed2058b68a0ce7046",
+      "initial": {
+        "evenG": 67108864,
+        "affineSystemsSolved": 1498248,
+        "pairsVisited": 390932944,
+        "pairsAccepted": 718,
+        "distinctG": 234
+      },
+      "rounds": [
+        {
+          "count": 718,
+          "rank": 40,
+          "nonzeroG": 520,
+          "nonzeroSlopes": 44
+        },
+        {
+          "count": 250,
+          "rank": 26,
+          "nonzeroG": 58,
+          "nonzeroSlopes": 30
+        },
+        {
+          "count": 94,
+          "rank": 11,
+          "nonzeroG": 0,
+          "nonzeroSlopes": 0
+        },
+        {
+          "count": 93,
+          "rank": 11,
+          "nonzeroG": 0,
+          "nonzeroSlopes": 0
+        }
+      ],
+      "remainingNonzeroG": []
+    },
+    {
+      "representative": [
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "multiplicity": 1280,
+      "operatorsSHA256": "4ecc575400f381389b466418770e291bfd9bb507c48071ae9f6b72964048b298",
+      "initial": {
+        "evenG": 67108864,
+        "affineSystemsSolved": 1498248,
+        "pairsVisited": 390932944,
+        "pairsAccepted": 718,
+        "distinctG": 234
+      },
+      "rounds": [
+        {
+          "count": 718,
+          "rank": 40,
+          "nonzeroG": 520,
+          "nonzeroSlopes": 44
+        },
+        {
+          "count": 248,
+          "rank": 26,
+          "nonzeroG": 56,
+          "nonzeroSlopes": 28
+        },
+        {
+          "count": 107,
+          "rank": 13,
+          "nonzeroG": 4,
+          "nonzeroSlopes": 0
+        },
+        {
+          "count": 100,
+          "rank": 11,
+          "nonzeroG": 0,
+          "nonzeroSlopes": 0
+        }
+      ],
+      "remainingNonzeroG": []
+    },
+    {
+      "representative": [
+        1,
+        0,
+        2,
+        0,
+        0
+      ],
+      "multiplicity": 1280,
+      "operatorsSHA256": "e45f1e1a520f5414bda0413e05160003b6aa1b95f3649ac5d376d20f37ce7e23",
+      "initial": {
+        "evenG": 67108864,
+        "affineSystemsSolved": 1495591,
+        "pairsVisited": 389917928,
+        "pairsAccepted": 302,
+        "distinctG": 46
+      },
+      "rounds": [
+        {
+          "count": 302,
+          "rank": 50,
+          "nonzeroG": 104,
+          "nonzeroSlopes": 74
+        },
+        {
+          "count": 207,
+          "rank": 17,
+          "nonzeroG": 10,
+          "nonzeroSlopes": 6
+        },
+        {
+          "count": 99,
+          "rank": 13,
+          "nonzeroG": 2,
+          "nonzeroSlopes": 2
+        },
+        {
+          "count": 94,
+          "rank": 11,
+          "nonzeroG": 0,
+          "nonzeroSlopes": 0
+        },
+        {
+          "count": 93,
+          "rank": 11,
+          "nonzeroG": 0,
+          "nonzeroSlopes": 0
+        }
+      ],
+      "remainingNonzeroG": []
+    },
+    {
+      "representative": [
+        1,
+        0,
+        2,
+        0,
+        1
+      ],
+      "multiplicity": 1280,
+      "operatorsSHA256": "2ee0aca0e21b432ff6c77c64b54a78efb325c0385b3d4b2e7ad9e203fb736109",
+      "initial": {
+        "evenG": 67108864,
+        "affineSystemsSolved": 1495591,
+        "pairsVisited": 389917928,
+        "pairsAccepted": 302,
+        "distinctG": 46
+      },
+      "rounds": [
+        {
+          "count": 302,
+          "rank": 50,
+          "nonzeroG": 104,
+          "nonzeroSlopes": 74
+        },
+        {
+          "count": 208,
+          "rank": 18,
+          "nonzeroG": 10,
+          "nonzeroSlopes": 8
+        },
+        {
+          "count": 107,
+          "rank": 12,
+          "nonzeroG": 0,
+          "nonzeroSlopes": 0
+        },
+        {
+          "count": 103,
+          "rank": 11,
+          "nonzeroG": 0,
+          "nonzeroSlopes": 0
+        },
+        {
+          "count": 100,
+          "rank": 11,
+          "nonzeroG": 0,
+          "nonzeroSlopes": 0
+        }
+      ],
+      "remainingNonzeroG": []
+    },
+    {
+      "representative": [
+        1,
+        2,
+        0,
+        0,
+        0
+      ],
+      "multiplicity": 1280,
+      "operatorsSHA256": "b671022d27dc9ac28ff5e75b3774dc5a54cd31d909db6def66d1c9effcbb885b",
+      "initial": {
+        "evenG": 67108864,
+        "affineSystemsSolved": 1495591,
+        "pairsVisited": 389917928,
+        "pairsAccepted": 334,
+        "distinctG": 61
+      },
+      "rounds": [
+        {
+          "count": 334,
+          "rank": 47,
+          "nonzeroG": 136,
+          "nonzeroSlopes": 56
+        },
+        {
+          "count": 212,
+          "rank": 15,
+          "nonzeroG": 14,
+          "nonzeroSlopes": 0
+        },
+        {
+          "count": 94,
+          "rank": 11,
+          "nonzeroG": 0,
+          "nonzeroSlopes": 0
+        },
+        {
+          "count": 93,
+          "rank": 11,
+          "nonzeroG": 0,
+          "nonzeroSlopes": 0
+        }
+      ],
+      "remainingNonzeroG": []
+    },
+    {
+      "representative": [
+        1,
+        2,
+        0,
+        0,
+        1
+      ],
+      "multiplicity": 1280,
+      "operatorsSHA256": "e29dd0ceb7145aa8e2d0bbccd95e680c4869482ba69e6f8c2cc920542f24f1e1",
+      "initial": {
+        "evenG": 67108864,
+        "affineSystemsSolved": 1495591,
+        "pairsVisited": 389917928,
+        "pairsAccepted": 334,
+        "distinctG": 61
+      },
+      "rounds": [
+        {
+          "count": 334,
+          "rank": 47,
+          "nonzeroG": 136,
+          "nonzeroSlopes": 56
+        },
+        {
+          "count": 199,
+          "rank": 13,
+          "nonzeroG": 2,
+          "nonzeroSlopes": 0
+        },
+        {
+          "count": 103,
+          "rank": 11,
+          "nonzeroG": 0,
+          "nonzeroSlopes": 0
+        },
+        {
+          "count": 100,
+          "rank": 11,
+          "nonzeroG": 0,
+          "nonzeroSlopes": 0
+        }
+      ],
+      "remainingNonzeroG": []
+    },
+    {
+      "representative": [
+        1,
+        2,
+        2,
+        0,
+        0
+      ],
+      "multiplicity": 1280,
+      "operatorsSHA256": "2970d21b63b98b947b71280e8fa6ae440f2272414ccf2ab2186e56bdf64115a1",
+      "initial": {
+        "evenG": 67108864,
+        "affineSystemsSolved": 1498248,
+        "pairsVisited": 390932944,
+        "pairsAccepted": 308,
+        "distinctG": 42
+      },
+      "rounds": [
+        {
+          "count": 308,
+          "rank": 40,
+          "nonzeroG": 110,
+          "nonzeroSlopes": 64
+        },
+        {
+          "count": 240,
+          "rank": 26,
+          "nonzeroG": 46,
+          "nonzeroSlopes": 38
+        },
+        {
+          "count": 101,
+          "rank": 15,
+          "nonzeroG": 4,
+          "nonzeroSlopes": 4
+        },
+        {
+          "count": 96,
+          "rank": 13,
+          "nonzeroG": 2,
+          "nonzeroSlopes": 2
+        },
+        {
+          "count": 93,
+          "rank": 11,
+          "nonzeroG": 0,
+          "nonzeroSlopes": 0
+        }
+      ],
+      "remainingNonzeroG": []
+    },
+    {
+      "representative": [
+        1,
+        2,
+        2,
+        0,
+        1
+      ],
+      "multiplicity": 1280,
+      "operatorsSHA256": "27d1f509c5da5a5ca812c14624d5a5ab89f4b53fdf0a277634e07e2a6ca8c2e7",
+      "initial": {
+        "evenG": 67108864,
+        "affineSystemsSolved": 1498248,
+        "pairsVisited": 390932944,
+        "pairsAccepted": 308,
+        "distinctG": 42
+      },
+      "rounds": [
+        {
+          "count": 308,
+          "rank": 40,
+          "nonzeroG": 110,
+          "nonzeroSlopes": 64
+        },
+        {
+          "count": 240,
+          "rank": 27,
+          "nonzeroG": 46,
+          "nonzeroSlopes": 34
+        },
+        {
+          "count": 117,
+          "rank": 15,
+          "nonzeroG": 10,
+          "nonzeroSlopes": 10
+        },
+        {
+          "count": 108,
+          "rank": 13,
+          "nonzeroG": 2,
+          "nonzeroSlopes": 2
+        },
+        {
+          "count": 105,
+          "rank": 12,
+          "nonzeroG": 2,
+          "nonzeroSlopes": 2
+        },
+        {
+          "count": 100,
+          "rank": 11,
+          "nonzeroG": 0,
+          "nonzeroSlopes": 0
+        }
+      ],
+      "remainingNonzeroG": []
+    },
+    {
+      "representative": [
+        5,
+        0,
+        0,
+        0,
+        0
+      ],
+      "multiplicity": 640,
+      "operatorsSHA256": "9f48aaebdc4f8608182d6375386aa1e41dda9f4cc1fa041b3eeb41e9b876a558",
+      "initial": {
+        "evenG": 67108864,
+        "affineSystemsSolved": 1498248,
+        "pairsVisited": 390932944,
+        "pairsAccepted": 286,
+        "distinctG": 35
+      },
+      "rounds": [
+        {
+          "count": 286,
+          "rank": 41,
+          "nonzeroG": 88,
+          "nonzeroSlopes": 56
+        },
+        {
+          "count": 237,
+          "rank": 26,
+          "nonzeroG": 44,
+          "nonzeroSlopes": 30
+        },
+        {
+          "count": 96,
+          "rank": 13,
+          "nonzeroG": 2,
+          "nonzeroSlopes": 0
+        }
+      ],
+      "remainingNonzeroG": [
+        "0x26532991209048",
+        "0x26532995eaf57a"
+      ]
+    },
+    {
+      "representative": [
+        5,
+        0,
+        0,
+        0,
+        1
+      ],
+      "multiplicity": 640,
+      "operatorsSHA256": "324b42428a2007472ae5a0fb4e4657b83d839bf4272d38a62b72e2d33a6a6cc4",
+      "initial": {
+        "evenG": 67108864,
+        "affineSystemsSolved": 1498248,
+        "pairsVisited": 390932944,
+        "pairsAccepted": 286,
+        "distinctG": 35
+      },
+      "rounds": [
+        {
+          "count": 286,
+          "rank": 41,
+          "nonzeroG": 88,
+          "nonzeroSlopes": 56
+        },
+        {
+          "count": 241,
+          "rank": 27,
+          "nonzeroG": 46,
+          "nonzeroSlopes": 30
+        },
+        {
+          "count": 105,
+          "rank": 12,
+          "nonzeroG": 2,
+          "nonzeroSlopes": 0
+        },
+        {
+          "count": 100,
+          "rank": 11,
+          "nonzeroG": 0,
+          "nonzeroSlopes": 0
+        }
+      ],
+      "remainingNonzeroG": []
+    },
+    {
+      "representative": [
+        5,
+        0,
+        8,
+        0,
+        0
+      ],
+      "multiplicity": 640,
+      "operatorsSHA256": "097376c8bb8734d327083aa30a6000037bd1de0ff733d15b3706a05a376769e0",
+      "initial": {
+        "evenG": 67108864,
+        "affineSystemsSolved": 1495591,
+        "pairsVisited": 389917928,
+        "pairsAccepted": 312,
+        "distinctG": 54
+      },
+      "rounds": [
+        {
+          "count": 312,
+          "rank": 50,
+          "nonzeroG": 114,
+          "nonzeroSlopes": 78
+        },
+        {
+          "count": 205,
+          "rank": 16,
+          "nonzeroG": 8,
+          "nonzeroSlopes": 4
+        },
+        {
+          "count": 94,
+          "rank": 11,
+          "nonzeroG": 0,
+          "nonzeroSlopes": 0
+        },
+        {
+          "count": 93,
+          "rank": 11,
+          "nonzeroG": 0,
+          "nonzeroSlopes": 0
+        }
+      ],
+      "remainingNonzeroG": []
+    },
+    {
+      "representative": [
+        5,
+        0,
+        8,
+        0,
+        1
+      ],
+      "multiplicity": 640,
+      "operatorsSHA256": "6abaded5a011a8804627d03fc048d4c609de05f77a0ab468af892865f8c94fcd",
+      "initial": {
+        "evenG": 67108864,
+        "affineSystemsSolved": 1495591,
+        "pairsVisited": 389917928,
+        "pairsAccepted": 312,
+        "distinctG": 54
+      },
+      "rounds": [
+        {
+          "count": 312,
+          "rank": 50,
+          "nonzeroG": 114,
+          "nonzeroSlopes": 78
+        },
+        {
+          "count": 202,
+          "rank": 14,
+          "nonzeroG": 4,
+          "nonzeroSlopes": 2
+        },
+        {
+          "count": 103,
+          "rank": 11,
+          "nonzeroG": 0,
+          "nonzeroSlopes": 0
+        },
+        {
+          "count": 100,
+          "rank": 11,
+          "nonzeroG": 0,
+          "nonzeroSlopes": 0
+        }
+      ],
+      "remainingNonzeroG": []
+    },
+    {
+      "representative": [
+        5,
+        8,
+        0,
+        0,
+        0
+      ],
+      "multiplicity": 640,
+      "operatorsSHA256": "6538c2e93a39e67da367dcb6bdc71d75cf316a6513a7380030325c07ec816863",
+      "initial": {
+        "evenG": 67108864,
+        "affineSystemsSolved": 1495591,
+        "pairsVisited": 389917928,
+        "pairsAccepted": 334,
+        "distinctG": 60
+      },
+      "rounds": [
+        {
+          "count": 334,
+          "rank": 53,
+          "nonzeroG": 136,
+          "nonzeroSlopes": 106
+        },
+        {
+          "count": 260,
+          "rank": 40,
+          "nonzeroG": 64,
+          "nonzeroSlopes": 44
+        },
+        {
+          "count": 190,
+          "rank": 14,
+          "nonzeroG": 2,
+          "nonzeroSlopes": 0
+        },
+        {
+          "count": 94,
+          "rank": 11,
+          "nonzeroG": 0,
+          "nonzeroSlopes": 0
+        },
+        {
+          "count": 93,
+          "rank": 11,
+          "nonzeroG": 0,
+          "nonzeroSlopes": 0
+        }
+      ],
+      "remainingNonzeroG": []
+    },
+    {
+      "representative": [
+        5,
+        8,
+        0,
+        0,
+        1
+      ],
+      "multiplicity": 640,
+      "operatorsSHA256": "a76e82f701c27dacbbe46a0ae8079cf880bd676ee5473a79dca0e407ec94f3dd",
+      "initial": {
+        "evenG": 67108864,
+        "affineSystemsSolved": 1495591,
+        "pairsVisited": 389917928,
+        "pairsAccepted": 334,
+        "distinctG": 60
+      },
+      "rounds": [
+        {
+          "count": 334,
+          "rank": 53,
+          "nonzeroG": 136,
+          "nonzeroSlopes": 106
+        },
+        {
+          "count": 259,
+          "rank": 40,
+          "nonzeroG": 62,
+          "nonzeroSlopes": 44
+        },
+        {
+          "count": 192,
+          "rank": 12,
+          "nonzeroG": 0,
+          "nonzeroSlopes": 0
+        },
+        {
+          "count": 103,
+          "rank": 11,
+          "nonzeroG": 0,
+          "nonzeroSlopes": 0
+        },
+        {
+          "count": 100,
+          "rank": 11,
+          "nonzeroG": 0,
+          "nonzeroSlopes": 0
+        }
+      ],
+      "remainingNonzeroG": []
+    },
+    {
+      "representative": [
+        5,
+        8,
+        8,
+        0,
+        0
+      ],
+      "multiplicity": 640,
+      "operatorsSHA256": "e0d3abbf17a33fb34e79d5fafb30cfd38fac05f2e51ddf9e96dde66561de1aa9",
+      "initial": {
+        "evenG": 67108864,
+        "affineSystemsSolved": 1498248,
+        "pairsVisited": 390932944,
+        "pairsAccepted": 268,
+        "distinctG": 25
+      },
+      "rounds": [
+        {
+          "count": 268,
+          "rank": 37,
+          "nonzeroG": 70,
+          "nonzeroSlopes": 46
+        },
+        {
+          "count": 202,
+          "rank": 17,
+          "nonzeroG": 10,
+          "nonzeroSlopes": 10
+        },
+        {
+          "count": 96,
+          "rank": 12,
+          "nonzeroG": 2,
+          "nonzeroSlopes": 2
+        },
+        {
+          "count": 93,
+          "rank": 11,
+          "nonzeroG": 0,
+          "nonzeroSlopes": 0
+        }
+      ],
+      "remainingNonzeroG": []
+    },
+    {
+      "representative": [
+        5,
+        8,
+        8,
+        0,
+        1
+      ],
+      "multiplicity": 640,
+      "operatorsSHA256": "64c1029a8129d24e5aedcaa502309ae41f30ea4be1eade44648dfe829169d673",
+      "initial": {
+        "evenG": 67108864,
+        "affineSystemsSolved": 1498248,
+        "pairsVisited": 390932944,
+        "pairsAccepted": 268,
+        "distinctG": 25
+      },
+      "rounds": [
+        {
+          "count": 268,
+          "rank": 37,
+          "nonzeroG": 70,
+          "nonzeroSlopes": 46
+        },
+        {
+          "count": 208,
+          "rank": 19,
+          "nonzeroG": 16,
+          "nonzeroSlopes": 16
+        },
+        {
+          "count": 105,
+          "rank": 12,
+          "nonzeroG": 2,
+          "nonzeroSlopes": 2
+        },
+        {
+          "count": 100,
+          "rank": 11,
+          "nonzeroG": 0,
+          "nonzeroSlopes": 0
+        }
+      ],
+      "remainingNonzeroG": []
+    }
+  ],
+  "conclusion": "Both delta slopes vanish at time 4; the opposite border repeats rows.",
+  "sources": {
+    "direct27half.py": "23a2cd4ee6422bc87fa969700f1357e8b607ce8103493889752cab0d066d00a2",
+    "direct27half.cpp": "7d33fb67616eb75caf431862d1ec66aa3599a08b4bfa405169d06e29aeab2219",
+    "core432.py": "91c4fa08226e00071e3524bdd2f59fbdac0a55db21ff763190dc257c5adbaafe",
+    "direct27audit.py": "aaf990669a806167220e6a81bbd4572663c469814ba1bcf3036178f58a42b774",
+    "direct27cert.txt": "b268684049d3eb25dd62abaf851deb543610fb422da6718c5b6cc156243d7e9c"
+  },
+  "executableSHA256": "8cc7b5c2b8a66d948df3d581643664ac881e94e6bce3c9d1b2998233804fc936"
+}

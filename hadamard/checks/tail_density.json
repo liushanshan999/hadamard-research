@@ -1,0 +1,371 @@
+{
+  "source_sha256": "1c608ab5d4448c5069e572913fcee4685b7fe988b42dec86ef81c027f5aca037",
+  "quadruples": [
+    {
+      "n": 3,
+      "mean": 6,
+      "variance": 0,
+      "nonconstant_histogram": []
+    },
+    {
+      "n": 5,
+      "mean": 36,
+      "variance": 256,
+      "nonconstant_histogram": [
+        [
+          16,
+          1
+        ]
+      ]
+    },
+    {
+      "n": 7,
+      "mean": 90,
+      "variance": 3072,
+      "nonconstant_histogram": [
+        [
+          32,
+          3
+        ]
+      ]
+    },
+    {
+      "n": 9,
+      "mean": 168,
+      "variance": 12288,
+      "nonconstant_histogram": [
+        [
+          32,
+          3
+        ],
+        [
+          48,
+          4
+        ]
+      ]
+    },
+    {
+      "n": 11,
+      "mean": 270,
+      "variance": 28160,
+      "nonconstant_histogram": [
+        [
+          32,
+          5
+        ],
+        [
+          48,
+          10
+        ]
+      ]
+    },
+    {
+      "n": 13,
+      "mean": 396,
+      "variance": 54528,
+      "nonconstant_histogram": [
+        [
+          32,
+          6
+        ],
+        [
+          48,
+          21
+        ]
+      ]
+    },
+    {
+      "n": 15,
+      "mean": 546,
+      "variance": 94208,
+      "nonconstant_histogram": [
+        [
+          16,
+          1
+        ],
+        [
+          32,
+          4
+        ],
+        [
+          48,
+          39
+        ]
+      ]
+    },
+    {
+      "n": 17,
+      "mean": 720,
+      "variance": 146432,
+      "nonconstant_histogram": [
+        [
+          32,
+          8
+        ],
+        [
+          48,
+          60
+        ]
+      ]
+    },
+    {
+      "n": 19,
+      "mean": 918,
+      "variance": 216576,
+      "nonconstant_histogram": [
+        [
+          32,
+          9
+        ],
+        [
+          48,
+          90
+        ]
+      ]
+    },
+    {
+      "n": 21,
+      "mean": 1140,
+      "variance": 306432,
+      "nonconstant_histogram": [
+        [
+          32,
+          9
+        ],
+        [
+          48,
+          129
+        ]
+      ]
+    },
+    {
+      "n": 23,
+      "mean": 1386,
+      "variance": 416768,
+      "nonconstant_histogram": [
+        [
+          32,
+          11
+        ],
+        [
+          48,
+          176
+        ]
+      ]
+    },
+    {
+      "n": 25,
+      "mean": 1656,
+      "variance": 551936,
+      "nonconstant_histogram": [
+        [
+          16,
+          1
+        ],
+        [
+          32,
+          10
+        ],
+        [
+          48,
+          235
+        ]
+      ]
+    },
+    {
+      "n": 27,
+      "mean": 1950,
+      "variance": 712704,
+      "nonconstant_histogram": [
+        [
+          32,
+          12
+        ],
+        [
+          48,
+          304
+        ]
+      ]
+    },
+    {
+      "n": 29,
+      "mean": 2268,
+      "variance": 901376,
+      "nonconstant_histogram": [
+        [
+          32,
+          14
+        ],
+        [
+          48,
+          385
+        ]
+      ]
+    },
+    {
+      "n": 31,
+      "mean": 2610,
+      "variance": 1121280,
+      "nonconstant_histogram": [
+        [
+          32,
+          15
+        ],
+        [
+          48,
+          480
+        ]
+      ]
+    },
+    {
+      "n": 35,
+      "mean": 3366,
+      "variance": 1662976,
+      "nonconstant_histogram": [
+        [
+          16,
+          1
+        ],
+        [
+          32,
+          15
+        ],
+        [
+          48,
+          715
+        ]
+      ]
+    },
+    {
+      "n": 45,
+      "mean": 5676,
+      "variance": 3715328,
+      "nonconstant_histogram": [
+        [
+          16,
+          1
+        ],
+        [
+          32,
+          19
+        ],
+        [
+          48,
+          1604
+        ]
+      ]
+    },
+    {
+      "n": 75,
+      "mean": 16206,
+      "variance": 18395648,
+      "nonconstant_histogram": [
+        [
+          16,
+          1
+        ],
+        [
+          32,
+          34
+        ],
+        [
+          48,
+          7969
+        ]
+      ]
+    }
+  ],
+  "exhaustive": [
+    {
+      "n": 3,
+      "oriented": 2,
+      "quartic_pass": 2,
+      "spectral_pass": 2,
+      "coupling": {
+        "mean_squared_mismatches": "0",
+        "mean_bias_cost": "0"
+      }
+    },
+    {
+      "n": 5,
+      "oriented": 4,
+      "quartic_pass": 2,
+      "spectral_pass": 2,
+      "coupling": {
+        "mean_squared_mismatches": "1/2",
+        "mean_bias_cost": "1/2"
+      }
+    },
+    {
+      "n": 7,
+      "oriented": 8,
+      "quartic_pass": 6,
+      "spectral_pass": 6,
+      "coupling": {
+        "mean_squared_mismatches": "1/6",
+        "mean_bias_cost": "2/9"
+      }
+    },
+    {
+      "n": 9,
+      "oriented": 16,
+      "quartic_pass": 12,
+      "spectral_pass": 6,
+      "coupling": {
+        "mean_squared_mismatches": "11/18",
+        "mean_bias_cost": "13/18"
+      }
+    },
+    {
+      "n": 11,
+      "oriented": 32,
+      "quartic_pass": 20,
+      "spectral_pass": 0
+    },
+    {
+      "n": 13,
+      "oriented": 64,
+      "quartic_pass": 14,
+      "spectral_pass": 8,
+      "coupling": {
+        "mean_squared_mismatches": "7/6",
+        "mean_bias_cost": "37/24"
+      }
+    },
+    {
+      "n": 15,
+      "oriented": 128,
+      "quartic_pass": 46,
+      "spectral_pass": 8
+    },
+    {
+      "n": 17,
+      "oriented": 256,
+      "quartic_pass": 102,
+      "spectral_pass": 2
+    },
+    {
+      "n": 19,
+      "oriented": 512,
+      "quartic_pass": 168,
+      "spectral_pass": 24
+    },
+    {
+      "n": 21,
+      "oriented": 1024,
+      "quartic_pass": 236,
+      "spectral_pass": 18
+    }
+  ],
+  "order3452": {
+    "n": 863,
+    "directions": 2772669694120814859578414184143083703436437075375816575170479580614621307805625623039974406104139578097391210961403571828974157824,
+    "quartic_upper_bound": "1479200/27919757",
+    "quartic_directions_at_most": 146897160012657321490598584406893276833432960104054912726932881100832927682933681034570972143820709611536414133336051723137080822,
+    "simple_exponential_rate": "431/960",
+    "improved_rate": "12433333271/3649368100",
+    "exp_partial_sum_degree9": "1253605002495176867160357856463584677683161358628419743985924674037791964140246734358184952731/41660269590010155455807826025257962469627732642527337205726681443286020480000000000000000000",
+    "spectral_strict_upper_bound": "1/30",
+    "spectral_directions_at_most": 92422323137360495319280472804769456781214569179193885839015986020487376926854187434665813536804652603246373698713452394299138594
+  }
+}

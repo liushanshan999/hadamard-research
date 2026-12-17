@@ -1,0 +1,18 @@
+{
+  "source_sha256": "360bcaf76fb883d073f256f2ef6574e0e0ae43c65e33687787177201886a75fc",
+  "certificate_sha256": "899c139bc6eec4de1a26225d7fe249c471459ea841e2e14dc13f7ca01e8adf40",
+  "parity": {
+    "1": 1,
+    "2": 127,
+    "3": 273,
+    "4": 82,
+    "5": 1
+  },
+  "polynomial_identities": 140,
+  "residual_case": {
+    "spectral": "01120031",
+    "physical": "01121232",
+    "dc": 1
+  },
+  "zero_sum_support": 6
+}

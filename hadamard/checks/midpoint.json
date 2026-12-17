@@ -1,0 +1,322 @@
+{
+  "inputs": {
+    "midpoint.py": "cc7091e81955dc5e5bf69ce206e4e27fb69de451a7dae2d5f731b11a5e174d2d",
+    "split.py": "94b2de588a71b10c2769b482ebf5c4e86867173e0e6256845ed72fe01d92b241",
+    "multimask.py": "8211220e92ac796a1862dd502d1121a979b2ec6a5882d3cee5d3538185b274be",
+    "pairs.py": "3eaebab4c25a936ff79b35b22e7cfb0e61a528e48dba348bff6fd8cd9e494dfd"
+  },
+  "masks": 576,
+  "primeClassesMod8": [
+    1,
+    5
+  ],
+  "direct": [
+    {
+      "P": 5,
+      "K": 4,
+      "order": 160,
+      "contrastOver4": [
+        71,
+        87,
+        11,
+        11
+      ],
+      "allOnesOver4": [
+        11,
+        7,
+        31,
+        31
+      ],
+      "residue": 64
+    },
+    {
+      "P": 5,
+      "K": 8,
+      "order": 320,
+      "contrastOver4": [
+        159,
+        175,
+        19,
+        19
+      ],
+      "allOnesOver4": [
+        19,
+        15,
+        39,
+        39
+      ],
+      "residue": 128
+    },
+    {
+      "P": 5,
+      "K": 16,
+      "order": 640,
+      "contrastOver4": [
+        335,
+        351,
+        35,
+        35
+      ],
+      "allOnesOver4": [
+        35,
+        31,
+        55,
+        55
+      ],
+      "residue": 256
+    },
+    {
+      "P": 13,
+      "K": 4,
+      "order": 416,
+      "contrastOver4": [
+        167,
+        215,
+        19,
+        19
+      ],
+      "allOnesOver4": [
+        11,
+        7,
+        175,
+        175
+      ],
+      "residue": 64
+    }
+  ],
+  "screening": [
+    {
+      "pieces": 1,
+      "types": 85,
+      "counts": {
+        "total": 85,
+        "phi": 0,
+        "contrast": 0,
+        "leading": 0,
+        "width": 0
+      },
+      "samples": []
+    },
+    {
+      "pieces": 2,
+      "types": 85,
+      "counts": {
+        "total": 3655,
+        "phi": 492,
+        "contrast": 0,
+        "leading": 0,
+        "width": 0
+      },
+      "samples": []
+    },
+    {
+      "pieces": 4,
+      "types": 85,
+      "counts": {
+        "total": 2331890,
+        "phi": 171150,
+        "contrast": 921,
+        "leading": 425,
+        "width": 34
+      },
+      "samples": [
+        {
+          "qMod8d": 4,
+          "values": [
+            [
+              0,
+              4,
+              0,
+              4,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              4,
+              -1
+            ],
+            [
+              0,
+              4,
+              4,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              4,
+              0,
+              1
+            ],
+            [
+              5,
+              1,
+              1,
+              1,
+              -4,
+              0,
+              0,
+              0,
+              4,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              5,
+              1,
+              1,
+              1,
+              4,
+              0,
+              0,
+              0,
+              4,
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "qMod8d": 4,
+          "values": [
+            [
+              0,
+              4,
+              0,
+              4,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              4,
+              -1
+            ],
+            [
+              1,
+              1,
+              1,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              4,
+              0,
+              4,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              4,
+              0,
+              1
+            ],
+            [
+              4,
+              4,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              4,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "qMod8d": 4,
+          "values": [
+            [
+              0,
+              4,
+              0,
+              4,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              4,
+              -1
+            ],
+            [
+              1,
+              1,
+              1,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              4,
+              0,
+              4,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              4,
+              0,
+              1
+            ],
+            [
+              4,
+              4,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              4,
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "scope": "Necessary conditions for P=1 mod 128 and K a power of two >=128. Leading filter assumes equal ordinary masses. Not a construction."
+}

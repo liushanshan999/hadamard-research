@@ -1,0 +1,712 @@
+{
+  "inputs": {
+    "ledger.py": "b948456a3f3972aafd459137f463426e2e197125b201e16da8b4d96d9335b034",
+    "quarters.py": "4620e04e45b60d47504d481ddc18f30f04d2747c60a65e9214311b5621c61734"
+  },
+  "arithmeticCases": 385,
+  "examples": [
+    {
+      "K": 32,
+      "D": 4,
+      "z": 11,
+      "P": 4129,
+      "n": 768499818940,
+      "q": 726953,
+      "h": 46524992,
+      "width": [
+        46525628,
+        46525440
+      ],
+      "sumWidths": 93051068,
+      "candidateRows": 768406767872,
+      "testedPrimes": [
+        4129,
+        46525627,
+        181739
+      ],
+      "walshMultiplier": 256,
+      "pairedTable": [
+        [
+          20153,
+          20911,
+          4371,
+          0
+        ],
+        [
+          0,
+          0,
+          45435,
+          0
+        ],
+        [
+          0,
+          0,
+          20520,
+          24903
+        ],
+        [
+          0,
+          0,
+          0,
+          45423
+        ]
+      ],
+      "rankOneMultiplicities": [
+        0,
+        0,
+        22,
+        22
+      ],
+      "contrasts": [
+        768499818940,
+        768499818940,
+        768499818940,
+        768499818940
+      ],
+      "mixed": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "lines": [
+        82546892,
+        85651900,
+        768499818940,
+        768499818940
+      ],
+      "shiftBounds": {
+        "greedyLowerBounds": [
+          36,
+          24,
+          44,
+          24
+        ],
+        "alternativeTable": [
+          [
+            20153,
+            379,
+            24903,
+            0
+          ],
+          [
+            0,
+            20532,
+            0,
+            24903
+          ],
+          [
+            0,
+            0,
+            45423,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            45423
+          ]
+        ],
+        "alternativeLowerBounds": [
+          36,
+          32,
+          24,
+          24
+        ],
+        "cutGap": 379,
+        "allTablesLowerBound": 28,
+        "withoutCoreUpperBound": 12,
+        "dimensionUpperBound": 10,
+        "impossibleForEveryTable": true
+      },
+      "belowTwoThirds": false
+    },
+    {
+      "K": 64,
+      "D": 394,
+      "z": 15,
+      "P": 806977,
+      "n": 80023672733574012,
+      "q": 193681033,
+      "h": 24791172224,
+      "width": [
+        24791173500,
+        24791173120
+      ],
+      "sumWidths": 49582346620,
+      "candidateRows": 80023623151227392,
+      "testedPrimes": [
+        806977,
+        24791173499,
+        48420259
+      ],
+      "walshMultiplier": 512,
+      "pairedTable": [
+        [
+          5549748,
+          5699480,
+          855837,
+          0
+        ],
+        [
+          0,
+          0,
+          12105065,
+          0
+        ],
+        [
+          0,
+          0,
+          5624598,
+          6480451
+        ],
+        [
+          0,
+          0,
+          0,
+          12105049
+        ]
+      ],
+      "rankOneMultiplicities": [
+        0,
+        0,
+        30,
+        30
+      ],
+      "contrasts": [
+        80023672733574012,
+        80023672733574012,
+        80023672733574012,
+        80023672733574012
+      ],
+      "mixed": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "lines": [
+        45463536012,
+        46690141052,
+        80023672733574012,
+        80023672733574012
+      ],
+      "shiftBounds": {
+        "greedyLowerBounds": [
+          28,
+          20,
+          44,
+          24
+        ],
+        "alternativeTable": [
+          [
+            5549748,
+            74866,
+            6480451,
+            0
+          ],
+          [
+            0,
+            5624614,
+            0,
+            6480451
+          ],
+          [
+            0,
+            0,
+            12105049,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            12105049
+          ]
+        ],
+        "alternativeLowerBounds": [
+          28,
+          28,
+          24,
+          24
+        ],
+        "cutGap": 74866,
+        "allTablesLowerBound": 28,
+        "withoutCoreUpperBound": 14,
+        "dimensionUpperBound": 12,
+        "impossibleForEveryTable": true
+      },
+      "belowTwoThirds": true
+    },
+    {
+      "K": 128,
+      "D": 38,
+      "z": 17,
+      "P": 155777,
+      "n": 6759055898789628,
+      "q": 42372233,
+      "h": 10847291648,
+      "width": [
+        10847294204,
+        10847293440
+      ],
+      "sumWidths": 21694587644,
+      "candidateRows": 6759034204201984,
+      "testedPrimes": [
+        155777,
+        10847294203,
+        10593059
+      ],
+      "walshMultiplier": 1024,
+      "pairedTable": [
+        [
+          1226924,
+          1255980,
+          165361,
+          0
+        ],
+        [
+          0,
+          0,
+          2648265,
+          0
+        ],
+        [
+          0,
+          0,
+          1241434,
+          1406813
+        ],
+        [
+          0,
+          0,
+          0,
+          2648247
+        ]
+      ],
+      "rankOneMultiplicities": [
+        0,
+        0,
+        34,
+        34
+      ],
+      "contrasts": [
+        6759055898789628,
+        6759055898789628,
+        6759055898789628,
+        6759055898789628
+      ],
+      "mixed": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "lines": [
+        20101923596,
+        20577978108,
+        6759055898789628,
+        6759055898789628
+      ],
+      "shiftBounds": {
+        "greedyLowerBounds": [
+          28,
+          20,
+          44,
+          24
+        ],
+        "alternativeTable": [
+          [
+            1226924,
+            14528,
+            1406813,
+            0
+          ],
+          [
+            0,
+            1241452,
+            0,
+            1406813
+          ],
+          [
+            0,
+            0,
+            2648247,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            2648247
+          ]
+        ],
+        "alternativeLowerBounds": [
+          28,
+          28,
+          24,
+          24
+        ],
+        "cutGap": 14528,
+        "allTablesLowerBound": 28,
+        "withoutCoreUpperBound": 16,
+        "dimensionUpperBound": 14,
+        "impossibleForEveryTable": true
+      },
+      "belowTwoThirds": true
+    },
+    {
+      "K": 256,
+      "D": 382,
+      "z": 11,
+      "P": 3129601,
+      "n": 3530413687367503356,
+      "q": 550816073,
+      "h": 282017829376,
+      "width": [
+        282017834492,
+        282017832960
+      ],
+      "sumWidths": 564035667452,
+      "candidateRows": 3530413123331835904,
+      "testedPrimes": [
+        3129601,
+        282017834491,
+        137704019
+      ],
+      "walshMultiplier": 2048,
+      "pairedTable": [
+        [
+          15258530,
+          15843802,
+          3323673,
+          0
+        ],
+        [
+          0,
+          0,
+          34426005,
+          0
+        ],
+        [
+          0,
+          0,
+          15551154,
+          18874839
+        ],
+        [
+          0,
+          0,
+          0,
+          34425993
+        ]
+      ],
+      "rankOneMultiplicities": [
+        0,
+        0,
+        22,
+        22
+      ],
+      "contrasts": [
+        3530413687367503356,
+        3530413687367503356,
+        3530413687367503356,
+        3530413687367503356
+      ],
+      "mixed": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "lines": [
+        499991512588,
+        519169707516,
+        3530413687367503356,
+        3530413687367503356
+      ],
+      "shiftBounds": {
+        "greedyLowerBounds": [
+          28,
+          20,
+          44,
+          24
+        ],
+        "alternativeTable": [
+          [
+            15258530,
+            292636,
+            18874839,
+            0
+          ],
+          [
+            0,
+            15551166,
+            0,
+            18874839
+          ],
+          [
+            0,
+            0,
+            34425993,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            34425993
+          ]
+        ],
+        "alternativeLowerBounds": [
+          28,
+          28,
+          24,
+          24
+        ],
+        "cutGap": 292636,
+        "allTablesLowerBound": 28,
+        "withoutCoreUpperBound": 18,
+        "dimensionUpperBound": 16,
+        "impossibleForEveryTable": true
+      },
+      "belowTwoThirds": true
+    },
+    {
+      "K": 512,
+      "D": 32,
+      "z": 9,
+      "P": 524801,
+      "n": 162448603878267900,
+      "q": 75572009,
+      "h": 77385737216,
+      "width": [
+        77385747452,
+        77385744384
+      ],
+      "sumWidths": 154771491836,
+      "candidateRows": 162448449106776064,
+      "testedPrimes": [
+        524801,
+        77385747451,
+        18893003
+      ],
+      "walshMultiplier": 4096,
+      "pairedTable": [
+        [
+          2033753,
+          2132025,
+          557473,
+          0
+        ],
+        [
+          0,
+          0,
+          4723251,
+          0
+        ],
+        [
+          0,
+          0,
+          2082879,
+          2640362
+        ],
+        [
+          0,
+          0,
+          0,
+          4723241
+        ]
+      ],
+      "rankOneMultiplicities": [
+        0,
+        0,
+        18,
+        18
+      ],
+      "contrasts": [
+        162448603878267900,
+        162448603878267900,
+        162448603878267900,
+        162448603878267900
+      ],
+      "mixed": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "lines": [
+        133284039692,
+        139724397564,
+        162448603878267900,
+        162448603878267900
+      ],
+      "shiftBounds": {
+        "greedyLowerBounds": [
+          36,
+          24,
+          44,
+          20
+        ],
+        "alternativeTable": [
+          [
+            2033753,
+            49136,
+            2640362,
+            0
+          ],
+          [
+            0,
+            2082889,
+            0,
+            2640362
+          ],
+          [
+            0,
+            0,
+            4723241,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            4723241
+          ]
+        ],
+        "alternativeLowerBounds": [
+          28,
+          28,
+          20,
+          20
+        ],
+        "cutGap": 49136,
+        "allTablesLowerBound": 28,
+        "withoutCoreUpperBound": 20,
+        "dimensionUpperBound": 18,
+        "impossibleForEveryTable": true
+      },
+      "belowTwoThirds": true
+    },
+    {
+      "K": 1024,
+      "D": 22,
+      "z": 5,
+      "P": 721921,
+      "n": 341556770107439100,
+      "q": 57754121,
+      "h": 118280439808,
+      "width": [
+        118280460284,
+        118280454144
+      ],
+      "sumWidths": 236560914428,
+      "candidateRows": 341556533546524672,
+      "testedPrimes": [
+        721921,
+        118280460283,
+        14438531
+      ],
+      "walshMultiplier": 8192,
+      "pairedTable": [
+        [
+          1353704,
+          1488976,
+          766953,
+          0
+        ],
+        [
+          0,
+          0,
+          3609633,
+          0
+        ],
+        [
+          0,
+          0,
+          1421334,
+          2188293
+        ],
+        [
+          0,
+          0,
+          0,
+          3609627
+        ]
+      ],
+      "rankOneMultiplicities": [
+        0,
+        0,
+        10,
+        10
+      ],
+      "contrasts": [
+        341556770107439100,
+        341556770107439100,
+        341556770107439100,
+        341556770107439100
+      ],
+      "mixed": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "lines": [
+        177432696844,
+        195163076604,
+        341556770107439100,
+        341556770107439100
+      ],
+      "shiftBounds": {
+        "greedyLowerBounds": [
+          28,
+          20,
+          44,
+          24
+        ],
+        "alternativeTable": [
+          [
+            1353704,
+            67636,
+            2188293,
+            0
+          ],
+          [
+            0,
+            1421340,
+            0,
+            2188293
+          ],
+          [
+            0,
+            0,
+            3609627,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            3609627
+          ]
+        ],
+        "alternativeLowerBounds": [
+          28,
+          28,
+          24,
+          24
+        ],
+        "cutGap": 67636,
+        "allTablesLowerBound": 28,
+        "withoutCoreUpperBound": 22,
+        "dimensionUpperBound": 20,
+        "impossibleForEveryTable": true
+      },
+      "belowTwoThirds": true
+    }
+  ],
+  "scope": "Arithmetic targets only. Separate complementary lists per sign and cell with pairwise cross cancellation are impossible for all six margins. Slot lower bounds are necessary, not sufficient. No row-count theorem."
+}

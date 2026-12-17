@@ -1,0 +1,283 @@
+{
+  "source": "dd916d46b627da5737d459ba1622a613cfe41b3310345dde7348d65e284a662c",
+  "bounds": [
+    {
+      "p": 23,
+      "modulus": 2,
+      "b": 3,
+      "conditions": 8,
+      "lhs_bits": 520,
+      "rhs_bits": 529
+    },
+    {
+      "p": 23,
+      "modulus": 4,
+      "b": 5,
+      "conditions": 6,
+      "lhs_bits": 620,
+      "rhs_bits": 639
+    },
+    {
+      "p": 23,
+      "modulus": 8,
+      "b": 7,
+      "conditions": 4,
+      "lhs_bits": 719,
+      "rhs_bits": 749
+    },
+    {
+      "p": 47,
+      "modulus": 2,
+      "b": 6,
+      "conditions": 17,
+      "lhs_bits": 2884,
+      "rhs_bits": 2899
+    },
+    {
+      "p": 47,
+      "modulus": 4,
+      "b": 10,
+      "conditions": 13,
+      "lhs_bits": 3395,
+      "rhs_bits": 3405
+    },
+    {
+      "p": 47,
+      "modulus": 8,
+      "b": 14,
+      "conditions": 9,
+      "lhs_bits": 3906,
+      "rhs_bits": 3911
+    },
+    {
+      "p": 863,
+      "modulus": 2,
+      "b": 75,
+      "conditions": 356,
+      "lhs_bits": 1810745,
+      "rhs_bits": 1811026
+    },
+    {
+      "p": 863,
+      "modulus": 4,
+      "b": 119,
+      "conditions": 312,
+      "lhs_bits": 1995705,
+      "rhs_bits": 1996356
+    },
+    {
+      "p": 863,
+      "modulus": 8,
+      "b": 163,
+      "conditions": 268,
+      "lhs_bits": 2180665,
+      "rhs_bits": 2181686
+    }
+  ],
+  "binary": [
+    {
+      "length": 9,
+      "trials": 40
+    },
+    {
+      "length": 11,
+      "trials": 40
+    },
+    {
+      "length": 15,
+      "trials": 40
+    },
+    {
+      "length": 23,
+      "trials": 40
+    },
+    {
+      "length": 47,
+      "trials": 40
+    },
+    {
+      "length": 863,
+      "trials": 40
+    }
+  ],
+  "crt": [
+    {
+      "p": 23,
+      "order": 11,
+      "zero_products": 6,
+      "nonzero_products": 6
+    },
+    {
+      "p": 47,
+      "order": 23,
+      "zero_products": 6,
+      "nonzero_products": 6
+    },
+    {
+      "p": 863,
+      "order": 431,
+      "zero_products": 6,
+      "nonzero_products": 6
+    }
+  ],
+  "census": [
+    {
+      "p": 11,
+      "checks": [
+        {
+          "modulus": 0,
+          "inputs": 52360,
+          "unordered_pairs": 528,
+          "hits": 5
+        },
+        {
+          "modulus": 2,
+          "inputs": 52360,
+          "unordered_pairs": 528,
+          "hits": 5
+        },
+        {
+          "modulus": 4,
+          "inputs": 52360,
+          "unordered_pairs": 528,
+          "hits": 5
+        },
+        {
+          "modulus": 8,
+          "inputs": 52360,
+          "unordered_pairs": 528,
+          "hits": 5
+        }
+      ],
+      "indices": [
+        [
+          3,
+          5,
+          15,
+          22
+        ],
+        [
+          6,
+          20,
+          23,
+          26
+        ],
+        [
+          7,
+          9,
+          12,
+          29
+        ],
+        [
+          10,
+          18,
+          25,
+          30
+        ],
+        [
+          13,
+          17,
+          24,
+          27
+        ]
+      ]
+    },
+    {
+      "p": 23,
+      "checks": [
+        {
+          "modulus": 0,
+          "inputs": 735157158400,
+          "unordered_pairs": 2098176,
+          "hits": 11
+        },
+        {
+          "modulus": 2,
+          "inputs": 735157158400,
+          "unordered_pairs": 2098176,
+          "hits": 11
+        },
+        {
+          "modulus": 4,
+          "inputs": 735157158400,
+          "unordered_pairs": 2098176,
+          "hits": 11
+        },
+        {
+          "modulus": 8,
+          "inputs": 735157158400,
+          "unordered_pairs": 2098176,
+          "hits": 11
+        }
+      ],
+      "indices": [
+        [
+          43,
+          339,
+          412,
+          1819
+        ],
+        [
+          167,
+          596,
+          799,
+          1555
+        ],
+        [
+          174,
+          1076,
+          1417,
+          1772
+        ],
+        [
+          201,
+          668,
+          750,
+          1860
+        ],
+        [
+          211,
+          1256,
+          1509,
+          1569
+        ],
+        [
+          309,
+          450,
+          740,
+          1516
+        ],
+        [
+          344,
+          1380,
+          1521,
+          1586
+        ],
+        [
+          527,
+          702,
+          804,
+          1130
+        ],
+        [
+          671,
+          752,
+          794,
+          1162
+        ],
+        [
+          842,
+          1031,
+          1395,
+          1473
+        ],
+        [
+          912,
+          1329,
+          1549,
+          1875
+        ]
+      ]
+    }
+  ]
+}

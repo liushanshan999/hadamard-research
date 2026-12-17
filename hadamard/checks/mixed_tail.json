@@ -1,0 +1,50 @@
+{
+  "inputs": {
+    "mixed_tail.py": "c60d56d53298ba74d80cb3a2c28e3a6c322b266dcf18c9a9102001b3743da360",
+    "split.py": "94b2de588a71b10c2769b482ebf5c4e86867173e0e6256845ed72fe01d92b241"
+  },
+  "boundary": {
+    "K": 8,
+    "identityDefect": 0,
+    "midpointAnticommutatorSquared": 384
+  },
+  "finite": [
+    {
+      "K": 8,
+      "diagonalCount": 4,
+      "offDiagonalCount": 2,
+      "modulus": 3,
+      "pairs": 8,
+      "residueMatches": 0,
+      "fullSigns": 0,
+      "example": null,
+      "commonKeysByProperFactor": {}
+    },
+    {
+      "K": 16,
+      "diagonalCount": 64,
+      "offDiagonalCount": 12,
+      "modulus": 7,
+      "pairs": 768,
+      "residueMatches": 0,
+      "fullSigns": 0,
+      "example": null,
+      "commonKeysByProperFactor": {}
+    },
+    {
+      "K": 32,
+      "diagonalCount": 92160,
+      "offDiagonalCount": 26768,
+      "modulus": 15,
+      "pairs": 2466938880,
+      "residueMatches": 0,
+      "fullSigns": 0,
+      "example": null,
+      "commonKeysByProperFactor": {
+        "3": 240,
+        "5": 6
+      }
+    }
+  ],
+  "scope": "Symmetric full sign matrices with last blocks in {W,-W,R,-R}, anticommuting with L and e. No individual orthogonality assumed."
+}

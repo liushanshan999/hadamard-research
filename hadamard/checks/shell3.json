@@ -1,0 +1,163 @@
+{
+  "source": "31daef18bca8c381cee859231f1c0ac288d6cdcd0ecae5dd675299613193977c",
+  "types": 91,
+  "cases": 6414,
+  "exceptional": {
+    "E6": {
+      "size": 27,
+      "degree": 16,
+      "antipodal": false
+    },
+    "E7": {
+      "size": 56,
+      "degree": 27,
+      "antipodal": true
+    }
+  },
+  "cubic_gap": {
+    "608": -89664,
+    "609": 245214,
+    "859": 172253964,
+    "3452": 33294271368
+  },
+  "top": [
+    {
+      "orbit": [
+        "S12"
+      ],
+      "fraction": "99/128"
+    },
+    {
+      "orbit": [
+        "V",
+        "V",
+        "V"
+      ],
+      "fraction": "3/4"
+    },
+    {
+      "orbit": [
+        "E7",
+        "E7"
+      ],
+      "fraction": "81/112"
+    },
+    {
+      "orbit": [
+        "V",
+        "S8"
+      ],
+      "fraction": "91/128"
+    },
+    {
+      "orbit": [
+        "A15.4"
+      ],
+      "fraction": "9/13"
+    },
+    {
+      "orbit": [
+        "A14.4"
+      ],
+      "fraction": "2/3"
+    },
+    {
+      "orbit": [
+        "A1.1",
+        "S10"
+      ],
+      "fraction": "21/32"
+    },
+    {
+      "orbit": [
+        "S6",
+        "E7"
+      ],
+      "fraction": "585/896"
+    },
+    {
+      "orbit": [
+        "A11.6"
+      ],
+      "fraction": "9/14"
+    },
+    {
+      "orbit": [
+        "A13.4"
+      ],
+      "fraction": "7/11"
+    },
+    {
+      "orbit": [
+        "S4",
+        "V",
+        "V"
+      ],
+      "fraction": "5/8"
+    },
+    {
+      "orbit": [
+        "A1.1",
+        "V",
+        "E7"
+      ],
+      "fraction": "69/112"
+    },
+    {
+      "orbit": [
+        "E6",
+        "A11.2"
+      ],
+      "fraction": "20/33"
+    },
+    {
+      "orbit": [
+        "S4",
+        "S8"
+      ],
+      "fraction": "77/128"
+    },
+    {
+      "orbit": [
+        "V",
+        "A7.4"
+      ],
+      "fraction": "3/5"
+    },
+    {
+      "orbit": [
+        "A12.4"
+      ],
+      "fraction": "3/5"
+    },
+    {
+      "orbit": [
+        "E6",
+        "A10.2"
+      ],
+      "fraction": "16/27"
+    },
+    {
+      "orbit": [
+        "S6",
+        "S6"
+      ],
+      "fraction": "75/128"
+    },
+    {
+      "orbit": [
+        "A3.2",
+        "V",
+        "V"
+      ],
+      "fraction": "7/12"
+    },
+    {
+      "orbit": [
+        "A5.3",
+        "E7"
+      ],
+      "fraction": "81/140"
+    }
+  ]
+}

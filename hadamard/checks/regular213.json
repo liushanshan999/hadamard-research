@@ -1,0 +1,33 @@
+{
+  "order": 181476,
+  "parameter": 213,
+  "commonSum": 426,
+  "group": [
+    3,
+    3,
+    71,
+    71
+  ],
+  "componentSums": [
+    213,
+    213,
+    213,
+    213
+  ],
+  "shifts": 45369,
+  "largestNonzeroCorrelation": 0,
+  "reduced": {
+    "lines": 72,
+    "shiftsPerLine": 9,
+    "gramDefect": 0,
+    "crossDefect": 0
+  },
+  "array": {
+    "symbolicOffDiagonalPairs": 6,
+    "sampledRows": 20,
+    "sampledColumns": 20
+  },
+  "sourceSHA256": "17acc1b23fe3a61b50e5bc1003d4f8dc0c9cb46f8435e8279b216d2324846f23",
+  "signsSHA256": "9bf52240ee17ba69e0291780ded84d640f8fea8e422976ae0eede003b0fac533",
+  "scope": "All group shifts, all symbolic block cancellations, sample rows and columns; no dense H or dense H H^T formed."
+}

@@ -1,0 +1,4446 @@
+{
+  "source_sha256": {
+    "twin_multipliers.py": "e6049de1888811d6cf038aa97285962653caeb83c07b7e0644d30ae020182102",
+    "twin_completion.py": "a17f2587ad8d01787814b5dce3ed1ec6d75c9ef2a7f04ea45717a98ec144714a",
+    "reflection_pair.py": "9493aa8761cd22c788d9f5b27135ee774e677c54ad0ebcba9a6956e3333890b1",
+    "colour_lift.py": "e85606edb70787a568faa30392f88c8b47b18ac07dfca5decdec99aaa02d02f7",
+    "moment_orbits.py": "896eccbd86e27c8f6a375b8c75c4a7fa67838c7c5b30cba0328adca5be05d118"
+  },
+  "q_limit": 2000,
+  "binomial_support_tests": 164,
+  "direct_field_tests": 149,
+  "rigid_field_tests": 109,
+  "half_interval_tests": 147,
+  "distinct_fronts_in_field_tests": 25265,
+  "extra_front_symmetries_in_field_tests": [
+    29
+  ],
+  "distinct_fronts_in_rigid_tests": 19365,
+  "records": [
+    {
+      "q": 5,
+      "n": 3,
+      "ell": 5,
+      "a": 1,
+      "support": 3,
+      "max_nonzero_difference_count": 2,
+      "cyclic_peak_count": 2,
+      "pair_group": [
+        1,
+        2
+      ],
+      "half_interval_group": [
+        1,
+        2
+      ],
+      "front_group": [
+        1,
+        2
+      ],
+      "tail_exact_group": [
+        1,
+        2
+      ],
+      "distinct_fronts": 1,
+      "theorem_A": true,
+      "H": 1
+    },
+    {
+      "q": 9,
+      "n": 5,
+      "ell": 3,
+      "a": 2,
+      "support": 4,
+      "max_nonzero_difference_count": 2,
+      "cyclic_peak_count": 4,
+      "pair_group": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "q": 13,
+      "n": 7,
+      "ell": 13,
+      "a": 1,
+      "support": 7,
+      "max_nonzero_difference_count": 6,
+      "cyclic_peak_count": 6,
+      "pair_group": [
+        1,
+        6
+      ],
+      "half_interval_group": [
+        1,
+        6
+      ],
+      "front_group": [
+        1,
+        6
+      ],
+      "tail_exact_group": [
+        1,
+        6
+      ],
+      "distinct_fronts": 3,
+      "theorem_A": true,
+      "H": 1
+    },
+    {
+      "q": 17,
+      "n": 9,
+      "ell": 17,
+      "a": 1,
+      "support": 9,
+      "max_nonzero_difference_count": 8,
+      "cyclic_peak_count": 8,
+      "pair_group": [
+        1,
+        8
+      ],
+      "half_interval_group": [
+        1,
+        8
+      ],
+      "front_group": [
+        1,
+        8
+      ],
+      "tail_exact_group": [
+        1,
+        8
+      ],
+      "distinct_fronts": 3,
+      "theorem_A": true,
+      "H": 2
+    },
+    {
+      "q": 25,
+      "n": 13,
+      "ell": 5,
+      "a": 2,
+      "support": 9,
+      "max_nonzero_difference_count": 6,
+      "cyclic_peak_count": 4,
+      "pair_group": [
+        1,
+        5,
+        8,
+        12
+      ]
+    },
+    {
+      "q": 29,
+      "n": 15,
+      "ell": 29,
+      "a": 1,
+      "support": 15,
+      "max_nonzero_difference_count": 14,
+      "cyclic_peak_count": 14,
+      "pair_group": [
+        1,
+        14
+      ],
+      "half_interval_group": [
+        1,
+        4,
+        11,
+        14
+      ],
+      "front_group": [
+        1,
+        4,
+        11,
+        14
+      ],
+      "tail_exact_group": [
+        1,
+        14
+      ],
+      "distinct_fronts": 2,
+      "theorem_A": false,
+      "H": 3
+    },
+    {
+      "q": 37,
+      "n": 19,
+      "ell": 37,
+      "a": 1,
+      "support": 19,
+      "max_nonzero_difference_count": 18,
+      "cyclic_peak_count": 18,
+      "pair_group": [
+        1,
+        18
+      ],
+      "half_interval_group": [
+        1,
+        18
+      ],
+      "front_group": [
+        1,
+        18
+      ],
+      "tail_exact_group": [
+        1,
+        18
+      ],
+      "distinct_fronts": 9,
+      "theorem_A": true,
+      "H": 1
+    },
+    {
+      "q": 41,
+      "n": 21,
+      "ell": 41,
+      "a": 1,
+      "support": 21,
+      "max_nonzero_difference_count": 20,
+      "cyclic_peak_count": 20,
+      "pair_group": [
+        1,
+        20
+      ],
+      "half_interval_group": [
+        1,
+        20
+      ],
+      "front_group": [
+        1,
+        20
+      ],
+      "tail_exact_group": [
+        1,
+        20
+      ],
+      "distinct_fronts": 6,
+      "theorem_A": true,
+      "H": 3
+    },
+    {
+      "q": 49,
+      "n": 25,
+      "ell": 7,
+      "a": 2,
+      "support": 16,
+      "max_nonzero_difference_count": 12,
+      "cyclic_peak_count": 4,
+      "pair_group": [
+        1,
+        7,
+        18,
+        24
+      ],
+      "front_group": [
+        1,
+        7,
+        18,
+        24
+      ],
+      "tail_exact_group": [
+        1,
+        24
+      ],
+      "distinct_fronts": 5,
+      "theorem_A": true,
+      "H": 2
+    },
+    {
+      "q": 53,
+      "n": 27,
+      "ell": 53,
+      "a": 1,
+      "support": 27,
+      "max_nonzero_difference_count": 26,
+      "cyclic_peak_count": 26,
+      "pair_group": [
+        1,
+        26
+      ],
+      "half_interval_group": [
+        1,
+        26
+      ],
+      "front_group": [
+        1,
+        26
+      ],
+      "tail_exact_group": [
+        1,
+        26
+      ],
+      "distinct_fronts": 9,
+      "theorem_A": true,
+      "H": 3
+    },
+    {
+      "q": 61,
+      "n": 31,
+      "ell": 61,
+      "a": 1,
+      "support": 31,
+      "max_nonzero_difference_count": 30,
+      "cyclic_peak_count": 30,
+      "pair_group": [
+        1,
+        30
+      ],
+      "half_interval_group": [
+        1,
+        30
+      ],
+      "front_group": [
+        1,
+        30
+      ],
+      "tail_exact_group": [
+        1,
+        30
+      ],
+      "distinct_fronts": 15,
+      "theorem_A": true,
+      "H": 3
+    },
+    {
+      "q": 73,
+      "n": 37,
+      "ell": 73,
+      "a": 1,
+      "support": 37,
+      "max_nonzero_difference_count": 36,
+      "cyclic_peak_count": 36,
+      "pair_group": [
+        1,
+        36
+      ],
+      "half_interval_group": [
+        1,
+        36
+      ],
+      "front_group": [
+        1,
+        36
+      ],
+      "tail_exact_group": [
+        1,
+        36
+      ],
+      "distinct_fronts": 18,
+      "theorem_A": true,
+      "H": 1
+    },
+    {
+      "q": 81,
+      "n": 41,
+      "ell": 3,
+      "a": 4,
+      "support": 16,
+      "max_nonzero_difference_count": 8,
+      "cyclic_peak_count": 8,
+      "pair_group": [
+        1,
+        3,
+        9,
+        14,
+        27,
+        32,
+        38,
+        40
+      ]
+    },
+    {
+      "q": 89,
+      "n": 45,
+      "ell": 89,
+      "a": 1,
+      "support": 45,
+      "max_nonzero_difference_count": 44,
+      "cyclic_peak_count": 44,
+      "pair_group": [
+        1,
+        44
+      ],
+      "half_interval_group": [
+        1,
+        44
+      ],
+      "front_group": [
+        1,
+        44
+      ],
+      "tail_exact_group": [
+        1,
+        44
+      ],
+      "distinct_fronts": 12,
+      "theorem_A": false,
+      "H": 5
+    },
+    {
+      "q": 97,
+      "n": 49,
+      "ell": 97,
+      "a": 1,
+      "support": 49,
+      "max_nonzero_difference_count": 48,
+      "cyclic_peak_count": 48,
+      "pair_group": [
+        1,
+        48
+      ],
+      "half_interval_group": [
+        1,
+        48
+      ],
+      "front_group": [
+        1,
+        48
+      ],
+      "tail_exact_group": [
+        1,
+        48
+      ],
+      "distinct_fronts": 21,
+      "theorem_A": true,
+      "H": 2
+    },
+    {
+      "q": 101,
+      "n": 51,
+      "ell": 101,
+      "a": 1,
+      "support": 51,
+      "max_nonzero_difference_count": 50,
+      "cyclic_peak_count": 50,
+      "pair_group": [
+        1,
+        50
+      ],
+      "half_interval_group": [
+        1,
+        50
+      ],
+      "front_group": [
+        1,
+        50
+      ],
+      "tail_exact_group": [
+        1,
+        50
+      ],
+      "distinct_fronts": 16,
+      "theorem_A": true,
+      "H": 5
+    },
+    {
+      "q": 109,
+      "n": 55,
+      "ell": 109,
+      "a": 1,
+      "support": 55,
+      "max_nonzero_difference_count": 54,
+      "cyclic_peak_count": 54,
+      "pair_group": [
+        1,
+        54
+      ],
+      "half_interval_group": [
+        1,
+        54
+      ],
+      "front_group": [
+        1,
+        54
+      ],
+      "tail_exact_group": [
+        1,
+        54
+      ],
+      "distinct_fronts": 20,
+      "theorem_A": true,
+      "H": 3
+    },
+    {
+      "q": 113,
+      "n": 57,
+      "ell": 113,
+      "a": 1,
+      "support": 57,
+      "max_nonzero_difference_count": 56,
+      "cyclic_peak_count": 56,
+      "pair_group": [
+        1,
+        56
+      ],
+      "half_interval_group": [
+        1,
+        56
+      ],
+      "front_group": [
+        1,
+        56
+      ],
+      "tail_exact_group": [
+        1,
+        56
+      ],
+      "distinct_fronts": 18,
+      "theorem_A": true,
+      "H": 4
+    },
+    {
+      "q": 121,
+      "n": 61,
+      "ell": 11,
+      "a": 2,
+      "support": 36,
+      "max_nonzero_difference_count": 30,
+      "cyclic_peak_count": 4,
+      "pair_group": [
+        1,
+        11,
+        50,
+        60
+      ]
+    },
+    {
+      "q": 125,
+      "n": 63,
+      "ell": 5,
+      "a": 3,
+      "support": 27,
+      "max_nonzero_difference_count": 18,
+      "cyclic_peak_count": 6,
+      "pair_group": [
+        1,
+        5,
+        25,
+        38,
+        58,
+        62
+      ],
+      "front_group": [
+        1,
+        5,
+        25,
+        38,
+        58,
+        62
+      ],
+      "tail_exact_group": [
+        1,
+        5,
+        25,
+        38,
+        58,
+        62
+      ],
+      "distinct_fronts": 6,
+      "theorem_A": false,
+      "H": 7
+    },
+    {
+      "q": 137,
+      "n": 69,
+      "ell": 137,
+      "a": 1,
+      "support": 69,
+      "max_nonzero_difference_count": 68,
+      "cyclic_peak_count": 68,
+      "pair_group": [
+        1,
+        68
+      ],
+      "half_interval_group": [
+        1,
+        68
+      ],
+      "front_group": [
+        1,
+        68
+      ],
+      "tail_exact_group": [
+        1,
+        68
+      ],
+      "distinct_fronts": 22,
+      "theorem_A": true,
+      "H": 3
+    },
+    {
+      "q": 149,
+      "n": 75,
+      "ell": 149,
+      "a": 1,
+      "support": 75,
+      "max_nonzero_difference_count": 74,
+      "cyclic_peak_count": 74,
+      "pair_group": [
+        1,
+        74
+      ],
+      "half_interval_group": [
+        1,
+        74
+      ],
+      "front_group": [
+        1,
+        74
+      ],
+      "tail_exact_group": [
+        1,
+        74
+      ],
+      "distinct_fronts": 20,
+      "theorem_A": false,
+      "H": 5
+    },
+    {
+      "q": 157,
+      "n": 79,
+      "ell": 157,
+      "a": 1,
+      "support": 79,
+      "max_nonzero_difference_count": 78,
+      "cyclic_peak_count": 78,
+      "pair_group": [
+        1,
+        78
+      ],
+      "half_interval_group": [
+        1,
+        78
+      ],
+      "front_group": [
+        1,
+        78
+      ],
+      "tail_exact_group": [
+        1,
+        78
+      ],
+      "distinct_fronts": 39,
+      "theorem_A": true,
+      "H": 1
+    },
+    {
+      "q": 169,
+      "n": 85,
+      "ell": 13,
+      "a": 2,
+      "support": 49,
+      "max_nonzero_difference_count": 42,
+      "cyclic_peak_count": 4,
+      "pair_group": [
+        1,
+        13,
+        72,
+        84
+      ]
+    },
+    {
+      "q": 173,
+      "n": 87,
+      "ell": 173,
+      "a": 1,
+      "support": 87,
+      "max_nonzero_difference_count": 86,
+      "cyclic_peak_count": 86,
+      "pair_group": [
+        1,
+        86
+      ],
+      "half_interval_group": [
+        1,
+        86
+      ],
+      "front_group": [
+        1,
+        86
+      ],
+      "tail_exact_group": [
+        1,
+        86
+      ],
+      "distinct_fronts": 28,
+      "theorem_A": true,
+      "H": 3
+    },
+    {
+      "q": 181,
+      "n": 91,
+      "ell": 181,
+      "a": 1,
+      "support": 91,
+      "max_nonzero_difference_count": 90,
+      "cyclic_peak_count": 90,
+      "pair_group": [
+        1,
+        90
+      ],
+      "half_interval_group": [
+        1,
+        90
+      ],
+      "front_group": [
+        1,
+        90
+      ],
+      "tail_exact_group": [
+        1,
+        90
+      ],
+      "distinct_fronts": 36,
+      "theorem_A": true,
+      "H": 5
+    },
+    {
+      "q": 193,
+      "n": 97,
+      "ell": 193,
+      "a": 1,
+      "support": 97,
+      "max_nonzero_difference_count": 96,
+      "cyclic_peak_count": 96,
+      "pair_group": [
+        1,
+        96
+      ],
+      "half_interval_group": [
+        1,
+        96
+      ],
+      "front_group": [
+        1,
+        96
+      ],
+      "tail_exact_group": [
+        1,
+        96
+      ],
+      "distinct_fronts": 48,
+      "theorem_A": true,
+      "H": 2
+    },
+    {
+      "q": 197,
+      "n": 99,
+      "ell": 197,
+      "a": 1,
+      "support": 99,
+      "max_nonzero_difference_count": 98,
+      "cyclic_peak_count": 98,
+      "pair_group": [
+        1,
+        98
+      ],
+      "half_interval_group": [
+        1,
+        98
+      ],
+      "front_group": [
+        1,
+        98
+      ],
+      "tail_exact_group": [
+        1,
+        98
+      ],
+      "distinct_fronts": 30,
+      "theorem_A": false,
+      "H": 7
+    },
+    {
+      "q": 229,
+      "n": 115,
+      "ell": 229,
+      "a": 1,
+      "support": 115,
+      "max_nonzero_difference_count": 114,
+      "cyclic_peak_count": 114,
+      "pair_group": [
+        1,
+        114
+      ],
+      "half_interval_group": [
+        1,
+        114
+      ],
+      "front_group": [
+        1,
+        114
+      ],
+      "tail_exact_group": [
+        1,
+        114
+      ],
+      "distinct_fronts": 44,
+      "theorem_A": true,
+      "H": 3
+    },
+    {
+      "q": 233,
+      "n": 117,
+      "ell": 233,
+      "a": 1,
+      "support": 117,
+      "max_nonzero_difference_count": 116,
+      "cyclic_peak_count": 116,
+      "pair_group": [
+        1,
+        116
+      ],
+      "half_interval_group": [
+        1,
+        116
+      ],
+      "front_group": [
+        1,
+        116
+      ],
+      "tail_exact_group": [
+        1,
+        116
+      ],
+      "distinct_fronts": 36,
+      "theorem_A": false,
+      "H": 7
+    },
+    {
+      "q": 241,
+      "n": 121,
+      "ell": 241,
+      "a": 1,
+      "support": 121,
+      "max_nonzero_difference_count": 120,
+      "cyclic_peak_count": 120,
+      "pair_group": [
+        1,
+        120
+      ],
+      "half_interval_group": [
+        1,
+        120
+      ],
+      "front_group": [
+        1,
+        120
+      ],
+      "tail_exact_group": [
+        1,
+        120
+      ],
+      "distinct_fronts": 55,
+      "theorem_A": true,
+      "H": 2
+    },
+    {
+      "q": 257,
+      "n": 129,
+      "ell": 257,
+      "a": 1,
+      "support": 129,
+      "max_nonzero_difference_count": 128,
+      "cyclic_peak_count": 128,
+      "pair_group": [
+        1,
+        128
+      ],
+      "half_interval_group": [
+        1,
+        128
+      ],
+      "front_group": [
+        1,
+        128
+      ],
+      "tail_exact_group": [
+        1,
+        128
+      ],
+      "distinct_fronts": 42,
+      "theorem_A": true,
+      "H": 10
+    },
+    {
+      "q": 269,
+      "n": 135,
+      "ell": 269,
+      "a": 1,
+      "support": 135,
+      "max_nonzero_difference_count": 134,
+      "cyclic_peak_count": 134,
+      "pair_group": [
+        1,
+        134
+      ],
+      "half_interval_group": [
+        1,
+        134
+      ],
+      "front_group": [
+        1,
+        134
+      ],
+      "tail_exact_group": [
+        1,
+        134
+      ],
+      "distinct_fronts": 36,
+      "theorem_A": false,
+      "H": 7
+    },
+    {
+      "q": 277,
+      "n": 139,
+      "ell": 277,
+      "a": 1,
+      "support": 139,
+      "max_nonzero_difference_count": 138,
+      "cyclic_peak_count": 138,
+      "pair_group": [
+        1,
+        138
+      ],
+      "half_interval_group": [
+        1,
+        138
+      ],
+      "front_group": [
+        1,
+        138
+      ],
+      "tail_exact_group": [
+        1,
+        138
+      ],
+      "distinct_fronts": 69,
+      "theorem_A": true,
+      "H": 1
+    },
+    {
+      "q": 281,
+      "n": 141,
+      "ell": 281,
+      "a": 1,
+      "support": 141,
+      "max_nonzero_difference_count": 140,
+      "cyclic_peak_count": 140,
+      "pair_group": [
+        1,
+        140
+      ],
+      "half_interval_group": [
+        1,
+        140
+      ],
+      "front_group": [
+        1,
+        140
+      ],
+      "tail_exact_group": [
+        1,
+        140
+      ],
+      "distinct_fronts": 46,
+      "theorem_A": true,
+      "H": 3
+    },
+    {
+      "q": 289,
+      "n": 145,
+      "ell": 17,
+      "a": 2,
+      "support": 81,
+      "max_nonzero_difference_count": 72,
+      "cyclic_peak_count": 4,
+      "pair_group": [
+        1,
+        17,
+        128,
+        144
+      ]
+    },
+    {
+      "q": 293,
+      "n": 147,
+      "ell": 293,
+      "a": 1,
+      "support": 147,
+      "max_nonzero_difference_count": 146,
+      "cyclic_peak_count": 146,
+      "pair_group": [
+        1,
+        146
+      ],
+      "half_interval_group": [
+        1,
+        146
+      ],
+      "front_group": [
+        1,
+        146
+      ],
+      "tail_exact_group": [
+        1,
+        146
+      ],
+      "distinct_fronts": 42,
+      "theorem_A": false,
+      "H": 5
+    },
+    {
+      "q": 313,
+      "n": 157,
+      "ell": 313,
+      "a": 1,
+      "support": 157,
+      "max_nonzero_difference_count": 156,
+      "cyclic_peak_count": 156,
+      "pair_group": [
+        1,
+        156
+      ],
+      "half_interval_group": [
+        1,
+        156
+      ],
+      "front_group": [
+        1,
+        156
+      ],
+      "tail_exact_group": [
+        1,
+        156
+      ],
+      "distinct_fronts": 78,
+      "theorem_A": true,
+      "H": 3
+    },
+    {
+      "q": 317,
+      "n": 159,
+      "ell": 317,
+      "a": 1,
+      "support": 159,
+      "max_nonzero_difference_count": 158,
+      "cyclic_peak_count": 158,
+      "pair_group": [
+        1,
+        158
+      ],
+      "half_interval_group": [
+        1,
+        158
+      ],
+      "front_group": [
+        1,
+        158
+      ],
+      "tail_exact_group": [
+        1,
+        158
+      ],
+      "distinct_fronts": 52,
+      "theorem_A": true,
+      "H": 3
+    },
+    {
+      "q": 337,
+      "n": 169,
+      "ell": 337,
+      "a": 1,
+      "support": 169,
+      "max_nonzero_difference_count": 168,
+      "cyclic_peak_count": 168,
+      "pair_group": [
+        1,
+        168
+      ],
+      "half_interval_group": [
+        1,
+        168
+      ],
+      "front_group": [
+        1,
+        168
+      ],
+      "tail_exact_group": [
+        1,
+        168
+      ],
+      "distinct_fronts": 78,
+      "theorem_A": true,
+      "H": 2
+    },
+    {
+      "q": 349,
+      "n": 175,
+      "ell": 349,
+      "a": 1,
+      "support": 175,
+      "max_nonzero_difference_count": 174,
+      "cyclic_peak_count": 174,
+      "pair_group": [
+        1,
+        174
+      ],
+      "half_interval_group": [
+        1,
+        174
+      ],
+      "front_group": [
+        1,
+        174
+      ],
+      "tail_exact_group": [
+        1,
+        174
+      ],
+      "distinct_fronts": 60,
+      "theorem_A": false,
+      "H": 5
+    },
+    {
+      "q": 353,
+      "n": 177,
+      "ell": 353,
+      "a": 1,
+      "support": 177,
+      "max_nonzero_difference_count": 176,
+      "cyclic_peak_count": 176,
+      "pair_group": [
+        1,
+        176
+      ],
+      "half_interval_group": [
+        1,
+        176
+      ],
+      "front_group": [
+        1,
+        176
+      ],
+      "tail_exact_group": [
+        1,
+        176
+      ],
+      "distinct_fronts": 58,
+      "theorem_A": true,
+      "H": 4
+    },
+    {
+      "q": 361,
+      "n": 181,
+      "ell": 19,
+      "a": 2,
+      "support": 100,
+      "max_nonzero_difference_count": 90,
+      "cyclic_peak_count": 4,
+      "pair_group": [
+        1,
+        19,
+        162,
+        180
+      ]
+    },
+    {
+      "q": 373,
+      "n": 187,
+      "ell": 373,
+      "a": 1,
+      "support": 187,
+      "max_nonzero_difference_count": 186,
+      "cyclic_peak_count": 186,
+      "pair_group": [
+        1,
+        186
+      ],
+      "half_interval_group": [
+        1,
+        186
+      ],
+      "front_group": [
+        1,
+        186
+      ],
+      "tail_exact_group": [
+        1,
+        186
+      ],
+      "distinct_fronts": 80,
+      "theorem_A": true,
+      "H": 5
+    },
+    {
+      "q": 389,
+      "n": 195,
+      "ell": 389,
+      "a": 1,
+      "support": 195,
+      "max_nonzero_difference_count": 194,
+      "cyclic_peak_count": 194,
+      "pair_group": [
+        1,
+        194
+      ],
+      "half_interval_group": [
+        1,
+        194
+      ],
+      "front_group": [
+        1,
+        194
+      ],
+      "tail_exact_group": [
+        1,
+        194
+      ],
+      "distinct_fronts": 48,
+      "theorem_A": false,
+      "H": 13
+    },
+    {
+      "q": 397,
+      "n": 199,
+      "ell": 397,
+      "a": 1,
+      "support": 199,
+      "max_nonzero_difference_count": 198,
+      "cyclic_peak_count": 198,
+      "pair_group": [
+        1,
+        198
+      ],
+      "half_interval_group": [
+        1,
+        198
+      ],
+      "front_group": [
+        1,
+        198
+      ],
+      "tail_exact_group": [
+        1,
+        198
+      ],
+      "distinct_fronts": 99,
+      "theorem_A": true,
+      "H": 1
+    },
+    {
+      "q": 401,
+      "n": 201,
+      "ell": 401,
+      "a": 1,
+      "support": 201,
+      "max_nonzero_difference_count": 200,
+      "cyclic_peak_count": 200,
+      "pair_group": [
+        1,
+        200
+      ],
+      "half_interval_group": [
+        1,
+        200
+      ],
+      "front_group": [
+        1,
+        200
+      ],
+      "tail_exact_group": [
+        1,
+        200
+      ],
+      "distinct_fronts": 66,
+      "theorem_A": true,
+      "H": 4
+    },
+    {
+      "q": 409,
+      "n": 205,
+      "ell": 409,
+      "a": 1,
+      "support": 205,
+      "max_nonzero_difference_count": 204,
+      "cyclic_peak_count": 204,
+      "pair_group": [
+        1,
+        204
+      ],
+      "half_interval_group": [
+        1,
+        204
+      ],
+      "front_group": [
+        1,
+        204
+      ],
+      "tail_exact_group": [
+        1,
+        204
+      ],
+      "distinct_fronts": 80,
+      "theorem_A": true,
+      "H": 11
+    },
+    {
+      "q": 421,
+      "n": 211,
+      "ell": 421,
+      "a": 1,
+      "support": 211,
+      "max_nonzero_difference_count": 210,
+      "cyclic_peak_count": 210,
+      "pair_group": [
+        1,
+        210
+      ],
+      "half_interval_group": [
+        1,
+        210
+      ],
+      "front_group": [
+        1,
+        210
+      ],
+      "tail_exact_group": [
+        1,
+        210
+      ],
+      "distinct_fronts": 105,
+      "theorem_A": true,
+      "H": 1
+    },
+    {
+      "q": 433,
+      "n": 217,
+      "ell": 433,
+      "a": 1,
+      "support": 217,
+      "max_nonzero_difference_count": 216,
+      "cyclic_peak_count": 216,
+      "pair_group": [
+        1,
+        216
+      ],
+      "half_interval_group": [
+        1,
+        216
+      ],
+      "front_group": [
+        1,
+        216
+      ],
+      "tail_exact_group": [
+        1,
+        216
+      ],
+      "distinct_fronts": 90,
+      "theorem_A": true,
+      "H": 10
+    },
+    {
+      "q": 449,
+      "n": 225,
+      "ell": 449,
+      "a": 1,
+      "support": 225,
+      "max_nonzero_difference_count": 224,
+      "cyclic_peak_count": 224,
+      "pair_group": [
+        1,
+        224
+      ],
+      "half_interval_group": [
+        1,
+        224
+      ],
+      "front_group": [
+        1,
+        224
+      ],
+      "tail_exact_group": [
+        1,
+        224
+      ],
+      "distinct_fronts": 60,
+      "theorem_A": false,
+      "H": 8
+    },
+    {
+      "q": 457,
+      "n": 229,
+      "ell": 457,
+      "a": 1,
+      "support": 229,
+      "max_nonzero_difference_count": 228,
+      "cyclic_peak_count": 228,
+      "pair_group": [
+        1,
+        228
+      ],
+      "half_interval_group": [
+        1,
+        228
+      ],
+      "front_group": [
+        1,
+        228
+      ],
+      "tail_exact_group": [
+        1,
+        228
+      ],
+      "distinct_fronts": 114,
+      "theorem_A": true,
+      "H": 3
+    },
+    {
+      "q": 461,
+      "n": 231,
+      "ell": 461,
+      "a": 1,
+      "support": 231,
+      "max_nonzero_difference_count": 230,
+      "cyclic_peak_count": 230,
+      "pair_group": [
+        1,
+        230
+      ],
+      "half_interval_group": [
+        1,
+        230
+      ],
+      "front_group": [
+        1,
+        230
+      ],
+      "tail_exact_group": [
+        1,
+        230
+      ],
+      "distinct_fronts": 60,
+      "theorem_A": false,
+      "H": 9
+    },
+    {
+      "q": 509,
+      "n": 255,
+      "ell": 509,
+      "a": 1,
+      "support": 255,
+      "max_nonzero_difference_count": 254,
+      "cyclic_peak_count": 254,
+      "pair_group": [
+        1,
+        254
+      ],
+      "half_interval_group": [
+        1,
+        254
+      ],
+      "front_group": [
+        1,
+        254
+      ],
+      "tail_exact_group": [
+        1,
+        254
+      ],
+      "distinct_fronts": 64,
+      "theorem_A": false,
+      "H": 19
+    },
+    {
+      "q": 521,
+      "n": 261,
+      "ell": 521,
+      "a": 1,
+      "support": 261,
+      "max_nonzero_difference_count": 260,
+      "cyclic_peak_count": 260,
+      "pair_group": [
+        1,
+        260
+      ],
+      "half_interval_group": [
+        1,
+        260
+      ],
+      "front_group": [
+        1,
+        260
+      ],
+      "tail_exact_group": [
+        1,
+        260
+      ],
+      "distinct_fronts": 84,
+      "theorem_A": true,
+      "H": 5
+    },
+    {
+      "q": 529,
+      "n": 265,
+      "ell": 23,
+      "a": 2,
+      "support": 144,
+      "max_nonzero_difference_count": 132,
+      "cyclic_peak_count": 4,
+      "pair_group": [
+        1,
+        23,
+        242,
+        264
+      ]
+    },
+    {
+      "q": 541,
+      "n": 271,
+      "ell": 541,
+      "a": 1,
+      "support": 271,
+      "max_nonzero_difference_count": 270,
+      "cyclic_peak_count": 270,
+      "pair_group": [
+        1,
+        270
+      ],
+      "half_interval_group": [
+        1,
+        270
+      ],
+      "front_group": [
+        1,
+        270
+      ],
+      "tail_exact_group": [
+        1,
+        270
+      ],
+      "distinct_fronts": 135,
+      "theorem_A": true,
+      "H": 1
+    },
+    {
+      "q": 557,
+      "n": 279,
+      "ell": 557,
+      "a": 1,
+      "support": 279,
+      "max_nonzero_difference_count": 278,
+      "cyclic_peak_count": 278,
+      "pair_group": [
+        1,
+        278
+      ],
+      "half_interval_group": [
+        1,
+        278
+      ],
+      "front_group": [
+        1,
+        278
+      ],
+      "tail_exact_group": [
+        1,
+        278
+      ],
+      "distinct_fronts": 90,
+      "theorem_A": true,
+      "H": 11
+    },
+    {
+      "q": 569,
+      "n": 285,
+      "ell": 569,
+      "a": 1,
+      "support": 285,
+      "max_nonzero_difference_count": 284,
+      "cyclic_peak_count": 284,
+      "pair_group": [
+        1,
+        284
+      ],
+      "half_interval_group": [
+        1,
+        284
+      ],
+      "front_group": [
+        1,
+        284
+      ],
+      "tail_exact_group": [
+        1,
+        284
+      ],
+      "distinct_fronts": 72,
+      "theorem_A": false,
+      "H": 9
+    },
+    {
+      "q": 577,
+      "n": 289,
+      "ell": 577,
+      "a": 1,
+      "support": 289,
+      "max_nonzero_difference_count": 288,
+      "cyclic_peak_count": 288,
+      "pair_group": [
+        1,
+        288
+      ],
+      "half_interval_group": [
+        1,
+        288
+      ],
+      "front_group": [
+        1,
+        288
+      ],
+      "tail_exact_group": [
+        1,
+        288
+      ],
+      "distinct_fronts": 136,
+      "theorem_A": true,
+      "H": 4
+    },
+    {
+      "q": 593,
+      "n": 297,
+      "ell": 593,
+      "a": 1,
+      "support": 297,
+      "max_nonzero_difference_count": 296,
+      "cyclic_peak_count": 296,
+      "pair_group": [
+        1,
+        296
+      ],
+      "half_interval_group": [
+        1,
+        296
+      ],
+      "front_group": [
+        1,
+        296
+      ],
+      "tail_exact_group": [
+        1,
+        296
+      ],
+      "distinct_fronts": 90,
+      "theorem_A": false,
+      "H": 10
+    },
+    {
+      "q": 601,
+      "n": 301,
+      "ell": 601,
+      "a": 1,
+      "support": 301,
+      "max_nonzero_difference_count": 300,
+      "cyclic_peak_count": 300,
+      "pair_group": [
+        1,
+        300
+      ],
+      "half_interval_group": [
+        1,
+        300
+      ],
+      "front_group": [
+        1,
+        300
+      ],
+      "tail_exact_group": [
+        1,
+        300
+      ],
+      "distinct_fronts": 126,
+      "theorem_A": true,
+      "H": 7
+    },
+    {
+      "q": 613,
+      "n": 307,
+      "ell": 613,
+      "a": 1,
+      "support": 307,
+      "max_nonzero_difference_count": 306,
+      "cyclic_peak_count": 306,
+      "pair_group": [
+        1,
+        306
+      ],
+      "half_interval_group": [
+        1,
+        306
+      ],
+      "front_group": [
+        1,
+        306
+      ],
+      "tail_exact_group": [
+        1,
+        306
+      ],
+      "distinct_fronts": 153,
+      "theorem_A": true,
+      "H": 3
+    },
+    {
+      "q": 617,
+      "n": 309,
+      "ell": 617,
+      "a": 1,
+      "support": 309,
+      "max_nonzero_difference_count": 308,
+      "cyclic_peak_count": 308,
+      "pair_group": [
+        1,
+        308
+      ],
+      "half_interval_group": [
+        1,
+        308
+      ],
+      "front_group": [
+        1,
+        308
+      ],
+      "tail_exact_group": [
+        1,
+        308
+      ],
+      "distinct_fronts": 102,
+      "theorem_A": true,
+      "H": 3
+    },
+    {
+      "q": 625,
+      "n": 313,
+      "ell": 5,
+      "a": 4,
+      "support": 81,
+      "max_nonzero_difference_count": 54,
+      "cyclic_peak_count": 8,
+      "pair_group": [
+        1,
+        5,
+        25,
+        125,
+        188,
+        288,
+        308,
+        312
+      ]
+    },
+    {
+      "q": 641,
+      "n": 321,
+      "ell": 641,
+      "a": 1,
+      "support": 321,
+      "max_nonzero_difference_count": 320,
+      "cyclic_peak_count": 320,
+      "pair_group": [
+        1,
+        320
+      ],
+      "half_interval_group": [
+        1,
+        320
+      ],
+      "front_group": [
+        1,
+        320
+      ],
+      "tail_exact_group": [
+        1,
+        320
+      ],
+      "distinct_fronts": 106,
+      "theorem_A": true,
+      "H": 4
+    },
+    {
+      "q": 653,
+      "n": 327,
+      "ell": 653,
+      "a": 1,
+      "support": 327,
+      "max_nonzero_difference_count": 326,
+      "cyclic_peak_count": 326,
+      "pair_group": [
+        1,
+        326
+      ],
+      "half_interval_group": [
+        1,
+        326
+      ],
+      "front_group": [
+        1,
+        326
+      ],
+      "tail_exact_group": [
+        1,
+        326
+      ],
+      "distinct_fronts": 108,
+      "theorem_A": true,
+      "H": 7
+    },
+    {
+      "q": 661,
+      "n": 331,
+      "ell": 661,
+      "a": 1,
+      "support": 331,
+      "max_nonzero_difference_count": 330,
+      "cyclic_peak_count": 330,
+      "pair_group": [
+        1,
+        330
+      ],
+      "half_interval_group": [
+        1,
+        330
+      ],
+      "front_group": [
+        1,
+        330
+      ],
+      "tail_exact_group": [
+        1,
+        330
+      ],
+      "distinct_fronts": 165,
+      "theorem_A": true,
+      "H": 11
+    },
+    {
+      "q": 673,
+      "n": 337,
+      "ell": 673,
+      "a": 1,
+      "support": 337,
+      "max_nonzero_difference_count": 336,
+      "cyclic_peak_count": 336,
+      "pair_group": [
+        1,
+        336
+      ],
+      "half_interval_group": [
+        1,
+        336
+      ],
+      "front_group": [
+        1,
+        336
+      ],
+      "tail_exact_group": [
+        1,
+        336
+      ],
+      "distinct_fronts": 168,
+      "theorem_A": true,
+      "H": 8
+    },
+    {
+      "q": 677,
+      "n": 339,
+      "ell": 677,
+      "a": 1,
+      "support": 339,
+      "max_nonzero_difference_count": 338,
+      "cyclic_peak_count": 338,
+      "pair_group": [
+        1,
+        338
+      ],
+      "half_interval_group": [
+        1,
+        338
+      ],
+      "front_group": [
+        1,
+        338
+      ],
+      "tail_exact_group": [
+        1,
+        338
+      ],
+      "distinct_fronts": 112,
+      "theorem_A": true,
+      "H": 9
+    },
+    {
+      "q": 701,
+      "n": 351,
+      "ell": 701,
+      "a": 1,
+      "support": 351,
+      "max_nonzero_difference_count": 350,
+      "cyclic_peak_count": 350,
+      "pair_group": [
+        1,
+        350
+      ],
+      "half_interval_group": [
+        1,
+        350
+      ],
+      "front_group": [
+        1,
+        350
+      ],
+      "tail_exact_group": [
+        1,
+        350
+      ],
+      "distinct_fronts": 108,
+      "theorem_A": false,
+      "H": 11
+    },
+    {
+      "q": 709,
+      "n": 355,
+      "ell": 709,
+      "a": 1,
+      "support": 355,
+      "max_nonzero_difference_count": 354,
+      "cyclic_peak_count": 354,
+      "pair_group": [
+        1,
+        354
+      ],
+      "half_interval_group": [
+        1,
+        354
+      ],
+      "front_group": [
+        1,
+        354
+      ],
+      "tail_exact_group": [
+        1,
+        354
+      ],
+      "distinct_fronts": 140,
+      "theorem_A": true,
+      "H": 3
+    },
+    {
+      "q": 729,
+      "n": 365,
+      "ell": 3,
+      "a": 6,
+      "support": 64,
+      "max_nonzero_difference_count": 32,
+      "cyclic_peak_count": 12,
+      "pair_group": [
+        1,
+        3,
+        9,
+        27,
+        81,
+        122,
+        243,
+        284,
+        338,
+        356,
+        362,
+        364
+      ]
+    },
+    {
+      "q": 733,
+      "n": 367,
+      "ell": 733,
+      "a": 1,
+      "support": 367,
+      "max_nonzero_difference_count": 366,
+      "cyclic_peak_count": 366,
+      "pair_group": [
+        1,
+        366
+      ],
+      "half_interval_group": [
+        1,
+        366
+      ],
+      "front_group": [
+        1,
+        366
+      ],
+      "tail_exact_group": [
+        1,
+        366
+      ],
+      "distinct_fronts": 183,
+      "theorem_A": true,
+      "H": 1
+    },
+    {
+      "q": 757,
+      "n": 379,
+      "ell": 757,
+      "a": 1,
+      "support": 379,
+      "max_nonzero_difference_count": 378,
+      "cyclic_peak_count": 378,
+      "pair_group": [
+        1,
+        378
+      ],
+      "half_interval_group": [
+        1,
+        378
+      ],
+      "front_group": [
+        1,
+        378
+      ],
+      "tail_exact_group": [
+        1,
+        378
+      ],
+      "distinct_fronts": 189,
+      "theorem_A": true,
+      "H": 1
+    },
+    {
+      "q": 761,
+      "n": 381,
+      "ell": 761,
+      "a": 1,
+      "support": 381,
+      "max_nonzero_difference_count": 380,
+      "cyclic_peak_count": 380,
+      "pair_group": [
+        1,
+        380
+      ],
+      "half_interval_group": [
+        1,
+        380
+      ],
+      "front_group": [
+        1,
+        380
+      ],
+      "tail_exact_group": [
+        1,
+        380
+      ],
+      "distinct_fronts": 126,
+      "theorem_A": true,
+      "H": 19
+    },
+    {
+      "q": 769,
+      "n": 385,
+      "ell": 769,
+      "a": 1,
+      "support": 385,
+      "max_nonzero_difference_count": 384,
+      "cyclic_peak_count": 384,
+      "pair_group": [
+        1,
+        384
+      ],
+      "half_interval_group": [
+        1,
+        384
+      ],
+      "front_group": [
+        1,
+        384
+      ],
+      "tail_exact_group": [
+        1,
+        384
+      ],
+      "distinct_fronts": 120,
+      "theorem_A": false,
+      "H": 8
+    },
+    {
+      "q": 773,
+      "n": 387,
+      "ell": 773,
+      "a": 1,
+      "support": 387,
+      "max_nonzero_difference_count": 386,
+      "cyclic_peak_count": 386,
+      "pair_group": [
+        1,
+        386
+      ],
+      "half_interval_group": [
+        1,
+        386
+      ],
+      "front_group": [
+        1,
+        386
+      ],
+      "tail_exact_group": [
+        1,
+        386
+      ],
+      "distinct_fronts": 126,
+      "theorem_A": true,
+      "H": 17
+    },
+    {
+      "q": 797,
+      "n": 399,
+      "ell": 797,
+      "a": 1,
+      "support": 399,
+      "max_nonzero_difference_count": 398,
+      "cyclic_peak_count": 398,
+      "pair_group": [
+        1,
+        398
+      ],
+      "half_interval_group": [
+        1,
+        398
+      ],
+      "front_group": [
+        1,
+        398
+      ],
+      "tail_exact_group": [
+        1,
+        398
+      ],
+      "distinct_fronts": 108,
+      "theorem_A": false,
+      "H": 15
+    },
+    {
+      "q": 809,
+      "n": 405,
+      "ell": 809,
+      "a": 1,
+      "support": 405,
+      "max_nonzero_difference_count": 404,
+      "cyclic_peak_count": 404,
+      "pair_group": [
+        1,
+        404
+      ],
+      "half_interval_group": [
+        1,
+        404
+      ],
+      "front_group": [
+        1,
+        404
+      ],
+      "tail_exact_group": [
+        1,
+        404
+      ],
+      "distinct_fronts": 108,
+      "theorem_A": false,
+      "H": 9
+    },
+    {
+      "q": 821,
+      "n": 411,
+      "ell": 821,
+      "a": 1,
+      "support": 411,
+      "max_nonzero_difference_count": 410,
+      "cyclic_peak_count": 410,
+      "pair_group": [
+        1,
+        410
+      ],
+      "half_interval_group": [
+        1,
+        410
+      ],
+      "front_group": [
+        1,
+        410
+      ],
+      "tail_exact_group": [
+        1,
+        410
+      ],
+      "distinct_fronts": 136,
+      "theorem_A": true,
+      "H": 5
+    },
+    {
+      "q": 829,
+      "n": 415,
+      "ell": 829,
+      "a": 1,
+      "support": 415,
+      "max_nonzero_difference_count": 414,
+      "cyclic_peak_count": 414,
+      "pair_group": [
+        1,
+        414
+      ],
+      "half_interval_group": [
+        1,
+        414
+      ],
+      "front_group": [
+        1,
+        414
+      ],
+      "tail_exact_group": [
+        1,
+        414
+      ],
+      "distinct_fronts": 164,
+      "theorem_A": true,
+      "H": 3
+    },
+    {
+      "q": 841,
+      "n": 421,
+      "ell": 29,
+      "a": 2,
+      "support": 225,
+      "max_nonzero_difference_count": 210,
+      "cyclic_peak_count": 4,
+      "pair_group": [
+        1,
+        29,
+        392,
+        420
+      ]
+    },
+    {
+      "q": 853,
+      "n": 427,
+      "ell": 853,
+      "a": 1,
+      "support": 427,
+      "max_nonzero_difference_count": 426,
+      "cyclic_peak_count": 426,
+      "pair_group": [
+        1,
+        426
+      ],
+      "half_interval_group": [
+        1,
+        426
+      ],
+      "front_group": [
+        1,
+        426
+      ],
+      "tail_exact_group": [
+        1,
+        426
+      ],
+      "distinct_fronts": 180,
+      "theorem_A": true,
+      "H": 5
+    },
+    {
+      "q": 857,
+      "n": 429,
+      "ell": 857,
+      "a": 1,
+      "support": 429,
+      "max_nonzero_difference_count": 428,
+      "cyclic_peak_count": 428,
+      "pair_group": [
+        1,
+        428
+      ],
+      "half_interval_group": [
+        1,
+        428
+      ],
+      "front_group": [
+        1,
+        428
+      ],
+      "tail_exact_group": [
+        1,
+        428
+      ],
+      "distinct_fronts": 120,
+      "theorem_A": false,
+      "H": 9
+    },
+    {
+      "q": 877,
+      "n": 439,
+      "ell": 877,
+      "a": 1,
+      "support": 439,
+      "max_nonzero_difference_count": 438,
+      "cyclic_peak_count": 438,
+      "pair_group": [
+        1,
+        438
+      ],
+      "half_interval_group": [
+        1,
+        438
+      ],
+      "front_group": [
+        1,
+        438
+      ],
+      "tail_exact_group": [
+        1,
+        438
+      ],
+      "distinct_fronts": 219,
+      "theorem_A": true,
+      "H": 3
+    },
+    {
+      "q": 881,
+      "n": 441,
+      "ell": 881,
+      "a": 1,
+      "support": 441,
+      "max_nonzero_difference_count": 440,
+      "cyclic_peak_count": 440,
+      "pair_group": [
+        1,
+        440
+      ],
+      "half_interval_group": [
+        1,
+        440
+      ],
+      "front_group": [
+        1,
+        440
+      ],
+      "tail_exact_group": [
+        1,
+        440
+      ],
+      "distinct_fronts": 126,
+      "theorem_A": false,
+      "H": 12
+    },
+    {
+      "q": 929,
+      "n": 465,
+      "ell": 929,
+      "a": 1,
+      "support": 465,
+      "max_nonzero_difference_count": 464,
+      "cyclic_peak_count": 464,
+      "pair_group": [
+        1,
+        464
+      ],
+      "half_interval_group": [
+        1,
+        464
+      ],
+      "front_group": [
+        1,
+        464
+      ],
+      "tail_exact_group": [
+        1,
+        464
+      ],
+      "distinct_fronts": 120,
+      "theorem_A": true,
+      "H": 18
+    },
+    {
+      "q": 937,
+      "n": 469,
+      "ell": 937,
+      "a": 1,
+      "support": 469,
+      "max_nonzero_difference_count": 468,
+      "cyclic_peak_count": 468,
+      "pair_group": [
+        1,
+        468
+      ],
+      "half_interval_group": [
+        1,
+        468
+      ],
+      "front_group": [
+        1,
+        468
+      ],
+      "tail_exact_group": [
+        1,
+        468
+      ],
+      "distinct_fronts": 198,
+      "theorem_A": true,
+      "H": 5
+    },
+    {
+      "q": 941,
+      "n": 471,
+      "ell": 941,
+      "a": 1,
+      "support": 471,
+      "max_nonzero_difference_count": 470,
+      "cyclic_peak_count": 470,
+      "pair_group": [
+        1,
+        470
+      ],
+      "half_interval_group": [
+        1,
+        470
+      ],
+      "front_group": [
+        1,
+        470
+      ],
+      "tail_exact_group": [
+        1,
+        470
+      ],
+      "distinct_fronts": 156,
+      "theorem_A": true,
+      "H": 7
+    },
+    {
+      "q": 953,
+      "n": 477,
+      "ell": 953,
+      "a": 1,
+      "support": 477,
+      "max_nonzero_difference_count": 476,
+      "cyclic_peak_count": 476,
+      "pair_group": [
+        1,
+        476
+      ],
+      "half_interval_group": [
+        1,
+        476
+      ],
+      "front_group": [
+        1,
+        476
+      ],
+      "tail_exact_group": [
+        1,
+        476
+      ],
+      "distinct_fronts": 156,
+      "theorem_A": true,
+      "H": 5
+    },
+    {
+      "q": 961,
+      "n": 481,
+      "ell": 31,
+      "a": 2,
+      "support": 256,
+      "max_nonzero_difference_count": 240,
+      "cyclic_peak_count": 4,
+      "pair_group": [
+        1,
+        31,
+        450,
+        480
+      ]
+    },
+    {
+      "q": 977,
+      "n": 489,
+      "ell": 977,
+      "a": 1,
+      "support": 489,
+      "max_nonzero_difference_count": 488,
+      "cyclic_peak_count": 488,
+      "pair_group": [
+        1,
+        488
+      ],
+      "half_interval_group": [
+        1,
+        488
+      ],
+      "front_group": [
+        1,
+        488
+      ],
+      "tail_exact_group": [
+        1,
+        488
+      ],
+      "distinct_fronts": 162,
+      "theorem_A": true,
+      "H": 4
+    },
+    {
+      "q": 997,
+      "n": 499,
+      "ell": 997,
+      "a": 1,
+      "support": 499,
+      "max_nonzero_difference_count": 498,
+      "cyclic_peak_count": 498,
+      "pair_group": [
+        1,
+        498
+      ],
+      "half_interval_group": [
+        1,
+        498
+      ],
+      "front_group": [
+        1,
+        498
+      ],
+      "tail_exact_group": [
+        1,
+        498
+      ],
+      "distinct_fronts": 249,
+      "theorem_A": true,
+      "H": 3
+    },
+    {
+      "q": 1009,
+      "n": 505,
+      "ell": 1009,
+      "a": 1,
+      "support": 505,
+      "max_nonzero_difference_count": 504,
+      "cyclic_peak_count": 504,
+      "pair_group": [
+        1,
+        504
+      ],
+      "half_interval_group": [
+        1,
+        504
+      ],
+      "front_group": [
+        1,
+        504
+      ],
+      "tail_exact_group": [
+        1,
+        504
+      ],
+      "distinct_fronts": 200,
+      "theorem_A": true,
+      "H": 6
+    },
+    {
+      "q": 1013,
+      "n": 507,
+      "ell": 1013,
+      "a": 1,
+      "support": 507,
+      "max_nonzero_difference_count": 506,
+      "cyclic_peak_count": 506,
+      "pair_group": [
+        1,
+        506
+      ],
+      "half_interval_group": [
+        1,
+        506
+      ],
+      "front_group": [
+        1,
+        506
+      ],
+      "tail_exact_group": [
+        1,
+        506
+      ],
+      "distinct_fronts": 156,
+      "theorem_A": false,
+      "H": 5
+    },
+    {
+      "q": 1021,
+      "n": 511,
+      "ell": 1021,
+      "a": 1,
+      "support": 511,
+      "max_nonzero_difference_count": 510,
+      "cyclic_peak_count": 510,
+      "pair_group": [
+        1,
+        510
+      ],
+      "half_interval_group": [
+        1,
+        510
+      ],
+      "front_group": [
+        1,
+        510
+      ],
+      "tail_exact_group": [
+        1,
+        510
+      ],
+      "distinct_fronts": 216,
+      "theorem_A": true,
+      "H": 29
+    },
+    {
+      "q": 1033,
+      "n": 517,
+      "ell": 1033,
+      "a": 1,
+      "support": 517,
+      "max_nonzero_difference_count": 516,
+      "cyclic_peak_count": 516,
+      "pair_group": [
+        1,
+        516
+      ],
+      "half_interval_group": [
+        1,
+        516
+      ],
+      "front_group": [
+        1,
+        516
+      ],
+      "tail_exact_group": [
+        1,
+        516
+      ],
+      "distinct_fronts": 230,
+      "theorem_A": true,
+      "H": 3
+    },
+    {
+      "q": 1049,
+      "n": 525,
+      "ell": 1049,
+      "a": 1,
+      "support": 525,
+      "max_nonzero_difference_count": 524,
+      "cyclic_peak_count": 524,
+      "pair_group": [
+        1,
+        524
+      ],
+      "half_interval_group": [
+        1,
+        524
+      ],
+      "front_group": [
+        1,
+        524
+      ],
+      "tail_exact_group": [
+        1,
+        524
+      ],
+      "distinct_fronts": 120,
+      "theorem_A": false,
+      "H": 13
+    },
+    {
+      "q": 1061,
+      "n": 531,
+      "ell": 1061,
+      "a": 1,
+      "support": 531,
+      "max_nonzero_difference_count": 530,
+      "cyclic_peak_count": 530,
+      "pair_group": [
+        1,
+        530
+      ],
+      "half_interval_group": [
+        1,
+        530
+      ],
+      "front_group": [
+        1,
+        530
+      ],
+      "tail_exact_group": [
+        1,
+        530
+      ],
+      "distinct_fronts": 174,
+      "theorem_A": true,
+      "H": 7
+    },
+    {
+      "q": 1069,
+      "n": 535,
+      "ell": 1069,
+      "a": 1,
+      "support": 535,
+      "max_nonzero_difference_count": 534,
+      "cyclic_peak_count": 534,
+      "pair_group": [
+        1,
+        534
+      ],
+      "half_interval_group": [
+        1,
+        534
+      ],
+      "front_group": [
+        1,
+        534
+      ],
+      "tail_exact_group": [
+        1,
+        534
+      ],
+      "distinct_fronts": 212,
+      "theorem_A": true,
+      "H": 3
+    },
+    {
+      "q": 1093,
+      "n": 547,
+      "ell": 1093,
+      "a": 1,
+      "support": 547,
+      "max_nonzero_difference_count": 546,
+      "cyclic_peak_count": 546,
+      "pair_group": [
+        1,
+        546
+      ],
+      "half_interval_group": [
+        1,
+        546
+      ],
+      "front_group": [
+        1,
+        546
+      ],
+      "tail_exact_group": [
+        1,
+        546
+      ],
+      "distinct_fronts": 273,
+      "theorem_A": true,
+      "H": 1
+    },
+    {
+      "q": 1097,
+      "n": 549,
+      "ell": 1097,
+      "a": 1,
+      "support": 549,
+      "max_nonzero_difference_count": 548,
+      "cyclic_peak_count": 548,
+      "pair_group": [
+        1,
+        548
+      ],
+      "half_interval_group": [
+        1,
+        548
+      ],
+      "front_group": [
+        1,
+        548
+      ],
+      "tail_exact_group": [
+        1,
+        548
+      ],
+      "distinct_fronts": 180,
+      "theorem_A": true,
+      "H": 7
+    },
+    {
+      "q": 1109,
+      "n": 555,
+      "ell": 1109,
+      "a": 1,
+      "support": 555,
+      "max_nonzero_difference_count": 554,
+      "cyclic_peak_count": 554,
+      "pair_group": [
+        1,
+        554
+      ],
+      "half_interval_group": [
+        1,
+        554
+      ],
+      "front_group": [
+        1,
+        554
+      ],
+      "tail_exact_group": [
+        1,
+        554
+      ],
+      "distinct_fronts": 144,
+      "theorem_A": true,
+      "H": 13
+    },
+    {
+      "q": 1117,
+      "n": 559,
+      "ell": 1117,
+      "a": 1,
+      "support": 559,
+      "max_nonzero_difference_count": 558,
+      "cyclic_peak_count": 558,
+      "pair_group": [
+        1,
+        558
+      ],
+      "half_interval_group": [
+        1,
+        558
+      ],
+      "front_group": [
+        1,
+        558
+      ],
+      "tail_exact_group": [
+        1,
+        558
+      ],
+      "distinct_fronts": 252,
+      "theorem_A": true,
+      "H": 7
+    },
+    {
+      "q": 1129,
+      "n": 565,
+      "ell": 1129,
+      "a": 1,
+      "support": 565,
+      "max_nonzero_difference_count": 564,
+      "cyclic_peak_count": 564,
+      "pair_group": [
+        1,
+        564
+      ],
+      "half_interval_group": [
+        1,
+        564
+      ],
+      "front_group": [
+        1,
+        564
+      ],
+      "tail_exact_group": [
+        1,
+        564
+      ],
+      "distinct_fronts": 224,
+      "theorem_A": true,
+      "H": 21
+    },
+    {
+      "q": 1153,
+      "n": 577,
+      "ell": 1153,
+      "a": 1,
+      "support": 577,
+      "max_nonzero_difference_count": 576,
+      "cyclic_peak_count": 576,
+      "pair_group": [
+        1,
+        576
+      ],
+      "half_interval_group": [
+        1,
+        576
+      ],
+      "front_group": [
+        1,
+        576
+      ],
+      "tail_exact_group": [
+        1,
+        576
+      ],
+      "distinct_fronts": 288,
+      "theorem_A": true,
+      "H": 4
+    },
+    {
+      "q": 1181,
+      "n": 591,
+      "ell": 1181,
+      "a": 1,
+      "support": 591,
+      "max_nonzero_difference_count": 590,
+      "cyclic_peak_count": 590,
+      "pair_group": [
+        1,
+        590
+      ],
+      "half_interval_group": [
+        1,
+        590
+      ],
+      "front_group": [
+        1,
+        590
+      ],
+      "tail_exact_group": [
+        1,
+        590
+      ],
+      "distinct_fronts": 196,
+      "theorem_A": true,
+      "H": 3
+    },
+    {
+      "q": 1193,
+      "n": 597,
+      "ell": 1193,
+      "a": 1,
+      "support": 597,
+      "max_nonzero_difference_count": 596,
+      "cyclic_peak_count": 596,
+      "pair_group": [
+        1,
+        596
+      ],
+      "half_interval_group": [
+        1,
+        596
+      ],
+      "front_group": [
+        1,
+        596
+      ],
+      "tail_exact_group": [
+        1,
+        596
+      ],
+      "distinct_fronts": 198,
+      "theorem_A": true,
+      "H": 3
+    },
+    {
+      "q": 1201,
+      "n": 601,
+      "ell": 1201,
+      "a": 1,
+      "support": 601,
+      "max_nonzero_difference_count": 600,
+      "cyclic_peak_count": 600,
+      "pair_group": [
+        1,
+        600
+      ],
+      "half_interval_group": [
+        1,
+        600
+      ],
+      "front_group": [
+        1,
+        600
+      ],
+      "tail_exact_group": [
+        1,
+        600
+      ],
+      "distinct_fronts": 300,
+      "theorem_A": true,
+      "H": 12
+    },
+    {
+      "q": 1213,
+      "n": 607,
+      "ell": 1213,
+      "a": 1,
+      "support": 607,
+      "max_nonzero_difference_count": 606,
+      "cyclic_peak_count": 606,
+      "pair_group": [
+        1,
+        606
+      ],
+      "half_interval_group": [
+        1,
+        606
+      ],
+      "front_group": [
+        1,
+        606
+      ],
+      "tail_exact_group": [
+        1,
+        606
+      ],
+      "distinct_fronts": 303,
+      "theorem_A": true,
+      "H": 1
+    },
+    {
+      "q": 1217,
+      "n": 609,
+      "ell": 1217,
+      "a": 1,
+      "support": 609,
+      "max_nonzero_difference_count": 608,
+      "cyclic_peak_count": 608,
+      "pair_group": [
+        1,
+        608
+      ],
+      "half_interval_group": [
+        1,
+        608
+      ],
+      "front_group": [
+        1,
+        608
+      ],
+      "tail_exact_group": [
+        1,
+        608
+      ],
+      "distinct_fronts": 168,
+      "theorem_A": false,
+      "H": 8
+    },
+    {
+      "q": 1229,
+      "n": 615,
+      "ell": 1229,
+      "a": 1,
+      "support": 615,
+      "max_nonzero_difference_count": 614,
+      "cyclic_peak_count": 614,
+      "pair_group": [
+        1,
+        614
+      ],
+      "half_interval_group": [
+        1,
+        614
+      ],
+      "front_group": [
+        1,
+        614
+      ],
+      "tail_exact_group": [
+        1,
+        614
+      ],
+      "distinct_fronts": 160,
+      "theorem_A": true,
+      "H": 23
+    },
+    {
+      "q": 1237,
+      "n": 619,
+      "ell": 1237,
+      "a": 1,
+      "support": 619,
+      "max_nonzero_difference_count": 618,
+      "cyclic_peak_count": 618,
+      "pair_group": [
+        1,
+        618
+      ],
+      "half_interval_group": [
+        1,
+        618
+      ],
+      "front_group": [
+        1,
+        618
+      ],
+      "tail_exact_group": [
+        1,
+        618
+      ],
+      "distinct_fronts": 309,
+      "theorem_A": true,
+      "H": 1
+    },
+    {
+      "q": 1249,
+      "n": 625,
+      "ell": 1249,
+      "a": 1,
+      "support": 625,
+      "max_nonzero_difference_count": 624,
+      "cyclic_peak_count": 624,
+      "pair_group": [
+        1,
+        624
+      ],
+      "half_interval_group": [
+        1,
+        624
+      ],
+      "front_group": [
+        1,
+        624
+      ],
+      "tail_exact_group": [
+        1,
+        624
+      ],
+      "distinct_fronts": 250,
+      "theorem_A": true,
+      "H": 4
+    },
+    {
+      "q": 1277,
+      "n": 639,
+      "ell": 1277,
+      "a": 1,
+      "support": 639,
+      "max_nonzero_difference_count": 638,
+      "cyclic_peak_count": 638,
+      "pair_group": [
+        1,
+        638
+      ],
+      "half_interval_group": [
+        1,
+        638
+      ],
+      "front_group": [
+        1,
+        638
+      ],
+      "tail_exact_group": [
+        1,
+        638
+      ],
+      "distinct_fronts": 210,
+      "theorem_A": true,
+      "H": 5
+    },
+    {
+      "q": 1289,
+      "n": 645,
+      "ell": 1289,
+      "a": 1,
+      "support": 645,
+      "max_nonzero_difference_count": 644,
+      "cyclic_peak_count": 644,
+      "pair_group": [
+        1,
+        644
+      ],
+      "half_interval_group": [
+        1,
+        644
+      ],
+      "front_group": [
+        1,
+        644
+      ],
+      "tail_exact_group": [
+        1,
+        644
+      ],
+      "distinct_fronts": 168,
+      "theorem_A": true,
+      "H": 21
+    },
+    {
+      "q": 1297,
+      "n": 649,
+      "ell": 1297,
+      "a": 1,
+      "support": 649,
+      "max_nonzero_difference_count": 648,
+      "cyclic_peak_count": 648,
+      "pair_group": [
+        1,
+        648
+      ],
+      "half_interval_group": [
+        1,
+        648
+      ],
+      "front_group": [
+        1,
+        648
+      ],
+      "tail_exact_group": [
+        1,
+        648
+      ],
+      "distinct_fronts": 290,
+      "theorem_A": true,
+      "H": 4
+    },
+    {
+      "q": 1301,
+      "n": 651,
+      "ell": 1301,
+      "a": 1,
+      "support": 651,
+      "max_nonzero_difference_count": 650,
+      "cyclic_peak_count": 650,
+      "pair_group": [
+        1,
+        650
+      ],
+      "half_interval_group": [
+        1,
+        650
+      ],
+      "front_group": [
+        1,
+        650
+      ],
+      "tail_exact_group": [
+        1,
+        650
+      ],
+      "distinct_fronts": 180,
+      "theorem_A": false,
+      "H": 21
+    },
+    {
+      "q": 1321,
+      "n": 661,
+      "ell": 1321,
+      "a": 1,
+      "support": 661,
+      "max_nonzero_difference_count": 660,
+      "cyclic_peak_count": 660,
+      "pair_group": [
+        1,
+        660
+      ],
+      "half_interval_group": [
+        1,
+        660
+      ],
+      "front_group": [
+        1,
+        660
+      ],
+      "tail_exact_group": [
+        1,
+        660
+      ],
+      "distinct_fronts": 330,
+      "theorem_A": true,
+      "H": 1
+    },
+    {
+      "q": 1361,
+      "n": 681,
+      "ell": 1361,
+      "a": 1,
+      "support": 681,
+      "max_nonzero_difference_count": 680,
+      "cyclic_peak_count": 680,
+      "pair_group": [
+        1,
+        680
+      ],
+      "half_interval_group": [
+        1,
+        680
+      ],
+      "front_group": [
+        1,
+        680
+      ],
+      "tail_exact_group": [
+        1,
+        680
+      ],
+      "distinct_fronts": 226,
+      "theorem_A": true,
+      "H": 4
+    },
+    {
+      "q": 1369,
+      "n": 685,
+      "ell": 37,
+      "a": 2,
+      "support": 361,
+      "max_nonzero_difference_count": 342,
+      "cyclic_peak_count": 4,
+      "pair_group": [
+        1,
+        37,
+        648,
+        684
+      ]
+    },
+    {
+      "q": 1373,
+      "n": 687,
+      "ell": 1373,
+      "a": 1,
+      "support": 687,
+      "max_nonzero_difference_count": 686,
+      "cyclic_peak_count": 686,
+      "pair_group": [
+        1,
+        686
+      ],
+      "half_interval_group": [
+        1,
+        686
+      ],
+      "front_group": [
+        1,
+        686
+      ],
+      "tail_exact_group": [
+        1,
+        686
+      ],
+      "distinct_fronts": 228,
+      "theorem_A": true,
+      "H": 7
+    },
+    {
+      "q": 1381,
+      "n": 691,
+      "ell": 1381,
+      "a": 1,
+      "support": 691,
+      "max_nonzero_difference_count": 690,
+      "cyclic_peak_count": 690,
+      "pair_group": [
+        1,
+        690
+      ],
+      "half_interval_group": [
+        1,
+        690
+      ],
+      "front_group": [
+        1,
+        690
+      ],
+      "tail_exact_group": [
+        1,
+        690
+      ],
+      "distinct_fronts": 345,
+      "theorem_A": true,
+      "H": 3
+    },
+    {
+      "q": 1409,
+      "n": 705,
+      "ell": 1409,
+      "a": 1,
+      "support": 705,
+      "max_nonzero_difference_count": 704,
+      "cyclic_peak_count": 704,
+      "pair_group": [
+        1,
+        704
+      ],
+      "half_interval_group": [
+        1,
+        704
+      ],
+      "front_group": [
+        1,
+        704
+      ],
+      "tail_exact_group": [
+        1,
+        704
+      ],
+      "distinct_fronts": 184,
+      "theorem_A": true,
+      "H": 8
+    },
+    {
+      "q": 1429,
+      "n": 715,
+      "ell": 1429,
+      "a": 1,
+      "support": 715,
+      "max_nonzero_difference_count": 714,
+      "cyclic_peak_count": 714,
+      "pair_group": [
+        1,
+        714
+      ],
+      "half_interval_group": [
+        1,
+        714
+      ],
+      "front_group": [
+        1,
+        714
+      ],
+      "tail_exact_group": [
+        1,
+        714
+      ],
+      "distinct_fronts": 240,
+      "theorem_A": false,
+      "H": 13
+    },
+    {
+      "q": 1433,
+      "n": 717,
+      "ell": 1433,
+      "a": 1,
+      "support": 717,
+      "max_nonzero_difference_count": 716,
+      "cyclic_peak_count": 716,
+      "pair_group": [
+        1,
+        716
+      ],
+      "half_interval_group": [
+        1,
+        716
+      ],
+      "front_group": [
+        1,
+        716
+      ],
+      "tail_exact_group": [
+        1,
+        716
+      ],
+      "distinct_fronts": 238,
+      "theorem_A": true,
+      "H": 3
+    },
+    {
+      "q": 1453,
+      "n": 727,
+      "ell": 1453,
+      "a": 1,
+      "support": 727,
+      "max_nonzero_difference_count": 726,
+      "cyclic_peak_count": 726,
+      "pair_group": [
+        1,
+        726
+      ],
+      "half_interval_group": [
+        1,
+        726
+      ],
+      "front_group": [
+        1,
+        726
+      ],
+      "tail_exact_group": [
+        1,
+        726
+      ],
+      "distinct_fronts": 363,
+      "theorem_A": true,
+      "H": 3
+    },
+    {
+      "q": 1481,
+      "n": 741,
+      "ell": 1481,
+      "a": 1,
+      "support": 741,
+      "max_nonzero_difference_count": 740,
+      "cyclic_peak_count": 740,
+      "pair_group": [
+        1,
+        740
+      ],
+      "half_interval_group": [
+        1,
+        740
+      ],
+      "front_group": [
+        1,
+        740
+      ],
+      "tail_exact_group": [
+        1,
+        740
+      ],
+      "distinct_fronts": 216,
+      "theorem_A": false,
+      "H": 15
+    },
+    {
+      "q": 1489,
+      "n": 745,
+      "ell": 1489,
+      "a": 1,
+      "support": 745,
+      "max_nonzero_difference_count": 744,
+      "cyclic_peak_count": 744,
+      "pair_group": [
+        1,
+        744
+      ],
+      "half_interval_group": [
+        1,
+        744
+      ],
+      "front_group": [
+        1,
+        744
+      ],
+      "tail_exact_group": [
+        1,
+        744
+      ],
+      "distinct_fronts": 296,
+      "theorem_A": true,
+      "H": 6
+    },
+    {
+      "q": 1493,
+      "n": 747,
+      "ell": 1493,
+      "a": 1,
+      "support": 747,
+      "max_nonzero_difference_count": 746,
+      "cyclic_peak_count": 746,
+      "pair_group": [
+        1,
+        746
+      ],
+      "half_interval_group": [
+        1,
+        746
+      ],
+      "front_group": [
+        1,
+        746
+      ],
+      "tail_exact_group": [
+        1,
+        746
+      ],
+      "distinct_fronts": 246,
+      "theorem_A": true,
+      "H": 7
+    },
+    {
+      "q": 1549,
+      "n": 775,
+      "ell": 1549,
+      "a": 1,
+      "support": 775,
+      "max_nonzero_difference_count": 774,
+      "cyclic_peak_count": 774,
+      "pair_group": [
+        1,
+        774
+      ],
+      "half_interval_group": [
+        1,
+        774
+      ],
+      "front_group": [
+        1,
+        774
+      ],
+      "tail_exact_group": [
+        1,
+        774
+      ],
+      "distinct_fronts": 300,
+      "theorem_A": false,
+      "H": 23
+    },
+    {
+      "q": 1553,
+      "n": 777,
+      "ell": 1553,
+      "a": 1,
+      "support": 777,
+      "max_nonzero_difference_count": 776,
+      "cyclic_peak_count": 776,
+      "pair_group": [
+        1,
+        776
+      ],
+      "half_interval_group": [
+        1,
+        776
+      ],
+      "front_group": [
+        1,
+        776
+      ],
+      "tail_exact_group": [
+        1,
+        776
+      ],
+      "distinct_fronts": 216,
+      "theorem_A": false,
+      "H": 14
+    },
+    {
+      "q": 1597,
+      "n": 799,
+      "ell": 1597,
+      "a": 1,
+      "support": 799,
+      "max_nonzero_difference_count": 798,
+      "cyclic_peak_count": 798,
+      "pair_group": [
+        1,
+        798
+      ],
+      "half_interval_group": [
+        1,
+        798
+      ],
+      "front_group": [
+        1,
+        798
+      ],
+      "tail_exact_group": [
+        1,
+        798
+      ],
+      "distinct_fronts": 368,
+      "theorem_A": true,
+      "H": 5
+    },
+    {
+      "q": 1601,
+      "n": 801,
+      "ell": 1601,
+      "a": 1,
+      "support": 801,
+      "max_nonzero_difference_count": 800,
+      "cyclic_peak_count": 800,
+      "pair_group": [
+        1,
+        800
+      ],
+      "half_interval_group": [
+        1,
+        800
+      ],
+      "front_group": [
+        1,
+        800
+      ],
+      "tail_exact_group": [
+        1,
+        800
+      ],
+      "distinct_fronts": 264,
+      "theorem_A": true,
+      "H": 14
+    },
+    {
+      "q": 1609,
+      "n": 805,
+      "ell": 1609,
+      "a": 1,
+      "support": 805,
+      "max_nonzero_difference_count": 804,
+      "cyclic_peak_count": 804,
+      "pair_group": [
+        1,
+        804
+      ],
+      "half_interval_group": [
+        1,
+        804
+      ],
+      "front_group": [
+        1,
+        804
+      ],
+      "tail_exact_group": [
+        1,
+        804
+      ],
+      "distinct_fronts": 264,
+      "theorem_A": false,
+      "H": 9
+    },
+    {
+      "q": 1613,
+      "n": 807,
+      "ell": 1613,
+      "a": 1,
+      "support": 807,
+      "max_nonzero_difference_count": 806,
+      "cyclic_peak_count": 806,
+      "pair_group": [
+        1,
+        806
+      ],
+      "half_interval_group": [
+        1,
+        806
+      ],
+      "front_group": [
+        1,
+        806
+      ],
+      "tail_exact_group": [
+        1,
+        806
+      ],
+      "distinct_fronts": 268,
+      "theorem_A": true,
+      "H": 3
+    },
+    {
+      "q": 1621,
+      "n": 811,
+      "ell": 1621,
+      "a": 1,
+      "support": 811,
+      "max_nonzero_difference_count": 810,
+      "cyclic_peak_count": 810,
+      "pair_group": [
+        1,
+        810
+      ],
+      "half_interval_group": [
+        1,
+        810
+      ],
+      "front_group": [
+        1,
+        810
+      ],
+      "tail_exact_group": [
+        1,
+        810
+      ],
+      "distinct_fronts": 405,
+      "theorem_A": true,
+      "H": 3
+    },
+    {
+      "q": 1637,
+      "n": 819,
+      "ell": 1637,
+      "a": 1,
+      "support": 819,
+      "max_nonzero_difference_count": 818,
+      "cyclic_peak_count": 818,
+      "pair_group": [
+        1,
+        818
+      ],
+      "half_interval_group": [
+        1,
+        818
+      ],
+      "front_group": [
+        1,
+        818
+      ],
+      "tail_exact_group": [
+        1,
+        818
+      ],
+      "distinct_fronts": 216,
+      "theorem_A": false,
+      "H": 39
+    },
+    {
+      "q": 1657,
+      "n": 829,
+      "ell": 1657,
+      "a": 1,
+      "support": 829,
+      "max_nonzero_difference_count": 828,
+      "cyclic_peak_count": 828,
+      "pair_group": [
+        1,
+        828
+      ],
+      "half_interval_group": [
+        1,
+        828
+      ],
+      "front_group": [
+        1,
+        828
+      ],
+      "tail_exact_group": [
+        1,
+        828
+      ],
+      "distinct_fronts": 414,
+      "theorem_A": true,
+      "H": 1
+    },
+    {
+      "q": 1669,
+      "n": 835,
+      "ell": 1669,
+      "a": 1,
+      "support": 835,
+      "max_nonzero_difference_count": 834,
+      "cyclic_peak_count": 834,
+      "pair_group": [
+        1,
+        834
+      ],
+      "half_interval_group": [
+        1,
+        834
+      ],
+      "front_group": [
+        1,
+        834
+      ],
+      "tail_exact_group": [
+        1,
+        834
+      ],
+      "distinct_fronts": 332,
+      "theorem_A": true,
+      "H": 3
+    },
+    {
+      "q": 1681,
+      "n": 841,
+      "ell": 41,
+      "a": 2,
+      "support": 441,
+      "max_nonzero_difference_count": 420,
+      "cyclic_peak_count": 4,
+      "pair_group": [
+        1,
+        41,
+        800,
+        840
+      ]
+    },
+    {
+      "q": 1693,
+      "n": 847,
+      "ell": 1693,
+      "a": 1,
+      "support": 847,
+      "max_nonzero_difference_count": 846,
+      "cyclic_peak_count": 846,
+      "pair_group": [
+        1,
+        846
+      ],
+      "half_interval_group": [
+        1,
+        846
+      ],
+      "front_group": [
+        1,
+        846
+      ],
+      "tail_exact_group": [
+        1,
+        846
+      ],
+      "distinct_fronts": 330,
+      "theorem_A": false,
+      "H": 5
+    },
+    {
+      "q": 1697,
+      "n": 849,
+      "ell": 1697,
+      "a": 1,
+      "support": 849,
+      "max_nonzero_difference_count": 848,
+      "cyclic_peak_count": 848,
+      "pair_group": [
+        1,
+        848
+      ],
+      "half_interval_group": [
+        1,
+        848
+      ],
+      "front_group": [
+        1,
+        848
+      ],
+      "tail_exact_group": [
+        1,
+        848
+      ],
+      "distinct_fronts": 282,
+      "theorem_A": true,
+      "H": 10
+    },
+    {
+      "q": 1709,
+      "n": 855,
+      "ell": 1709,
+      "a": 1,
+      "support": 855,
+      "max_nonzero_difference_count": 854,
+      "cyclic_peak_count": 854,
+      "pair_group": [
+        1,
+        854
+      ],
+      "half_interval_group": [
+        1,
+        854
+      ],
+      "front_group": [
+        1,
+        854
+      ],
+      "tail_exact_group": [
+        1,
+        854
+      ],
+      "distinct_fronts": 216,
+      "theorem_A": false,
+      "H": 23
+    },
+    {
+      "q": 1721,
+      "n": 861,
+      "ell": 1721,
+      "a": 1,
+      "support": 861,
+      "max_nonzero_difference_count": 860,
+      "cyclic_peak_count": 860,
+      "pair_group": [
+        1,
+        860
+      ],
+      "half_interval_group": [
+        1,
+        860
+      ],
+      "front_group": [
+        1,
+        860
+      ],
+      "tail_exact_group": [
+        1,
+        860
+      ],
+      "distinct_fronts": 240,
+      "theorem_A": false,
+      "H": 13
+    },
+    {
+      "q": 1733,
+      "n": 867,
+      "ell": 1733,
+      "a": 1,
+      "support": 867,
+      "max_nonzero_difference_count": 866,
+      "cyclic_peak_count": 866,
+      "pair_group": [
+        1,
+        866
+      ],
+      "half_interval_group": [
+        1,
+        866
+      ],
+      "front_group": [
+        1,
+        866
+      ],
+      "tail_exact_group": [
+        1,
+        866
+      ],
+      "distinct_fronts": 272,
+      "theorem_A": false,
+      "H": 9
+    },
+    {
+      "q": 1741,
+      "n": 871,
+      "ell": 1741,
+      "a": 1,
+      "support": 871,
+      "max_nonzero_difference_count": 870,
+      "cyclic_peak_count": 870,
+      "pair_group": [
+        1,
+        870
+      ],
+      "half_interval_group": [
+        1,
+        870
+      ],
+      "front_group": [
+        1,
+        870
+      ],
+      "tail_exact_group": [
+        1,
+        870
+      ],
+      "distinct_fronts": 396,
+      "theorem_A": true,
+      "H": 5
+    },
+    {
+      "q": 1753,
+      "n": 877,
+      "ell": 1753,
+      "a": 1,
+      "support": 877,
+      "max_nonzero_difference_count": 876,
+      "cyclic_peak_count": 876,
+      "pair_group": [
+        1,
+        876
+      ],
+      "half_interval_group": [
+        1,
+        876
+      ],
+      "front_group": [
+        1,
+        876
+      ],
+      "tail_exact_group": [
+        1,
+        876
+      ],
+      "distinct_fronts": 438,
+      "theorem_A": true,
+      "H": 1
+    },
+    {
+      "q": 1777,
+      "n": 889,
+      "ell": 1777,
+      "a": 1,
+      "support": 889,
+      "max_nonzero_difference_count": 888,
+      "cyclic_peak_count": 888,
+      "pair_group": [
+        1,
+        888
+      ],
+      "half_interval_group": [
+        1,
+        888
+      ],
+      "front_group": [
+        1,
+        888
+      ],
+      "tail_exact_group": [
+        1,
+        888
+      ],
+      "distinct_fronts": 378,
+      "theorem_A": true,
+      "H": 28
+    },
+    {
+      "q": 1789,
+      "n": 895,
+      "ell": 1789,
+      "a": 1,
+      "support": 895,
+      "max_nonzero_difference_count": 894,
+      "cyclic_peak_count": 894,
+      "pair_group": [
+        1,
+        894
+      ],
+      "half_interval_group": [
+        1,
+        894
+      ],
+      "front_group": [
+        1,
+        894
+      ],
+      "tail_exact_group": [
+        1,
+        894
+      ],
+      "distinct_fronts": 356,
+      "theorem_A": true,
+      "H": 3
+    },
+    {
+      "q": 1801,
+      "n": 901,
+      "ell": 1801,
+      "a": 1,
+      "support": 901,
+      "max_nonzero_difference_count": 900,
+      "cyclic_peak_count": 900,
+      "pair_group": [
+        1,
+        900
+      ],
+      "half_interval_group": [
+        1,
+        900
+      ],
+      "front_group": [
+        1,
+        900
+      ],
+      "tail_exact_group": [
+        1,
+        900
+      ],
+      "distinct_fronts": 416,
+      "theorem_A": true,
+      "H": 7
+    },
+    {
+      "q": 1849,
+      "n": 925,
+      "ell": 43,
+      "a": 2,
+      "support": 484,
+      "max_nonzero_difference_count": 462,
+      "cyclic_peak_count": 4,
+      "pair_group": [
+        1,
+        43,
+        882,
+        924
+      ]
+    },
+    {
+      "q": 1861,
+      "n": 931,
+      "ell": 1861,
+      "a": 1,
+      "support": 931,
+      "max_nonzero_difference_count": 930,
+      "cyclic_peak_count": 930,
+      "pair_group": [
+        1,
+        930
+      ],
+      "half_interval_group": [
+        1,
+        930
+      ],
+      "front_group": [
+        1,
+        930
+      ],
+      "tail_exact_group": [
+        1,
+        930
+      ],
+      "distinct_fronts": 378,
+      "theorem_A": false,
+      "H": 9
+    },
+    {
+      "q": 1873,
+      "n": 937,
+      "ell": 1873,
+      "a": 1,
+      "support": 937,
+      "max_nonzero_difference_count": 936,
+      "cyclic_peak_count": 936,
+      "pair_group": [
+        1,
+        936
+      ],
+      "half_interval_group": [
+        1,
+        936
+      ],
+      "front_group": [
+        1,
+        936
+      ],
+      "tail_exact_group": [
+        1,
+        936
+      ],
+      "distinct_fronts": 468,
+      "theorem_A": true,
+      "H": 4
+    },
+    {
+      "q": 1877,
+      "n": 939,
+      "ell": 1877,
+      "a": 1,
+      "support": 939,
+      "max_nonzero_difference_count": 938,
+      "cyclic_peak_count": 938,
+      "pair_group": [
+        1,
+        938
+      ],
+      "half_interval_group": [
+        1,
+        938
+      ],
+      "front_group": [
+        1,
+        938
+      ],
+      "tail_exact_group": [
+        1,
+        938
+      ],
+      "distinct_fronts": 312,
+      "theorem_A": true,
+      "H": 5
+    },
+    {
+      "q": 1889,
+      "n": 945,
+      "ell": 1889,
+      "a": 1,
+      "support": 945,
+      "max_nonzero_difference_count": 944,
+      "cyclic_peak_count": 944,
+      "pair_group": [
+        1,
+        944
+      ],
+      "half_interval_group": [
+        1,
+        944
+      ],
+      "front_group": [
+        1,
+        944
+      ],
+      "tail_exact_group": [
+        1,
+        944
+      ],
+      "distinct_fronts": 216,
+      "theorem_A": false,
+      "H": 30
+    },
+    {
+      "q": 1901,
+      "n": 951,
+      "ell": 1901,
+      "a": 1,
+      "support": 951,
+      "max_nonzero_difference_count": 950,
+      "cyclic_peak_count": 950,
+      "pair_group": [
+        1,
+        950
+      ],
+      "half_interval_group": [
+        1,
+        950
+      ],
+      "front_group": [
+        1,
+        950
+      ],
+      "tail_exact_group": [
+        1,
+        950
+      ],
+      "distinct_fronts": 316,
+      "theorem_A": true,
+      "H": 3
+    },
+    {
+      "q": 1913,
+      "n": 957,
+      "ell": 1913,
+      "a": 1,
+      "support": 957,
+      "max_nonzero_difference_count": 956,
+      "cyclic_peak_count": 956,
+      "pair_group": [
+        1,
+        956
+      ],
+      "half_interval_group": [
+        1,
+        956
+      ],
+      "front_group": [
+        1,
+        956
+      ],
+      "tail_exact_group": [
+        1,
+        956
+      ],
+      "distinct_fronts": 280,
+      "theorem_A": false,
+      "H": 9
+    },
+    {
+      "q": 1933,
+      "n": 967,
+      "ell": 1933,
+      "a": 1,
+      "support": 967,
+      "max_nonzero_difference_count": 966,
+      "cyclic_peak_count": 966,
+      "pair_group": [
+        1,
+        966
+      ],
+      "half_interval_group": [
+        1,
+        966
+      ],
+      "front_group": [
+        1,
+        966
+      ],
+      "tail_exact_group": [
+        1,
+        966
+      ],
+      "distinct_fronts": 483,
+      "theorem_A": true,
+      "H": 1
+    },
+    {
+      "q": 1949,
+      "n": 975,
+      "ell": 1949,
+      "a": 1,
+      "support": 975,
+      "max_nonzero_difference_count": 974,
+      "cyclic_peak_count": 974,
+      "pair_group": [
+        1,
+        974
+      ],
+      "half_interval_group": [
+        1,
+        974
+      ],
+      "front_group": [
+        1,
+        974
+      ],
+      "tail_exact_group": [
+        1,
+        974
+      ],
+      "distinct_fronts": 240,
+      "theorem_A": false,
+      "H": 23
+    },
+    {
+      "q": 1973,
+      "n": 987,
+      "ell": 1973,
+      "a": 1,
+      "support": 987,
+      "max_nonzero_difference_count": 986,
+      "cyclic_peak_count": 986,
+      "pair_group": [
+        1,
+        986
+      ],
+      "half_interval_group": [
+        1,
+        986
+      ],
+      "front_group": [
+        1,
+        986
+      ],
+      "tail_exact_group": [
+        1,
+        986
+      ],
+      "distinct_fronts": 276,
+      "theorem_A": true,
+      "H": 9
+    },
+    {
+      "q": 1993,
+      "n": 997,
+      "ell": 1993,
+      "a": 1,
+      "support": 997,
+      "max_nonzero_difference_count": 996,
+      "cyclic_peak_count": 996,
+      "pair_group": [
+        1,
+        996
+      ],
+      "half_interval_group": [
+        1,
+        996
+      ],
+      "front_group": [
+        1,
+        996
+      ],
+      "tail_exact_group": [
+        1,
+        996
+      ],
+      "distinct_fronts": 498,
+      "theorem_A": true,
+      "H": 3
+    },
+    {
+      "q": 1997,
+      "n": 999,
+      "ell": 1997,
+      "a": 1,
+      "support": 999,
+      "max_nonzero_difference_count": 998,
+      "cyclic_peak_count": 998,
+      "pair_group": [
+        1,
+        998
+      ],
+      "half_interval_group": [
+        1,
+        998
+      ],
+      "front_group": [
+        1,
+        998
+      ],
+      "tail_exact_group": [
+        1,
+        998
+      ],
+      "distinct_fronts": 324,
+      "theorem_A": false,
+      "H": 17
+    }
+  ]
+}

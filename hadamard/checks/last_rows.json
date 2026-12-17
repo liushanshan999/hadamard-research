@@ -1,0 +1,1898 @@
+{
+  "source": "bf7df51df24b1fb2fd182bf1f97fc454481a1f2ef784f624e2388b3b965c81d1",
+  "orders": [
+    {
+      "n": 12,
+      "deficit": 1,
+      "directions": 1,
+      "all_orthogonal": true,
+      "exhaustive_cube": true
+    },
+    {
+      "n": 12,
+      "deficit": 2,
+      "directions": 2,
+      "all_orthogonal": true,
+      "exhaustive_cube": true
+    },
+    {
+      "n": 12,
+      "deficit": 3,
+      "directions": 3,
+      "all_orthogonal": true,
+      "exhaustive_cube": true
+    },
+    {
+      "n": 12,
+      "deficit": 4,
+      "directions": 4,
+      "all_orthogonal": true,
+      "exhaustive_cube": true
+    },
+    {
+      "n": 12,
+      "deficit": 5,
+      "directions": 5,
+      "all_orthogonal": true,
+      "exhaustive_cube": true
+    },
+    {
+      "n": 12,
+      "deficit": 6,
+      "directions": 6,
+      "all_orthogonal": true,
+      "exhaustive_cube": true
+    },
+    {
+      "n": 12,
+      "deficit": 7,
+      "directions": 13,
+      "all_orthogonal": false,
+      "exhaustive_cube": true
+    },
+    {
+      "n": 12,
+      "deficit": 8,
+      "directions": 32,
+      "all_orthogonal": false,
+      "exhaustive_cube": true
+    },
+    {
+      "n": 12,
+      "deficit": 9,
+      "directions": 82,
+      "all_orthogonal": false,
+      "exhaustive_cube": true
+    },
+    {
+      "n": 12,
+      "deficit": 10,
+      "directions": 200,
+      "all_orthogonal": false,
+      "exhaustive_cube": true
+    },
+    {
+      "n": 12,
+      "deficit": 11,
+      "directions": 462,
+      "all_orthogonal": false,
+      "exhaustive_cube": true
+    },
+    {
+      "n": 20,
+      "deficit": 1,
+      "directions": 1,
+      "all_orthogonal": true,
+      "exhaustive_cube": false
+    },
+    {
+      "n": 20,
+      "deficit": 2,
+      "directions": 2,
+      "all_orthogonal": true,
+      "exhaustive_cube": false
+    },
+    {
+      "n": 20,
+      "deficit": 3,
+      "directions": 3,
+      "all_orthogonal": true,
+      "exhaustive_cube": false
+    },
+    {
+      "n": 20,
+      "deficit": 4,
+      "directions": 4,
+      "all_orthogonal": true,
+      "exhaustive_cube": false
+    },
+    {
+      "n": 20,
+      "deficit": 5,
+      "directions": 5,
+      "all_orthogonal": true,
+      "exhaustive_cube": false
+    },
+    {
+      "n": 20,
+      "deficit": 6,
+      "directions": 6,
+      "all_orthogonal": true,
+      "exhaustive_cube": false
+    },
+    {
+      "n": 20,
+      "deficit": 7,
+      "directions": 7,
+      "all_orthogonal": true,
+      "exhaustive_cube": false
+    },
+    {
+      "n": 20,
+      "deficit": 8,
+      "directions": 8,
+      "all_orthogonal": true,
+      "exhaustive_cube": false
+    },
+    {
+      "n": 20,
+      "deficit": 9,
+      "directions": 9,
+      "all_orthogonal": true,
+      "exhaustive_cube": false
+    },
+    {
+      "n": 20,
+      "deficit": 10,
+      "directions": 10,
+      "all_orthogonal": true,
+      "exhaustive_cube": false
+    },
+    {
+      "n": 20,
+      "deficit": 11,
+      "directions": 19,
+      "all_orthogonal": false,
+      "exhaustive_cube": false
+    },
+    {
+      "n": 20,
+      "deficit": 12,
+      "directions": 43,
+      "all_orthogonal": false,
+      "exhaustive_cube": false
+    },
+    {
+      "n": 44,
+      "deficit": 1,
+      "directions": 1,
+      "all_orthogonal": true,
+      "exhaustive_cube": false
+    },
+    {
+      "n": 44,
+      "deficit": 2,
+      "directions": 2,
+      "all_orthogonal": true,
+      "exhaustive_cube": false
+    },
+    {
+      "n": 44,
+      "deficit": 3,
+      "directions": 3,
+      "all_orthogonal": true,
+      "exhaustive_cube": false
+    },
+    {
+      "n": 44,
+      "deficit": 4,
+      "directions": 4,
+      "all_orthogonal": true,
+      "exhaustive_cube": false
+    },
+    {
+      "n": 44,
+      "deficit": 5,
+      "directions": 5,
+      "all_orthogonal": true,
+      "exhaustive_cube": false
+    },
+    {
+      "n": 44,
+      "deficit": 6,
+      "directions": 6,
+      "all_orthogonal": true,
+      "exhaustive_cube": false
+    },
+    {
+      "n": 44,
+      "deficit": 7,
+      "directions": 7,
+      "all_orthogonal": true,
+      "exhaustive_cube": false
+    },
+    {
+      "n": 44,
+      "deficit": 8,
+      "directions": 8,
+      "all_orthogonal": true,
+      "exhaustive_cube": false
+    },
+    {
+      "n": 44,
+      "deficit": 9,
+      "directions": 9,
+      "all_orthogonal": true,
+      "exhaustive_cube": false
+    },
+    {
+      "n": 44,
+      "deficit": 10,
+      "directions": 10,
+      "all_orthogonal": true,
+      "exhaustive_cube": false
+    },
+    {
+      "n": 44,
+      "deficit": 11,
+      "directions": 11,
+      "all_orthogonal": true,
+      "exhaustive_cube": false
+    },
+    {
+      "n": 44,
+      "deficit": 12,
+      "directions": 12,
+      "all_orthogonal": true,
+      "exhaustive_cube": false
+    },
+    {
+      "n": 108,
+      "deficit": 1,
+      "directions": 1,
+      "all_orthogonal": true,
+      "exhaustive_cube": false
+    },
+    {
+      "n": 108,
+      "deficit": 2,
+      "directions": 2,
+      "all_orthogonal": true,
+      "exhaustive_cube": false
+    },
+    {
+      "n": 108,
+      "deficit": 3,
+      "directions": 3,
+      "all_orthogonal": true,
+      "exhaustive_cube": false
+    },
+    {
+      "n": 108,
+      "deficit": 4,
+      "directions": 4,
+      "all_orthogonal": true,
+      "exhaustive_cube": false
+    },
+    {
+      "n": 108,
+      "deficit": 5,
+      "directions": 5,
+      "all_orthogonal": true,
+      "exhaustive_cube": false
+    },
+    {
+      "n": 108,
+      "deficit": 6,
+      "directions": 6,
+      "all_orthogonal": true,
+      "exhaustive_cube": false
+    },
+    {
+      "n": 108,
+      "deficit": 7,
+      "directions": 7,
+      "all_orthogonal": true,
+      "exhaustive_cube": false
+    },
+    {
+      "n": 108,
+      "deficit": 8,
+      "directions": 8,
+      "all_orthogonal": true,
+      "exhaustive_cube": false
+    },
+    {
+      "n": 108,
+      "deficit": 9,
+      "directions": 9,
+      "all_orthogonal": true,
+      "exhaustive_cube": false
+    },
+    {
+      "n": 108,
+      "deficit": 10,
+      "directions": 10,
+      "all_orthogonal": true,
+      "exhaustive_cube": false
+    },
+    {
+      "n": 108,
+      "deficit": 11,
+      "directions": 11,
+      "all_orthogonal": true,
+      "exhaustive_cube": false
+    },
+    {
+      "n": 108,
+      "deficit": 12,
+      "directions": 12,
+      "all_orthogonal": true,
+      "exhaustive_cube": false
+    }
+  ],
+  "blocked": [
+    [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    [
+      1,
+      1,
+      1,
+      -1,
+      -1,
+      -1,
+      1,
+      1,
+      1,
+      -1,
+      -1,
+      -1
+    ],
+    [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1
+    ],
+    [
+      1,
+      1,
+      1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      1,
+      1,
+      1
+    ]
+  ],
+  "extensions": [
+    {
+      "row": [
+        1,
+        -1,
+        -1,
+        -1,
+        1,
+        1,
+        -1,
+        1,
+        1,
+        -1,
+        -1,
+        1
+      ],
+      "constant": false,
+      "directions": 32
+    },
+    {
+      "row": [
+        1,
+        -1,
+        -1,
+        -1,
+        1,
+        1,
+        -1,
+        1,
+        1,
+        -1,
+        1,
+        -1
+      ],
+      "constant": false,
+      "directions": 32
+    },
+    {
+      "row": [
+        1,
+        -1,
+        -1,
+        -1,
+        1,
+        1,
+        -1,
+        1,
+        1,
+        1,
+        -1,
+        -1
+      ],
+      "constant": false,
+      "directions": 32
+    },
+    {
+      "row": [
+        1,
+        -1,
+        -1,
+        -1,
+        1,
+        1,
+        1,
+        -1,
+        1,
+        -1,
+        -1,
+        1
+      ],
+      "constant": false,
+      "directions": 32
+    },
+    {
+      "row": [
+        1,
+        -1,
+        -1,
+        -1,
+        1,
+        1,
+        1,
+        -1,
+        1,
+        -1,
+        1,
+        -1
+      ],
+      "constant": false,
+      "directions": 32
+    },
+    {
+      "row": [
+        1,
+        -1,
+        -1,
+        -1,
+        1,
+        1,
+        1,
+        -1,
+        1,
+        1,
+        -1,
+        -1
+      ],
+      "constant": false,
+      "directions": 32
+    },
+    {
+      "row": [
+        1,
+        -1,
+        -1,
+        -1,
+        1,
+        1,
+        1,
+        1,
+        -1,
+        -1,
+        -1,
+        1
+      ],
+      "constant": false,
+      "directions": 32
+    },
+    {
+      "row": [
+        1,
+        -1,
+        -1,
+        -1,
+        1,
+        1,
+        1,
+        1,
+        -1,
+        -1,
+        1,
+        -1
+      ],
+      "constant": false,
+      "directions": 32
+    },
+    {
+      "row": [
+        1,
+        -1,
+        -1,
+        -1,
+        1,
+        1,
+        1,
+        1,
+        -1,
+        1,
+        -1,
+        -1
+      ],
+      "constant": false,
+      "directions": 32
+    },
+    {
+      "row": [
+        1,
+        -1,
+        -1,
+        1,
+        -1,
+        1,
+        -1,
+        1,
+        1,
+        -1,
+        -1,
+        1
+      ],
+      "constant": false,
+      "directions": 32
+    },
+    {
+      "row": [
+        1,
+        -1,
+        -1,
+        1,
+        -1,
+        1,
+        -1,
+        1,
+        1,
+        -1,
+        1,
+        -1
+      ],
+      "constant": false,
+      "directions": 32
+    },
+    {
+      "row": [
+        1,
+        -1,
+        -1,
+        1,
+        -1,
+        1,
+        -1,
+        1,
+        1,
+        1,
+        -1,
+        -1
+      ],
+      "constant": false,
+      "directions": 32
+    },
+    {
+      "row": [
+        1,
+        -1,
+        -1,
+        1,
+        -1,
+        1,
+        1,
+        -1,
+        1,
+        -1,
+        -1,
+        1
+      ],
+      "constant": false,
+      "directions": 32
+    },
+    {
+      "row": [
+        1,
+        -1,
+        -1,
+        1,
+        -1,
+        1,
+        1,
+        -1,
+        1,
+        -1,
+        1,
+        -1
+      ],
+      "constant": false,
+      "directions": 32
+    },
+    {
+      "row": [
+        1,
+        -1,
+        -1,
+        1,
+        -1,
+        1,
+        1,
+        -1,
+        1,
+        1,
+        -1,
+        -1
+      ],
+      "constant": false,
+      "directions": 32
+    },
+    {
+      "row": [
+        1,
+        -1,
+        -1,
+        1,
+        -1,
+        1,
+        1,
+        1,
+        -1,
+        -1,
+        -1,
+        1
+      ],
+      "constant": false,
+      "directions": 32
+    },
+    {
+      "row": [
+        1,
+        -1,
+        -1,
+        1,
+        -1,
+        1,
+        1,
+        1,
+        -1,
+        -1,
+        1,
+        -1
+      ],
+      "constant": false,
+      "directions": 32
+    },
+    {
+      "row": [
+        1,
+        -1,
+        -1,
+        1,
+        -1,
+        1,
+        1,
+        1,
+        -1,
+        1,
+        -1,
+        -1
+      ],
+      "constant": false,
+      "directions": 32
+    },
+    {
+      "row": [
+        1,
+        -1,
+        -1,
+        1,
+        1,
+        -1,
+        -1,
+        1,
+        1,
+        -1,
+        -1,
+        1
+      ],
+      "constant": false,
+      "directions": 32
+    },
+    {
+      "row": [
+        1,
+        -1,
+        -1,
+        1,
+        1,
+        -1,
+        -1,
+        1,
+        1,
+        -1,
+        1,
+        -1
+      ],
+      "constant": false,
+      "directions": 32
+    },
+    {
+      "row": [
+        1,
+        -1,
+        -1,
+        1,
+        1,
+        -1,
+        -1,
+        1,
+        1,
+        1,
+        -1,
+        -1
+      ],
+      "constant": false,
+      "directions": 32
+    },
+    {
+      "row": [
+        1,
+        -1,
+        -1,
+        1,
+        1,
+        -1,
+        1,
+        -1,
+        1,
+        -1,
+        -1,
+        1
+      ],
+      "constant": false,
+      "directions": 32
+    },
+    {
+      "row": [
+        1,
+        -1,
+        -1,
+        1,
+        1,
+        -1,
+        1,
+        -1,
+        1,
+        -1,
+        1,
+        -1
+      ],
+      "constant": false,
+      "directions": 32
+    },
+    {
+      "row": [
+        1,
+        -1,
+        -1,
+        1,
+        1,
+        -1,
+        1,
+        -1,
+        1,
+        1,
+        -1,
+        -1
+      ],
+      "constant": false,
+      "directions": 32
+    },
+    {
+      "row": [
+        1,
+        -1,
+        -1,
+        1,
+        1,
+        -1,
+        1,
+        1,
+        -1,
+        -1,
+        -1,
+        1
+      ],
+      "constant": false,
+      "directions": 32
+    },
+    {
+      "row": [
+        1,
+        -1,
+        -1,
+        1,
+        1,
+        -1,
+        1,
+        1,
+        -1,
+        -1,
+        1,
+        -1
+      ],
+      "constant": false,
+      "directions": 32
+    },
+    {
+      "row": [
+        1,
+        -1,
+        -1,
+        1,
+        1,
+        -1,
+        1,
+        1,
+        -1,
+        1,
+        -1,
+        -1
+      ],
+      "constant": false,
+      "directions": 32
+    },
+    {
+      "row": [
+        1,
+        -1,
+        1,
+        -1,
+        -1,
+        1,
+        -1,
+        -1,
+        1,
+        -1,
+        1,
+        1
+      ],
+      "constant": false,
+      "directions": 32
+    },
+    {
+      "row": [
+        1,
+        -1,
+        1,
+        -1,
+        -1,
+        1,
+        -1,
+        -1,
+        1,
+        1,
+        -1,
+        1
+      ],
+      "constant": false,
+      "directions": 32
+    },
+    {
+      "row": [
+        1,
+        -1,
+        1,
+        -1,
+        -1,
+        1,
+        -1,
+        -1,
+        1,
+        1,
+        1,
+        -1
+      ],
+      "constant": false,
+      "directions": 32
+    },
+    {
+      "row": [
+        1,
+        -1,
+        1,
+        -1,
+        -1,
+        1,
+        -1,
+        1,
+        -1,
+        -1,
+        1,
+        1
+      ],
+      "constant": false,
+      "directions": 32
+    },
+    {
+      "row": [
+        1,
+        -1,
+        1,
+        -1,
+        -1,
+        1,
+        -1,
+        1,
+        -1,
+        1,
+        -1,
+        1
+      ],
+      "constant": false,
+      "directions": 32
+    },
+    {
+      "row": [
+        1,
+        -1,
+        1,
+        -1,
+        -1,
+        1,
+        -1,
+        1,
+        -1,
+        1,
+        1,
+        -1
+      ],
+      "constant": false,
+      "directions": 32
+    },
+    {
+      "row": [
+        1,
+        -1,
+        1,
+        -1,
+        -1,
+        1,
+        1,
+        -1,
+        -1,
+        -1,
+        1,
+        1
+      ],
+      "constant": false,
+      "directions": 32
+    },
+    {
+      "row": [
+        1,
+        -1,
+        1,
+        -1,
+        -1,
+        1,
+        1,
+        -1,
+        -1,
+        1,
+        -1,
+        1
+      ],
+      "constant": false,
+      "directions": 32
+    },
+    {
+      "row": [
+        1,
+        -1,
+        1,
+        -1,
+        -1,
+        1,
+        1,
+        -1,
+        -1,
+        1,
+        1,
+        -1
+      ],
+      "constant": false,
+      "directions": 32
+    },
+    {
+      "row": [
+        1,
+        -1,
+        1,
+        -1,
+        1,
+        -1,
+        -1,
+        -1,
+        1,
+        -1,
+        1,
+        1
+      ],
+      "constant": false,
+      "directions": 32
+    },
+    {
+      "row": [
+        1,
+        -1,
+        1,
+        -1,
+        1,
+        -1,
+        -1,
+        -1,
+        1,
+        1,
+        -1,
+        1
+      ],
+      "constant": false,
+      "directions": 32
+    },
+    {
+      "row": [
+        1,
+        -1,
+        1,
+        -1,
+        1,
+        -1,
+        -1,
+        -1,
+        1,
+        1,
+        1,
+        -1
+      ],
+      "constant": false,
+      "directions": 32
+    },
+    {
+      "row": [
+        1,
+        -1,
+        1,
+        -1,
+        1,
+        -1,
+        -1,
+        1,
+        -1,
+        -1,
+        1,
+        1
+      ],
+      "constant": false,
+      "directions": 32
+    },
+    {
+      "row": [
+        1,
+        -1,
+        1,
+        -1,
+        1,
+        -1,
+        -1,
+        1,
+        -1,
+        1,
+        -1,
+        1
+      ],
+      "constant": false,
+      "directions": 32
+    },
+    {
+      "row": [
+        1,
+        -1,
+        1,
+        -1,
+        1,
+        -1,
+        -1,
+        1,
+        -1,
+        1,
+        1,
+        -1
+      ],
+      "constant": false,
+      "directions": 32
+    },
+    {
+      "row": [
+        1,
+        -1,
+        1,
+        -1,
+        1,
+        -1,
+        1,
+        -1,
+        -1,
+        -1,
+        1,
+        1
+      ],
+      "constant": false,
+      "directions": 32
+    },
+    {
+      "row": [
+        1,
+        -1,
+        1,
+        -1,
+        1,
+        -1,
+        1,
+        -1,
+        -1,
+        1,
+        -1,
+        1
+      ],
+      "constant": false,
+      "directions": 32
+    },
+    {
+      "row": [
+        1,
+        -1,
+        1,
+        -1,
+        1,
+        -1,
+        1,
+        -1,
+        -1,
+        1,
+        1,
+        -1
+      ],
+      "constant": false,
+      "directions": 32
+    },
+    {
+      "row": [
+        1,
+        -1,
+        1,
+        1,
+        -1,
+        -1,
+        -1,
+        -1,
+        1,
+        -1,
+        1,
+        1
+      ],
+      "constant": false,
+      "directions": 32
+    },
+    {
+      "row": [
+        1,
+        -1,
+        1,
+        1,
+        -1,
+        -1,
+        -1,
+        -1,
+        1,
+        1,
+        -1,
+        1
+      ],
+      "constant": false,
+      "directions": 32
+    },
+    {
+      "row": [
+        1,
+        -1,
+        1,
+        1,
+        -1,
+        -1,
+        -1,
+        -1,
+        1,
+        1,
+        1,
+        -1
+      ],
+      "constant": false,
+      "directions": 32
+    },
+    {
+      "row": [
+        1,
+        -1,
+        1,
+        1,
+        -1,
+        -1,
+        -1,
+        1,
+        -1,
+        -1,
+        1,
+        1
+      ],
+      "constant": false,
+      "directions": 32
+    },
+    {
+      "row": [
+        1,
+        -1,
+        1,
+        1,
+        -1,
+        -1,
+        -1,
+        1,
+        -1,
+        1,
+        -1,
+        1
+      ],
+      "constant": false,
+      "directions": 32
+    },
+    {
+      "row": [
+        1,
+        -1,
+        1,
+        1,
+        -1,
+        -1,
+        -1,
+        1,
+        -1,
+        1,
+        1,
+        -1
+      ],
+      "constant": false,
+      "directions": 32
+    },
+    {
+      "row": [
+        1,
+        -1,
+        1,
+        1,
+        -1,
+        -1,
+        1,
+        -1,
+        -1,
+        -1,
+        1,
+        1
+      ],
+      "constant": false,
+      "directions": 32
+    },
+    {
+      "row": [
+        1,
+        -1,
+        1,
+        1,
+        -1,
+        -1,
+        1,
+        -1,
+        -1,
+        1,
+        -1,
+        1
+      ],
+      "constant": false,
+      "directions": 32
+    },
+    {
+      "row": [
+        1,
+        -1,
+        1,
+        1,
+        -1,
+        -1,
+        1,
+        -1,
+        -1,
+        1,
+        1,
+        -1
+      ],
+      "constant": false,
+      "directions": 32
+    },
+    {
+      "row": [
+        1,
+        1,
+        -1,
+        -1,
+        -1,
+        1,
+        -1,
+        -1,
+        1,
+        -1,
+        1,
+        1
+      ],
+      "constant": false,
+      "directions": 32
+    },
+    {
+      "row": [
+        1,
+        1,
+        -1,
+        -1,
+        -1,
+        1,
+        -1,
+        -1,
+        1,
+        1,
+        -1,
+        1
+      ],
+      "constant": false,
+      "directions": 32
+    },
+    {
+      "row": [
+        1,
+        1,
+        -1,
+        -1,
+        -1,
+        1,
+        -1,
+        -1,
+        1,
+        1,
+        1,
+        -1
+      ],
+      "constant": false,
+      "directions": 32
+    },
+    {
+      "row": [
+        1,
+        1,
+        -1,
+        -1,
+        -1,
+        1,
+        -1,
+        1,
+        -1,
+        -1,
+        1,
+        1
+      ],
+      "constant": false,
+      "directions": 32
+    },
+    {
+      "row": [
+        1,
+        1,
+        -1,
+        -1,
+        -1,
+        1,
+        -1,
+        1,
+        -1,
+        1,
+        -1,
+        1
+      ],
+      "constant": false,
+      "directions": 32
+    },
+    {
+      "row": [
+        1,
+        1,
+        -1,
+        -1,
+        -1,
+        1,
+        -1,
+        1,
+        -1,
+        1,
+        1,
+        -1
+      ],
+      "constant": false,
+      "directions": 32
+    },
+    {
+      "row": [
+        1,
+        1,
+        -1,
+        -1,
+        -1,
+        1,
+        1,
+        -1,
+        -1,
+        -1,
+        1,
+        1
+      ],
+      "constant": false,
+      "directions": 32
+    },
+    {
+      "row": [
+        1,
+        1,
+        -1,
+        -1,
+        -1,
+        1,
+        1,
+        -1,
+        -1,
+        1,
+        -1,
+        1
+      ],
+      "constant": false,
+      "directions": 32
+    },
+    {
+      "row": [
+        1,
+        1,
+        -1,
+        -1,
+        -1,
+        1,
+        1,
+        -1,
+        -1,
+        1,
+        1,
+        -1
+      ],
+      "constant": false,
+      "directions": 32
+    },
+    {
+      "row": [
+        1,
+        1,
+        -1,
+        -1,
+        1,
+        -1,
+        -1,
+        -1,
+        1,
+        -1,
+        1,
+        1
+      ],
+      "constant": false,
+      "directions": 32
+    },
+    {
+      "row": [
+        1,
+        1,
+        -1,
+        -1,
+        1,
+        -1,
+        -1,
+        -1,
+        1,
+        1,
+        -1,
+        1
+      ],
+      "constant": false,
+      "directions": 32
+    },
+    {
+      "row": [
+        1,
+        1,
+        -1,
+        -1,
+        1,
+        -1,
+        -1,
+        -1,
+        1,
+        1,
+        1,
+        -1
+      ],
+      "constant": false,
+      "directions": 32
+    },
+    {
+      "row": [
+        1,
+        1,
+        -1,
+        -1,
+        1,
+        -1,
+        -1,
+        1,
+        -1,
+        -1,
+        1,
+        1
+      ],
+      "constant": false,
+      "directions": 32
+    },
+    {
+      "row": [
+        1,
+        1,
+        -1,
+        -1,
+        1,
+        -1,
+        -1,
+        1,
+        -1,
+        1,
+        -1,
+        1
+      ],
+      "constant": false,
+      "directions": 32
+    },
+    {
+      "row": [
+        1,
+        1,
+        -1,
+        -1,
+        1,
+        -1,
+        -1,
+        1,
+        -1,
+        1,
+        1,
+        -1
+      ],
+      "constant": false,
+      "directions": 32
+    },
+    {
+      "row": [
+        1,
+        1,
+        -1,
+        -1,
+        1,
+        -1,
+        1,
+        -1,
+        -1,
+        -1,
+        1,
+        1
+      ],
+      "constant": false,
+      "directions": 32
+    },
+    {
+      "row": [
+        1,
+        1,
+        -1,
+        -1,
+        1,
+        -1,
+        1,
+        -1,
+        -1,
+        1,
+        -1,
+        1
+      ],
+      "constant": false,
+      "directions": 32
+    },
+    {
+      "row": [
+        1,
+        1,
+        -1,
+        -1,
+        1,
+        -1,
+        1,
+        -1,
+        -1,
+        1,
+        1,
+        -1
+      ],
+      "constant": false,
+      "directions": 32
+    },
+    {
+      "row": [
+        1,
+        1,
+        -1,
+        1,
+        -1,
+        -1,
+        -1,
+        -1,
+        1,
+        -1,
+        1,
+        1
+      ],
+      "constant": false,
+      "directions": 32
+    },
+    {
+      "row": [
+        1,
+        1,
+        -1,
+        1,
+        -1,
+        -1,
+        -1,
+        -1,
+        1,
+        1,
+        -1,
+        1
+      ],
+      "constant": false,
+      "directions": 32
+    },
+    {
+      "row": [
+        1,
+        1,
+        -1,
+        1,
+        -1,
+        -1,
+        -1,
+        -1,
+        1,
+        1,
+        1,
+        -1
+      ],
+      "constant": false,
+      "directions": 32
+    },
+    {
+      "row": [
+        1,
+        1,
+        -1,
+        1,
+        -1,
+        -1,
+        -1,
+        1,
+        -1,
+        -1,
+        1,
+        1
+      ],
+      "constant": false,
+      "directions": 32
+    },
+    {
+      "row": [
+        1,
+        1,
+        -1,
+        1,
+        -1,
+        -1,
+        -1,
+        1,
+        -1,
+        1,
+        -1,
+        1
+      ],
+      "constant": false,
+      "directions": 32
+    },
+    {
+      "row": [
+        1,
+        1,
+        -1,
+        1,
+        -1,
+        -1,
+        -1,
+        1,
+        -1,
+        1,
+        1,
+        -1
+      ],
+      "constant": false,
+      "directions": 32
+    },
+    {
+      "row": [
+        1,
+        1,
+        -1,
+        1,
+        -1,
+        -1,
+        1,
+        -1,
+        -1,
+        -1,
+        1,
+        1
+      ],
+      "constant": false,
+      "directions": 32
+    },
+    {
+      "row": [
+        1,
+        1,
+        -1,
+        1,
+        -1,
+        -1,
+        1,
+        -1,
+        -1,
+        1,
+        -1,
+        1
+      ],
+      "constant": false,
+      "directions": 32
+    },
+    {
+      "row": [
+        1,
+        1,
+        -1,
+        1,
+        -1,
+        -1,
+        1,
+        -1,
+        -1,
+        1,
+        1,
+        -1
+      ],
+      "constant": false,
+      "directions": 32
+    },
+    {
+      "row": [
+        1,
+        1,
+        1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        1,
+        1,
+        1
+      ],
+      "constant": true,
+      "directions": 0
+    }
+  ],
+  "basic_bound": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+  ],
+  "refined_square_limit": "700310464227/1048576",
+  "unique3452": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ]
+}

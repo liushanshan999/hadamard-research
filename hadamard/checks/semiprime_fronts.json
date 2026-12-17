@@ -1,0 +1,206 @@
+{
+  "source_sha256": {
+    "semiprime_fronts.py": "143449b9e29c94c3a7ee936def70f6e35ca5e9cbca08a9ed13cff5070f8535ba",
+    "short_chains.py": "37a12d6cbfe09de50eedb0cdc1d855c6e7f8df2accdca3cf366f3804f02cf9ff",
+    "twin_glue.py": "a9c87ab5e1ad008e82f2869101713d4854cf3813a3df51ce7a4e0d4bb6fa182c",
+    "twin_completion.py": "a17f2587ad8d01787814b5dce3ed1ec6d75c9ef2a7f04ea45717a98ec144714a",
+    "reflection_pair.py": "9493aa8761cd22c788d9f5b27135ee774e677c54ad0ebcba9a6956e3333890b1",
+    "colour_lift.py": "e85606edb70787a568faa30392f88c8b47b18ac07dfca5decdec99aaa02d02f7",
+    "moment_orbits.py": "896eccbd86e27c8f6a375b8c75c4a7fa67838c7c5b30cba0328adca5be05d118"
+  },
+  "length15": {
+    "n": 15,
+    "balanced_tables": 4,
+    "directions": 64,
+    "distinct_squares": 61,
+    "sizes": [
+      [
+        1,
+        58
+      ],
+      [
+        2,
+        3
+      ]
+    ],
+    "compression_rejections": [
+      [
+        [
+          3
+        ],
+        1
+      ]
+    ],
+    "passing_double_targets": 2
+  },
+  "length35": {
+    "n": 35,
+    "balanced_tables": 88,
+    "directions": 65536,
+    "distinct_squares": 65488,
+    "sizes": [
+      [
+        1,
+        65440
+      ],
+      [
+        2,
+        48
+      ]
+    ],
+    "compression_rejections": [
+      [
+        [
+          5,
+          7
+        ],
+        1
+      ],
+      [
+        [
+          7
+        ],
+        3
+      ]
+    ],
+    "passing_double_targets": 44,
+    "gaps": [
+      [
+        -270480,
+        4
+      ],
+      [
+        24560,
+        12
+      ],
+      [
+        2360560,
+        12
+      ],
+      [
+        4118640,
+        12
+      ],
+      [
+        15542640,
+        12
+      ],
+      [
+        23834800,
+        24
+      ],
+      [
+        77480560,
+        12
+      ]
+    ],
+    "final_four": [
+      {
+        "h": "0---+0+0++0-+-00-++-00-+-0++0+0+---",
+        "t": 14,
+        "w_t": 9,
+        "w_2t": -15
+      },
+      {
+        "h": "0-+++0+0-+0--+00----00+--0+-0+0+++-",
+        "t": 7,
+        "w_t": 9,
+        "w_2t": -15
+      },
+      {
+        "h": "0+---0-0+-0++-00++++00-++0-+0-0---+",
+        "t": 7,
+        "w_t": 9,
+        "w_2t": -15
+      },
+      {
+        "h": "0+++-0-0--0+-+00+--+00+-+0--0-0-+++",
+        "t": 14,
+        "w_t": 9,
+        "w_2t": -15
+      }
+    ],
+    "cycle_minimum": -5,
+    "excluded_all_double": true
+  },
+  "all_fronts_15": {
+    "normalized_ordered_pairs": 268435456,
+    "correlation_types": 572,
+    "double_fronts": 2250,
+    "by_absolute_sums": [
+      [
+        [
+          1,
+          7
+        ],
+        900
+      ],
+      [
+        [
+          5,
+          5
+        ],
+        450
+      ],
+      [
+        [
+          7,
+          1
+        ],
+        900
+      ]
+    ]
+  },
+  "positive": {
+    "masks": [
+      102,
+      2522
+    ],
+    "mod16": [
+      [
+        10,
+        117
+      ],
+      [
+        26,
+        101
+      ],
+      [
+        46,
+        81
+      ],
+      [
+        62,
+        65
+      ]
+    ],
+    "exact": [
+      {
+        "tail_codes": [
+          26,
+          101
+        ],
+        "gram_pairs": 1770,
+        "rows": [
+          "+--++--++++++++",
+          "+-+--+---++-+++",
+          "++-+--++++--+-+",
+          "+-+-++----++-+-"
+        ]
+      },
+      {
+        "tail_codes": [
+          46,
+          81
+        ],
+        "gram_pairs": 1770,
+        "rows": [
+          "+--++--++++++++",
+          "+-+--+---++-+++",
+          "++---+-++-+---+",
+          "+-+++-+--+-+++-"
+        ]
+      }
+    ]
+  }
+}

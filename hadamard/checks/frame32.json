@@ -1,0 +1,31 @@
+{
+  "source": "2af1fd606fcecdbff47742cecb57c020ae7bc036b07916f4c557b0e873ff8415",
+  "small_pairs": 16,
+  "parity_cases": {
+    "14": 16,
+    "12": 96,
+    "10": 48,
+    "8": 32,
+    "2": 48,
+    "22": 16
+  },
+  "frame_seeds": 7744,
+  "cases": [
+    {
+      "first": 0,
+      "second": 0,
+      "edge_count": 0,
+      "active_left": 0,
+      "active_right": 0,
+      "dc": 22
+    },
+    {
+      "first": 0,
+      "second": 1,
+      "edge_count": 0,
+      "active_left": 0,
+      "active_right": 0,
+      "dc": 2
+    }
+  ]
+}

@@ -1,0 +1,839 @@
+{
+  "source_sha256": {
+    "twin_completion.py": "a17f2587ad8d01787814b5dce3ed1ec6d75c9ef2a7f04ea45717a98ec144714a",
+    "reflection_pair.py": "9493aa8761cd22c788d9f5b27135ee774e677c54ad0ebcba9a6956e3333890b1",
+    "colour_lift.py": "e85606edb70787a568faa30392f88c8b47b18ac07dfca5decdec99aaa02d02f7",
+    "moment_orbits.py": "896eccbd86e27c8f6a375b8c75c4a7fa67838c7c5b30cba0328adca5be05d118"
+  },
+  "exhaustive_auxiliary_fibers": [
+    {
+      "n": 3,
+      "targets": 1,
+      "unordered_roots": 1,
+      "exact_size_histogram": [
+        [
+          1,
+          1
+        ]
+      ],
+      "strict_graph_bounds": 0,
+      "short_chain_exact_sets_verified": 1,
+      "nonzero_power_tests": 1
+    },
+    {
+      "n": 5,
+      "targets": 2,
+      "unordered_roots": 2,
+      "exact_size_histogram": [
+        [
+          1,
+          2
+        ]
+      ],
+      "strict_graph_bounds": 0,
+      "short_chain_exact_sets_verified": 2,
+      "nonzero_power_tests": 1
+    },
+    {
+      "n": 7,
+      "targets": 4,
+      "unordered_roots": 4,
+      "exact_size_histogram": [
+        [
+          1,
+          4
+        ]
+      ],
+      "strict_graph_bounds": 0,
+      "short_chain_exact_sets_verified": 4,
+      "nonzero_power_tests": 4
+    },
+    {
+      "n": 9,
+      "targets": 8,
+      "unordered_roots": 8,
+      "exact_size_histogram": [
+        [
+          1,
+          8
+        ]
+      ],
+      "strict_graph_bounds": 3,
+      "short_chain_exact_sets_verified": 8,
+      "nonzero_power_tests": 5
+    },
+    {
+      "n": 11,
+      "targets": 16,
+      "unordered_roots": 16,
+      "exact_size_histogram": [
+        [
+          1,
+          16
+        ]
+      ],
+      "strict_graph_bounds": 0,
+      "short_chain_exact_sets_verified": 16,
+      "nonzero_power_tests": 16
+    },
+    {
+      "n": 13,
+      "targets": 32,
+      "unordered_roots": 32,
+      "exact_size_histogram": [
+        [
+          1,
+          32
+        ]
+      ],
+      "strict_graph_bounds": 0,
+      "short_chain_exact_sets_verified": 32,
+      "nonzero_power_tests": 22
+    },
+    {
+      "n": 15,
+      "targets": 61,
+      "unordered_roots": 64,
+      "exact_size_histogram": [
+        [
+          1,
+          58
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "strict_graph_bounds": 0,
+      "short_chain_exact_sets_verified": 61,
+      "nonzero_power_tests": 0
+    },
+    {
+      "n": 17,
+      "targets": 128,
+      "unordered_roots": 128,
+      "exact_size_histogram": [
+        [
+          1,
+          128
+        ]
+      ],
+      "strict_graph_bounds": 0,
+      "short_chain_exact_sets_verified": 128,
+      "nonzero_power_tests": 93
+    },
+    {
+      "n": 19,
+      "targets": 256,
+      "unordered_roots": 256,
+      "exact_size_histogram": [
+        [
+          1,
+          256
+        ]
+      ],
+      "strict_graph_bounds": 0,
+      "short_chain_exact_sets_verified": 256,
+      "nonzero_power_tests": 256
+    },
+    {
+      "n": 21,
+      "targets": 508,
+      "unordered_roots": 512,
+      "exact_size_histogram": [
+        [
+          1,
+          504
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "strict_graph_bounds": 0,
+      "short_chain_exact_sets_verified": 508,
+      "nonzero_power_tests": 0
+    },
+    {
+      "n": 23,
+      "targets": 1024,
+      "unordered_roots": 1024,
+      "exact_size_histogram": [
+        [
+          1,
+          1024
+        ]
+      ],
+      "strict_graph_bounds": 0,
+      "short_chain_exact_sets_verified": 1024,
+      "nonzero_power_tests": 1024
+    },
+    {
+      "n": 25,
+      "targets": 2046,
+      "unordered_roots": 2048,
+      "exact_size_histogram": [
+        [
+          1,
+          2044
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "strict_graph_bounds": 471,
+      "short_chain_exact_sets_verified": 2046,
+      "nonzero_power_tests": 1574
+    }
+  ],
+  "classical_inputs": [
+    {
+      "q": 5,
+      "n": 3,
+      "order": 12,
+      "n_factors": {
+        "3": 1
+      },
+      "nonsquare": 2,
+      "generator": [
+        2,
+        3
+      ],
+      "P_sum": -1,
+      "F_sum": -2,
+      "tau": 2,
+      "H": 1,
+      "L": 1,
+      "mod16_pairs": 1,
+      "prime_power_bound": 1,
+      "graph_components": [
+        [
+          1,
+          3
+        ]
+      ],
+      "graph_upper_bound": 1,
+      "exact_pairs": 1,
+      "short_chain_groups": [
+        [
+          1,
+          3
+        ]
+      ],
+      "all_chains_short": true,
+      "nonzero_power_test": true,
+      "direct_P_F_identity": true,
+      "independent_orbit_sets_match": true,
+      "integral_projectors_match_exact_set": true,
+      "canonical_rows_sha256": "51fb4efc26c4e646996da0e258f7efd6f5604b46090018487e90b3a2a49a8635",
+      "gram_off_diagonal_pairs": 66
+    },
+    {
+      "q": 17,
+      "n": 9,
+      "order": 36,
+      "n_factors": {
+        "3": 2
+      },
+      "nonsquare": 3,
+      "generator": [
+        7,
+        13
+      ],
+      "P_sum": 1,
+      "F_sum": 4,
+      "tau": 3,
+      "H": 2,
+      "L": 2,
+      "mod16_pairs": 2,
+      "prime_power_bound": 1,
+      "graph_components": [
+        [
+          1,
+          3,
+          9
+        ]
+      ],
+      "graph_upper_bound": 1,
+      "exact_pairs": 1,
+      "short_chain_groups": [
+        [
+          1,
+          3,
+          9
+        ]
+      ],
+      "all_chains_short": true,
+      "nonzero_power_test": true,
+      "direct_P_F_identity": true,
+      "independent_orbit_sets_match": true,
+      "integral_projectors_match_exact_set": true,
+      "canonical_rows_sha256": "6be164956ef68a0c0337e4de1d7519a95eb029838d5c4dc9fab1740034bf1bd6",
+      "stronger_F_squared_mod16": 1,
+      "gram_off_diagonal_pairs": 630
+    },
+    {
+      "q": 29,
+      "n": 15,
+      "order": 60,
+      "n_factors": {
+        "3": 1,
+        "5": 1
+      },
+      "nonsquare": 2,
+      "generator": [
+        10,
+        8
+      ],
+      "P_sum": -5,
+      "F_sum": -2,
+      "tau": 4,
+      "H": 3,
+      "L": 1,
+      "mod16_pairs": 4,
+      "prime_power_bound": 4,
+      "graph_components": [
+        [
+          1,
+          3,
+          5
+        ],
+        [
+          15
+        ]
+      ],
+      "graph_upper_bound": 2,
+      "exact_pairs": 2,
+      "short_chain_groups": [
+        [
+          1,
+          3,
+          5
+        ],
+        [
+          15
+        ]
+      ],
+      "all_chains_short": true,
+      "nonzero_power_test": false,
+      "direct_P_F_identity": true,
+      "independent_orbit_sets_match": true,
+      "integral_projectors_match_exact_set": true,
+      "canonical_rows_sha256": "92034dd71e5bcfd7bc3c1bd11a6c48223e059237068df1e96b53a94641a66e00",
+      "P": "1-1----11----1-",
+      "roots_modulo_sign": [
+        "0--++-++++-++--",
+        "0---++-++-++---"
+      ],
+      "all_gram_checks": [
+        1770,
+        1770
+      ],
+      "gram_off_diagonal_pairs": 1770
+    },
+    {
+      "q": 41,
+      "n": 21,
+      "order": 84,
+      "n_factors": {
+        "3": 1,
+        "7": 1
+      },
+      "nonsquare": 3,
+      "generator": [
+        4,
+        13
+      ],
+      "P_sum": 5,
+      "F_sum": -4,
+      "tau": 4,
+      "H": 3,
+      "L": 2,
+      "mod16_pairs": 4,
+      "prime_power_bound": 2,
+      "graph_components": [
+        [
+          1,
+          3,
+          7,
+          21
+        ]
+      ],
+      "graph_upper_bound": 1,
+      "exact_pairs": 1,
+      "short_chain_groups": [
+        [
+          1,
+          3,
+          7,
+          21
+        ]
+      ],
+      "all_chains_short": true,
+      "nonzero_power_test": false,
+      "direct_P_F_identity": true,
+      "independent_orbit_sets_match": true,
+      "integral_projectors_match_exact_set": true,
+      "canonical_rows_sha256": "043b7e350d667b4f6fca858873d5cd9fa02b156fb84c3ce102e6dc7783919502",
+      "gram_off_diagonal_pairs": 3486
+    },
+    {
+      "q": 49,
+      "n": 25,
+      "order": 100,
+      "n_factors": {
+        "5": 2
+      },
+      "nonsquare": 9,
+      "generator": [
+        31,
+        14
+      ],
+      "P_sum": -7,
+      "F_sum": 0,
+      "tau": 3,
+      "H": 2,
+      "L": 0,
+      "mod16_pairs": 2,
+      "prime_power_bound": 4,
+      "graph_components": [
+        [
+          5
+        ],
+        [
+          25
+        ]
+      ],
+      "graph_upper_bound": 2,
+      "exact_pairs": 1,
+      "short_chain_groups": [
+        [
+          5,
+          25
+        ]
+      ],
+      "all_chains_short": true,
+      "nonzero_power_test": false,
+      "direct_P_F_identity": true,
+      "independent_orbit_sets_match": true,
+      "integral_projectors_match_exact_set": true,
+      "canonical_rows_sha256": "ba972739350455103b06b6e917aa4c350d75e3e968f37dc0e4ca2a5548b8e2e1",
+      "gram_off_diagonal_pairs": 4950
+    },
+    {
+      "q": 53,
+      "n": 27,
+      "order": 108,
+      "n_factors": {
+        "3": 3
+      },
+      "nonsquare": 2,
+      "generator": [
+        17,
+        41
+      ],
+      "P_sum": 7,
+      "F_sum": -2,
+      "tau": 4,
+      "H": 3,
+      "L": 3,
+      "mod16_pairs": 4,
+      "prime_power_bound": 1,
+      "graph_components": [
+        [
+          1,
+          3,
+          9,
+          27
+        ]
+      ],
+      "graph_upper_bound": 1,
+      "exact_pairs": 1,
+      "short_chain_groups": [
+        [
+          1
+        ],
+        [
+          3
+        ],
+        [
+          9
+        ],
+        [
+          27
+        ]
+      ],
+      "all_chains_short": false,
+      "nonzero_power_test": true,
+      "direct_P_F_identity": true,
+      "independent_orbit_sets_match": true,
+      "integral_projectors_match_exact_set": true,
+      "canonical_rows_sha256": "825b7513d283b351a4d772fdaee0851526a36d9946cbee938198ac22885aaf77",
+      "gram_off_diagonal_pairs": 5778
+    },
+    {
+      "q": 125,
+      "n": 63,
+      "order": 252,
+      "n_factors": {
+        "3": 2,
+        "7": 1
+      },
+      "nonsquare": 2,
+      "generator": [
+        100,
+        68
+      ],
+      "P_sum": 11,
+      "F_sum": -2,
+      "tau": 6,
+      "H": 7,
+      "L": 3,
+      "mod16_pairs": 64,
+      "prime_power_bound": 4,
+      "graph_components": [
+        [
+          1,
+          3,
+          7,
+          9,
+          21,
+          63
+        ]
+      ],
+      "graph_upper_bound": 1,
+      "exact_pairs": 1,
+      "short_chain_groups": [
+        [
+          1,
+          3,
+          7,
+          9,
+          21,
+          63
+        ]
+      ],
+      "all_chains_short": true,
+      "nonzero_power_test": false,
+      "direct_P_F_identity": true,
+      "independent_orbit_sets_match": true,
+      "integral_projectors_match_exact_set": true,
+      "canonical_rows_sha256": "c925cc375a47c8b20ee38a1e2abdacaaee850ea7be9a63fd52a17992cc1bda38",
+      "gram_off_diagonal_pairs": 31626
+    },
+    {
+      "q": 269,
+      "n": 135,
+      "order": 540,
+      "n_factors": {
+        "3": 3,
+        "5": 1
+      },
+      "nonsquare": 2,
+      "generator": [
+        167,
+        15
+      ],
+      "P_sum": -13,
+      "F_sum": -10,
+      "tau": 8,
+      "H": 7,
+      "L": 3,
+      "mod16_pairs": 64,
+      "prime_power_bound": 16,
+      "graph_components": [
+        [
+          1,
+          3,
+          5,
+          9,
+          15,
+          27,
+          45,
+          135
+        ]
+      ],
+      "graph_upper_bound": 1,
+      "exact_pairs": 1,
+      "short_chain_groups": [
+        [
+          1
+        ],
+        [
+          3,
+          15
+        ],
+        [
+          5
+        ],
+        [
+          9,
+          45
+        ],
+        [
+          27,
+          135
+        ]
+      ],
+      "all_chains_short": false,
+      "nonzero_power_test": false,
+      "direct_P_F_identity": true,
+      "independent_orbit_sets_match": true,
+      "integral_projectors_match_exact_set": true,
+      "canonical_rows_sha256": "aff8282018b292c676501b502ee5b6748d72a3f6afc327bf74abac2fc5ded171",
+      "gram_off_diagonal_pairs": 145530
+    },
+    {
+      "q": 809,
+      "n": 405,
+      "order": 1620,
+      "n_factors": {
+        "3": 4,
+        "5": 1
+      },
+      "nonsquare": 3,
+      "generator": [
+        7,
+        805
+      ],
+      "P_sum": 5,
+      "F_sum": -28,
+      "tau": 10,
+      "H": 9,
+      "L": 4,
+      "mod16_pairs": 256,
+      "prime_power_bound": 32,
+      "graph_components": [
+        [
+          1,
+          3,
+          5,
+          9,
+          27,
+          45,
+          81,
+          135,
+          405
+        ],
+        [
+          15
+        ]
+      ],
+      "graph_upper_bound": 2,
+      "exact_pairs": 1,
+      "short_chain_groups": [
+        [
+          1,
+          5
+        ],
+        [
+          3
+        ],
+        [
+          9,
+          45
+        ],
+        [
+          15
+        ],
+        [
+          27,
+          135
+        ],
+        [
+          81,
+          405
+        ]
+      ],
+      "all_chains_short": false,
+      "nonzero_power_test": false,
+      "direct_P_F_identity": true,
+      "independent_orbit_sets_match": true,
+      "integral_projectors_match_exact_set": true,
+      "canonical_rows_sha256": "4b6fcd00129aa826eafd7929f8a2f09adea3fc2e76d7c8887a57fc0825c03600"
+    },
+    {
+      "q": 4373,
+      "n": 2187,
+      "order": 8748,
+      "n_factors": {
+        "3": 7
+      },
+      "nonsquare": 2,
+      "generator": [
+        3306,
+        979
+      ],
+      "P_sum": 23,
+      "F_sum": 62,
+      "tau": 8,
+      "H": 7,
+      "L": 7,
+      "mod16_pairs": 64,
+      "prime_power_bound": 1,
+      "graph_components": [
+        [
+          1,
+          3,
+          9,
+          27,
+          81,
+          243,
+          729,
+          2187
+        ]
+      ],
+      "graph_upper_bound": 1,
+      "exact_pairs": 1,
+      "short_chain_groups": [
+        [
+          1
+        ],
+        [
+          3
+        ],
+        [
+          9
+        ],
+        [
+          27
+        ],
+        [
+          81
+        ],
+        [
+          243
+        ],
+        [
+          729
+        ],
+        [
+          2187
+        ]
+      ],
+      "all_chains_short": false,
+      "nonzero_power_test": true,
+      "direct_P_F_identity": true,
+      "independent_orbit_sets_match": true,
+      "integral_projectors_match_exact_set": true,
+      "canonical_rows_sha256": "a0ae29f813093d56dc4c0c16532c7addf302f1b01b60a859c34d20186be03ed0"
+    }
+  ],
+  "order_3452": {
+    "auxiliary_only_F_sum_2_recovered": true,
+    "random_seed": 863,
+    "one_front_example_per_sum_triple": [
+      {
+        "abs_sums": [
+          1,
+          57,
+          10
+        ],
+        "trial": 436,
+        "D_hex": "0x1d8bba5698299e96ccb8b63db9f2bfb823fcbd2ebb8357fa78d5fa3b08014bde4ad7ebaa3ceab2acd65e3857021a369223668d64ec2802c62409122aa90b208c60db9eb94521d7076f3ad713bc71810500cf8841f696f7254097caef46dda77db3b6b94f7812765f80a2b9e6",
+        "mod16": 1,
+        "exact": 0
+      },
+      {
+        "abs_sums": [
+          7,
+          33,
+          34
+        ],
+        "trial": 146,
+        "D_hex": "0x74b7d4d30c8984b8aeda20e91bbf330449fa9919cdfa91931cab79c69f1bfe8f2d498b8a35314fa0a038b1ac4959c69f6632615ea41f8f77b6deb79f2b40539578323945b8ae484c47914143a90d5c0d1eb4a54e03594395647771a78de2e344cccc6e025f81933f0d834941",
+        "mod16": 1,
+        "exact": 0
+      },
+      {
+        "abs_sums": [
+          9,
+          49,
+          22
+        ],
+        "trial": 213,
+        "D_hex": "0x2b4a69055e687f175e49642ead1be9b8c8b473b0b91989b9a69760934c24eba29ce218eb88b65d8e50185c45ad38460dfbaca38c3cb4887104ee4efc49cd8e11bbc9a27993666b426d372f2e49ac936b590127972f5721712f1b399739b704ea9c771d8edfe644c6e092c6ca",
+        "mod16": 1,
+        "exact": 0
+      },
+      {
+        "abs_sums": [
+          11,
+          21,
+          38
+        ],
+        "trial": 37,
+        "D_hex": "0xcb3c2ed720bb619f5fc1aaddb477bb7200ad02140e2d0a009f42e74bfe9cf9d6c57794e066d732d6b1bf6ecb1236b74877516c6b893f132fbd246b1b2187687ae7636a7cc0d6d1da90a9bbcc1862503f23a55f48737ad9638c908d4b9673acc301d40d05229d1a6c2067c37",
+        "mod16": 1,
+        "exact": 0
+      },
+      {
+        "abs_sums": [
+          15,
+          55,
+          10
+        ],
+        "trial": 6,
+        "D_hex": "0x3df6f20ab04d139df3d130c32258bc0e412d3f5ebf5b1de76c20d7238d9fbf0ab9f3c7cec6d1ac25bcb573ce1da8f87db008e288c4cf91a7e47d1ca8d46f8236228adc70fa6a29610edb6eb979597a2f14cae601facffbb096688f839371aaa2bffb0449662530b95bdd19f2",
+        "mod16": 1,
+        "exact": 0
+      },
+      {
+        "abs_sums": [
+          21,
+          53,
+          10
+        ],
+        "trial": 188,
+        "D_hex": "0x114a55a63e121a9f02633df22f246de74f709d6d9b89d1ad5052c941ce9a09d062f34f018f8ae814af57d05e8a2fef31a95fc0343b0877810860c293e4085a4025d2a5942f20f31d176690ee9d4adc6f44b279490017bf29122247e863138e77189010671e271ccb7dd79dc1",
+        "mod16": 1,
+        "exact": 0
+      },
+      {
+        "abs_sums": [
+          27,
+          37,
+          26
+        ],
+        "trial": 118,
+        "D_hex": "0x558394436665285b9f4c58ed8cf30670e0b7f5851412a2056fa1594da3729d6f84aeaf70ead6d86ac950750175b3e040e2e0184068750cc9250c0e5d7a0acdffa714c9d75caf09b11b0a6968e4e050ca8b2edccb65889dcf14e458f2311ed0048ec85c276c896e4fbf7eabff",
+        "mod16": 1,
+        "exact": 0
+      },
+      {
+        "abs_sums": [
+          29,
+          51,
+          2
+        ],
+        "trial": 574,
+        "D_hex": "0x41a9d517e52dc966e187336e5a9c8906be1343860bf9fbbe1842b85d2f11e342e9ebaff35efccaf7c1c709918a6063f9d601539a4d9c9fc5255efadca838ecbd72f5ffbfc423bce009702717e51c5432cb6831f1feced5a9052ac73777e02dd7b585b9ee56feb7dec6881409",
+        "mod16": 1,
+        "exact": 0
+      },
+      {
+        "abs_sums": [
+          31,
+          39,
+          22
+        ],
+        "trial": 304,
+        "D_hex": "0x7b9b84a72e579f341280b565108e412a94e2a0b1663dd43d99f9ce5b88f23a6089a8b5a7da83af8dbebdbbba635660581c019bc46a5d3bdbdf9adc8921b6cb7bac82533606a827ae5b641a6ba5c517a3d9c9dc247782a3ed13096e14ce1cde6054e210dc0aaa52c318fa5e",
+        "mod16": 1,
+        "exact": 0
+      },
+      {
+        "abs_sums": [
+          35,
+          45,
+          10
+        ],
+        "trial": 564,
+        "D_hex": "0x242f82ca4558590a6c5c0fbeaff1276e297b177e33383fe19b7cb4e6727db17b0fe1d903bece7e6896ac83024ff0c69326d9f3d458fdebbc004100a9e02f55e5c42265edf8ba7caf4355ee8fec6b47e855d1d2ffb5757e3999b6e77931bb65fceeb89662beab8044adfb7833",
+        "mod16": 1,
+        "exact": 0
+      }
+    ]
+  }
+}

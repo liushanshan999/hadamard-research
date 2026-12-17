@@ -1,0 +1,48 @@
+{
+  "claim": "For the fixed 432-point core, neither side of a completion can be a single-side four-class direct product with fixed segment labels.",
+  "date": "2026-12-16",
+  "scope": {
+    "core": "hadamard/checks/direct27cert.txt",
+    "excluded_form": "Four 4-dimensional Hadamard columns tensored with four 432-by-431 Hadamard matrices with the constant column removed.",
+    "not_excluded": [
+      "Independent row permutations of the four 432-point segments",
+      "General width-1724 borders"
+    ]
+  },
+  "checks": [
+    {
+      "command": "python -B hadamard/checks/direct27four.py",
+      "exit_code": 0,
+      "sha256": "B7F6E487324D88C0F3929235A90246CD63EFC22281C98463CAED28F4FD513A4C",
+      "result_by_orientation": [
+        {"side": "D", "zero_moment": "0x0000000", "first_moment_dimension": 0, "quadratic_defect": 0, "survivors": 1},
+        {"side": "D", "zero_moment": "0x0480120", "first_moment_dimension": 4, "quadratic_defect": 5, "survivors": 0},
+        {"side": "D", "zero_moment": "0x1209048", "first_moment_dimension": 8, "quadratic_defect": 7, "survivors": 0},
+        {"side": "D", "zero_moment": "0x1b1f8d8", "first_moment_dimension": 8, "quadratic_defect": 5, "survivors": 0},
+        {"side": "D", "zero_moment": "0x4800012", "first_moment_dimension": 4, "quadratic_defect": 5, "survivors": 0},
+        {"side": "E", "zero_moment": "0x0000000", "first_moment_dimension": 0, "quadratic_defect": 0, "survivors": 1},
+        {"side": "E", "zero_moment": "0x0480120", "first_moment_dimension": 4, "quadratic_defect": 5, "survivors": 0},
+        {"side": "E", "zero_moment": "0x1209048", "first_moment_dimension": 8, "quadratic_defect": 7, "survivors": 0},
+        {"side": "E", "zero_moment": "0x1b1f8d8", "first_moment_dimension": 8, "quadratic_defect": 5, "survivors": 0},
+        {"side": "E", "zero_moment": "0x4800012", "first_moment_dimension": 4, "quadratic_defect": 5, "survivors": 0}
+      ]
+    },
+    {
+      "command": "python -B hadamard/checks/direct27audit.py",
+      "exit_code": 0,
+      "sha256": "AAF990669A806167220E6A81BBD4572663C469814BA1BCF3036178F58A42B774",
+      "quartic_candidates": ["0x0", "0x480120", "0x1209048", "0x1b1f8d8", "0x4800012"],
+      "surviving_case": {
+        "zero_moment": "0x0",
+        "first_moment_dimension": 0,
+        "quadratic_defect": 0,
+        "first_moment_choices": [0]
+      }
+    }
+  ],
+  "input_sha256": {
+    "hadamard/checks/core432.py": "91C4FA08226E00071E3524BDD2F59FBDAC0A55DB21FF763190DC257C5ADBAAFE",
+    "hadamard/checks/direct27cert.txt": "B268684049D3EB25DD62ABAF851DEB543610FB422DA6718C5B6CC156243D7E9C"
+  },
+  "formalization": "The finite GF(2) enumeration is not yet formalized in Lean."
+}

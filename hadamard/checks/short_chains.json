@@ -1,0 +1,616 @@
+{
+  "source_sha256": {
+    "short_chains.py": "37a12d6cbfe09de50eedb0cdc1d855c6e7f8df2accdca3cf366f3804f02cf9ff",
+    "twin_glue.py": "a9c87ab5e1ad008e82f2869101713d4854cf3813a3df51ce7a4e0d4bb6fa182c",
+    "twin_completion.py": "a17f2587ad8d01787814b5dce3ed1ec6d75c9ef2a7f04ea45717a98ec144714a",
+    "reflection_pair.py": "9493aa8761cd22c788d9f5b27135ee774e677c54ad0ebcba9a6956e3333890b1",
+    "colour_lift.py": "e85606edb70787a568faa30392f88c8b47b18ac07dfca5decdec99aaa02d02f7",
+    "moment_orbits.py": "896eccbd86e27c8f6a375b8c75c4a7fa67838c7c5b30cba0328adca5be05d118"
+  },
+  "target_only": [
+    {
+      "n": 3,
+      "tail_directions": 1,
+      "distinct_squares": 1,
+      "sizes": [
+        [
+          1,
+          1
+        ]
+      ],
+      "full_odd_box_through_n9": {
+        "local-rejection": 1,
+        "accepted": 1
+      }
+    },
+    {
+      "n": 5,
+      "tail_directions": 2,
+      "distinct_squares": 2,
+      "sizes": [
+        [
+          1,
+          2
+        ]
+      ],
+      "full_odd_box_through_n9": {
+        "local-rejection": 14,
+        "accepted": 2
+      }
+    },
+    {
+      "n": 7,
+      "tail_directions": 4,
+      "distinct_squares": 4,
+      "sizes": [
+        [
+          1,
+          4
+        ]
+      ],
+      "full_odd_box_through_n9": {
+        "local-rejection": 212,
+        "accepted": 4
+      }
+    },
+    {
+      "n": 9,
+      "tail_directions": 8,
+      "distinct_squares": 8,
+      "sizes": [
+        [
+          1,
+          8
+        ]
+      ],
+      "full_odd_box_through_n9": {
+        "local-rejection": 4087,
+        "accepted": 8,
+        "incompatible-chain": 1
+      }
+    },
+    {
+      "n": 11,
+      "tail_directions": 16,
+      "distinct_squares": 16,
+      "sizes": [
+        [
+          1,
+          16
+        ]
+      ],
+      "full_odd_box_through_n9": {}
+    },
+    {
+      "n": 13,
+      "tail_directions": 32,
+      "distinct_squares": 32,
+      "sizes": [
+        [
+          1,
+          32
+        ]
+      ],
+      "full_odd_box_through_n9": {}
+    },
+    {
+      "n": 15,
+      "tail_directions": 64,
+      "distinct_squares": 61,
+      "sizes": [
+        [
+          1,
+          58
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "full_odd_box_through_n9": {}
+    },
+    {
+      "n": 17,
+      "tail_directions": 128,
+      "distinct_squares": 128,
+      "sizes": [
+        [
+          1,
+          128
+        ]
+      ],
+      "full_odd_box_through_n9": {}
+    },
+    {
+      "n": 19,
+      "tail_directions": 256,
+      "distinct_squares": 256,
+      "sizes": [
+        [
+          1,
+          256
+        ]
+      ],
+      "full_odd_box_through_n9": {}
+    },
+    {
+      "n": 21,
+      "tail_directions": 512,
+      "distinct_squares": 508,
+      "sizes": [
+        [
+          1,
+          504
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "full_odd_box_through_n9": {}
+    },
+    {
+      "n": 23,
+      "tail_directions": 1024,
+      "distinct_squares": 1024,
+      "sizes": [
+        [
+          1,
+          1024
+        ]
+      ],
+      "full_odd_box_through_n9": {}
+    },
+    {
+      "n": 25,
+      "tail_directions": 2048,
+      "distinct_squares": 2046,
+      "sizes": [
+        [
+          1,
+          2044
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "full_odd_box_through_n9": {}
+    }
+  ],
+  "classical": [
+    {
+      "q": 29,
+      "n": 15,
+      "from_front_only": true,
+      "mod16": 4,
+      "gram_pairs": [
+        1770,
+        1770
+      ],
+      "chain_sizes": [
+        [
+          0,
+          2
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "components": [
+        {
+          "orders": [
+            1,
+            3,
+            5
+          ],
+          "support_gcd": [
+            3,
+            5
+          ]
+        },
+        {
+          "orders": [
+            15
+          ],
+          "support_gcd": [
+            1
+          ]
+        }
+      ],
+      "count": 2,
+      "split_prime": 45631
+    },
+    {
+      "q": 89,
+      "n": 45,
+      "from_front_only": true,
+      "mod16": 16,
+      "gram_pairs": [
+        16110
+      ],
+      "chain_sizes": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          2
+        ]
+      ],
+      "components": [
+        {
+          "orders": [
+            1,
+            3,
+            5,
+            9,
+            15,
+            45
+          ],
+          "support_gcd": [
+            1,
+            3,
+            5,
+            9,
+            15
+          ]
+        }
+      ],
+      "count": 1,
+      "split_prime": 405091
+    },
+    {
+      "q": 125,
+      "n": 63,
+      "from_front_only": true,
+      "mod16": 64,
+      "gram_pairs": [
+        31626
+      ],
+      "chain_sizes": [
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          2
+        ]
+      ],
+      "components": [
+        {
+          "orders": [
+            1,
+            3,
+            7,
+            9,
+            21,
+            63
+          ],
+          "support_gcd": [
+            1,
+            3,
+            7,
+            9,
+            21
+          ]
+        }
+      ],
+      "count": 1,
+      "split_prime": 793927
+    },
+    {
+      "q": 149,
+      "n": 75,
+      "from_front_only": true,
+      "mod16": 16,
+      "gram_pairs": [
+        44850
+      ],
+      "chain_sizes": [
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          2
+        ]
+      ],
+      "components": [
+        {
+          "orders": [
+            1,
+            3,
+            5,
+            15,
+            25,
+            75
+          ],
+          "support_gcd": [
+            1,
+            3,
+            5,
+            15,
+            25
+          ]
+        }
+      ],
+      "count": 1,
+      "split_prime": 1125151
+    },
+    {
+      "q": 389,
+      "n": 195,
+      "from_front_only": false,
+      "mod16": 4096,
+      "gram_pairs": [
+        303810
+      ],
+      "chain_sizes": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          11
+        ]
+      ],
+      "components": [
+        {
+          "orders": [
+            1,
+            3,
+            5,
+            13,
+            15,
+            39,
+            65,
+            195
+          ],
+          "support_gcd": [
+            1,
+            3,
+            5,
+            13,
+            15,
+            39,
+            65
+          ]
+        }
+      ],
+      "count": 1
+    },
+    {
+      "q": 449,
+      "n": 225,
+      "from_front_only": false,
+      "mod16": 128,
+      "gram_pairs": [
+        404550
+      ],
+      "chain_sizes": [
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          5
+        ]
+      ],
+      "components": [
+        {
+          "orders": [
+            1,
+            3,
+            5,
+            9,
+            15,
+            25,
+            45,
+            75,
+            225
+          ],
+          "support_gcd": [
+            1,
+            3,
+            5,
+            9,
+            15,
+            25,
+            45,
+            75
+          ]
+        }
+      ],
+      "count": 1
+    }
+  ],
+  "auxiliary_only": [
+    {
+      "n": 25,
+      "factors": [
+        5,
+        5
+      ],
+      "all_order_sign_trials": 2,
+      "chain_sizes": [
+        [
+          0,
+          1
+        ]
+      ],
+      "components": [
+        {
+          "orders": [
+            5
+          ],
+          "support_gcd": [
+            1
+          ]
+        },
+        {
+          "orders": [
+            25
+          ],
+          "support_gcd": [
+            5
+          ]
+        }
+      ],
+      "count": 2
+    },
+    {
+      "n": 65,
+      "factors": [
+        5,
+        13
+      ],
+      "all_order_sign_trials": 4,
+      "chain_sizes": [
+        [
+          0,
+          3
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "components": [
+        {
+          "orders": [
+            5
+          ],
+          "support_gcd": [
+            1,
+            13
+          ]
+        },
+        {
+          "orders": [
+            13,
+            65
+          ],
+          "support_gcd": [
+            5
+          ]
+        }
+      ],
+      "count": 2
+    },
+    {
+      "n": 325,
+      "factors": [
+        5,
+        5,
+        13
+      ],
+      "all_order_sign_trials": 16,
+      "chain_sizes": [
+        [
+          0,
+          4
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "components": [
+        {
+          "orders": [
+            5
+          ],
+          "support_gcd": [
+            1,
+            13
+          ]
+        },
+        {
+          "orders": [
+            13,
+            65,
+            325
+          ],
+          "support_gcd": [
+            25
+          ]
+        },
+        {
+          "orders": [
+            25
+          ],
+          "support_gcd": [
+            5,
+            65
+          ]
+        }
+      ],
+      "count": 4
+    },
+    {
+      "n": 1105,
+      "factors": [
+        5,
+        13,
+        17
+      ],
+      "all_order_sign_trials": 64,
+      "chain_sizes": [
+        [
+          0,
+          7
+        ],
+        [
+          2,
+          5
+        ]
+      ],
+      "components": [
+        {
+          "orders": [
+            5
+          ],
+          "support_gcd": [
+            1,
+            13,
+            17,
+            221
+          ]
+        },
+        {
+          "orders": [
+            13,
+            65
+          ],
+          "support_gcd": [
+            5,
+            85
+          ]
+        },
+        {
+          "orders": [
+            17,
+            85,
+            221,
+            1105
+          ],
+          "support_gcd": [
+            65
+          ]
+        }
+      ],
+      "count": 4
+    }
+  ]
+}

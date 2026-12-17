@@ -1,0 +1,1343 @@
+{
+  "sources": {
+    "klein860.py": "4d42fcc14088db21e5d942bbc98a1a780a96805213b8280a7adbd0feb9701300",
+    "index28.py": "e08982a9ce24ec88d00821b5ef7d7e1ec0988e8a07eb9bff604bfd156eecf46b",
+    "border860.py": "80ca71d4522b1ab0c8f67f75a8c92bc33b38611c420c82a811d07e9856a651bf",
+    "joint860.py": "28e6423b81408a05c5dd61af2231e129e49c14962f57a7773c4c986b2b02211d"
+  },
+  "groups": {
+    "small": {
+      "1": 1,
+      "2": 12,
+      "3": 3,
+      "4": 18,
+      "6": 18,
+      "7": 1
+    },
+    "covering": {
+      "both": 6,
+      "cycle12": 6,
+      "cycle21": 2,
+      "even5": 2,
+      "five_bound": 14,
+      "fixed14": 3,
+      "joint6": 3,
+      "joint7": 6,
+      "pure14": 1,
+      "pure21": 1,
+      "pure6": 1,
+      "twist": 3,
+      "uniform": 1
+    }
+  },
+  "cycle_fixed_max": 5,
+  "cycles12": {
+    "False": [
+      {
+        "totals": [
+          2,
+          6,
+          36,
+          46
+        ],
+        "hits": 20,
+        "lifts": 20
+      },
+      {
+        "totals": [
+          2,
+          28,
+          30,
+          42
+        ],
+        "hits": 0,
+        "lifts": 0
+      },
+      {
+        "totals": [
+          4,
+          6,
+          6,
+          58
+        ],
+        "hits": 24,
+        "lifts": 24
+      },
+      {
+        "totals": [
+          4,
+          6,
+          22,
+          54
+        ],
+        "hits": 0,
+        "lifts": 0
+      },
+      {
+        "totals": [
+          4,
+          6,
+          30,
+          50
+        ],
+        "hits": 15,
+        "lifts": 15
+      },
+      {
+        "totals": [
+          4,
+          14,
+          18,
+          54
+        ],
+        "hits": 0,
+        "lifts": 0
+      },
+      {
+        "totals": [
+          6,
+          6,
+          26,
+          52
+        ],
+        "hits": 0,
+        "lifts": 0
+      },
+      {
+        "totals": [
+          6,
+          6,
+          38,
+          44
+        ],
+        "hits": 20,
+        "lifts": 20
+      },
+      {
+        "totals": [
+          6,
+          10,
+          20,
+          54
+        ],
+        "hits": 0,
+        "lifts": 0
+      },
+      {
+        "totals": [
+          6,
+          12,
+          34,
+          46
+        ],
+        "hits": 0,
+        "lifts": 0
+      },
+      {
+        "totals": [
+          6,
+          18,
+          34,
+          44
+        ],
+        "hits": 0,
+        "lifts": 0
+      },
+      {
+        "totals": [
+          6,
+          20,
+          30,
+          46
+        ],
+        "hits": 0,
+        "lifts": 0
+      },
+      {
+        "totals": [
+          6,
+          26,
+          36,
+          38
+        ],
+        "hits": 0,
+        "lifts": 0
+      },
+      {
+        "totals": [
+          10,
+          12,
+          38,
+          42
+        ],
+        "hits": 24,
+        "lifts": 24
+      },
+      {
+        "totals": [
+          10,
+          18,
+          18,
+          52
+        ],
+        "hits": 22,
+        "lifts": 22
+      },
+      {
+        "totals": [
+          10,
+          30,
+          34,
+          36
+        ],
+        "hits": 0,
+        "lifts": 0
+      },
+      {
+        "totals": [
+          12,
+          14,
+          14,
+          54
+        ],
+        "hits": 28,
+        "lifts": 28
+      },
+      {
+        "totals": [
+          12,
+          18,
+          22,
+          50
+        ],
+        "hits": 0,
+        "lifts": 0
+      },
+      {
+        "totals": [
+          14,
+          14,
+          36,
+          42
+        ],
+        "hits": 16,
+        "lifts": 16
+      },
+      {
+        "totals": [
+          18,
+          26,
+          34,
+          36
+        ],
+        "hits": 30,
+        "lifts": 30
+      },
+      {
+        "totals": [
+          18,
+          28,
+          30,
+          38
+        ],
+        "hits": 0,
+        "lifts": 0
+      }
+    ],
+    "True": [
+      {
+        "totals": [
+          2,
+          6,
+          36,
+          46
+        ],
+        "hits": 7,
+        "lifts": 7
+      },
+      {
+        "totals": [
+          2,
+          28,
+          30,
+          42
+        ],
+        "hits": 0,
+        "lifts": 0
+      },
+      {
+        "totals": [
+          4,
+          6,
+          6,
+          58
+        ],
+        "hits": 0,
+        "lifts": 0
+      },
+      {
+        "totals": [
+          4,
+          6,
+          22,
+          54
+        ],
+        "hits": 0,
+        "lifts": 0
+      },
+      {
+        "totals": [
+          4,
+          6,
+          30,
+          50
+        ],
+        "hits": 4,
+        "lifts": 4
+      },
+      {
+        "totals": [
+          4,
+          14,
+          18,
+          54
+        ],
+        "hits": 0,
+        "lifts": 0
+      },
+      {
+        "totals": [
+          6,
+          6,
+          26,
+          52
+        ],
+        "hits": 0,
+        "lifts": 0
+      },
+      {
+        "totals": [
+          6,
+          6,
+          38,
+          44
+        ],
+        "hits": 0,
+        "lifts": 0
+      },
+      {
+        "totals": [
+          6,
+          10,
+          20,
+          54
+        ],
+        "hits": 0,
+        "lifts": 0
+      },
+      {
+        "totals": [
+          6,
+          12,
+          34,
+          46
+        ],
+        "hits": 0,
+        "lifts": 0
+      },
+      {
+        "totals": [
+          6,
+          18,
+          34,
+          44
+        ],
+        "hits": 0,
+        "lifts": 0
+      },
+      {
+        "totals": [
+          6,
+          20,
+          30,
+          46
+        ],
+        "hits": 0,
+        "lifts": 0
+      },
+      {
+        "totals": [
+          6,
+          26,
+          36,
+          38
+        ],
+        "hits": 0,
+        "lifts": 0
+      },
+      {
+        "totals": [
+          10,
+          12,
+          38,
+          42
+        ],
+        "hits": 0,
+        "lifts": 0
+      },
+      {
+        "totals": [
+          10,
+          18,
+          18,
+          52
+        ],
+        "hits": 0,
+        "lifts": 0
+      },
+      {
+        "totals": [
+          10,
+          30,
+          34,
+          36
+        ],
+        "hits": 0,
+        "lifts": 0
+      },
+      {
+        "totals": [
+          12,
+          14,
+          14,
+          54
+        ],
+        "hits": 0,
+        "lifts": 0
+      },
+      {
+        "totals": [
+          12,
+          18,
+          22,
+          50
+        ],
+        "hits": 0,
+        "lifts": 0
+      },
+      {
+        "totals": [
+          14,
+          14,
+          36,
+          42
+        ],
+        "hits": 0,
+        "lifts": 0
+      },
+      {
+        "totals": [
+          18,
+          26,
+          34,
+          36
+        ],
+        "hits": 0,
+        "lifts": 0
+      },
+      {
+        "totals": [
+          18,
+          28,
+          30,
+          38
+        ],
+        "hits": 0,
+        "lifts": 0
+      }
+    ]
+  },
+  "tests": {
+    "joint7": [
+      {
+        "totals": [
+          2,
+          6,
+          36,
+          46
+        ],
+        "checks": 27,
+        "hits": 0,
+        "lifts": 0
+      },
+      {
+        "totals": [
+          4,
+          6,
+          6,
+          58
+        ],
+        "checks": 83,
+        "hits": 0,
+        "lifts": 0
+      },
+      {
+        "totals": [
+          4,
+          14,
+          18,
+          54
+        ],
+        "checks": 51,
+        "hits": 0,
+        "lifts": 0
+      },
+      {
+        "totals": [
+          6,
+          6,
+          38,
+          44
+        ],
+        "checks": 25,
+        "hits": 0,
+        "lifts": 0
+      },
+      {
+        "totals": [
+          6,
+          10,
+          20,
+          54
+        ],
+        "checks": 47,
+        "hits": 0,
+        "lifts": 0
+      },
+      {
+        "totals": [
+          10,
+          12,
+          38,
+          42
+        ],
+        "checks": 6,
+        "hits": 0,
+        "lifts": 0
+      },
+      {
+        "totals": [
+          10,
+          18,
+          18,
+          52
+        ],
+        "checks": 39,
+        "hits": 0,
+        "lifts": 0
+      },
+      {
+        "totals": [
+          12,
+          14,
+          14,
+          54
+        ],
+        "checks": 62,
+        "hits": 0,
+        "lifts": 0
+      },
+      {
+        "totals": [
+          14,
+          14,
+          36,
+          42
+        ],
+        "checks": 25,
+        "hits": 0,
+        "lifts": 0
+      }
+    ],
+    "pure6": [
+      {
+        "totals": [
+          2,
+          6,
+          36,
+          46
+        ],
+        "checks": 0,
+        "hits": 0,
+        "lifts": 0
+      },
+      {
+        "totals": [
+          2,
+          28,
+          30,
+          42
+        ],
+        "checks": 0,
+        "hits": 0,
+        "lifts": 0
+      },
+      {
+        "totals": [
+          4,
+          6,
+          6,
+          58
+        ],
+        "checks": 4,
+        "hits": 0,
+        "lifts": 0
+      },
+      {
+        "totals": [
+          4,
+          6,
+          22,
+          54
+        ],
+        "checks": 0,
+        "hits": 0,
+        "lifts": 0
+      },
+      {
+        "totals": [
+          4,
+          6,
+          30,
+          50
+        ],
+        "checks": 0,
+        "hits": 0,
+        "lifts": 0
+      },
+      {
+        "totals": [
+          4,
+          14,
+          18,
+          54
+        ],
+        "checks": 10,
+        "hits": 0,
+        "lifts": 0
+      },
+      {
+        "totals": [
+          6,
+          6,
+          26,
+          52
+        ],
+        "checks": 0,
+        "hits": 0,
+        "lifts": 0
+      },
+      {
+        "totals": [
+          6,
+          6,
+          38,
+          44
+        ],
+        "checks": 1,
+        "hits": 0,
+        "lifts": 0
+      },
+      {
+        "totals": [
+          6,
+          10,
+          20,
+          54
+        ],
+        "checks": 9,
+        "hits": 0,
+        "lifts": 0
+      },
+      {
+        "totals": [
+          6,
+          12,
+          34,
+          46
+        ],
+        "checks": 0,
+        "hits": 0,
+        "lifts": 0
+      },
+      {
+        "totals": [
+          6,
+          18,
+          34,
+          44
+        ],
+        "checks": 3,
+        "hits": 0,
+        "lifts": 0
+      },
+      {
+        "totals": [
+          6,
+          20,
+          30,
+          46
+        ],
+        "checks": 0,
+        "hits": 0,
+        "lifts": 0
+      },
+      {
+        "totals": [
+          6,
+          26,
+          36,
+          38
+        ],
+        "checks": 0,
+        "hits": 0,
+        "lifts": 0
+      },
+      {
+        "totals": [
+          10,
+          18,
+          18,
+          52
+        ],
+        "checks": 0,
+        "hits": 0,
+        "lifts": 0
+      },
+      {
+        "totals": [
+          10,
+          30,
+          34,
+          36
+        ],
+        "checks": 3,
+        "hits": 0,
+        "lifts": 0
+      },
+      {
+        "totals": [
+          12,
+          14,
+          14,
+          54
+        ],
+        "checks": 0,
+        "hits": 0,
+        "lifts": 0
+      },
+      {
+        "totals": [
+          12,
+          18,
+          22,
+          50
+        ],
+        "checks": 0,
+        "hits": 0,
+        "lifts": 0
+      },
+      {
+        "totals": [
+          14,
+          14,
+          36,
+          42
+        ],
+        "checks": 0,
+        "hits": 0,
+        "lifts": 0
+      },
+      {
+        "totals": [
+          18,
+          26,
+          34,
+          36
+        ],
+        "checks": 0,
+        "hits": 0,
+        "lifts": 0
+      },
+      {
+        "totals": [
+          18,
+          28,
+          30,
+          38
+        ],
+        "checks": 0,
+        "hits": 0,
+        "lifts": 0
+      }
+    ],
+    "joint6": [
+      {
+        "totals": [
+          2,
+          6,
+          36,
+          46
+        ],
+        "checks": 1,
+        "hits": 0,
+        "lifts": 0
+      },
+      {
+        "totals": [
+          2,
+          28,
+          30,
+          42
+        ],
+        "checks": 0,
+        "hits": 0,
+        "lifts": 0
+      },
+      {
+        "totals": [
+          4,
+          6,
+          6,
+          58
+        ],
+        "checks": 6,
+        "hits": 0,
+        "lifts": 0
+      },
+      {
+        "totals": [
+          4,
+          6,
+          22,
+          54
+        ],
+        "checks": 0,
+        "hits": 0,
+        "lifts": 0
+      },
+      {
+        "totals": [
+          4,
+          6,
+          30,
+          50
+        ],
+        "checks": 0,
+        "hits": 0,
+        "lifts": 0
+      },
+      {
+        "totals": [
+          4,
+          14,
+          18,
+          54
+        ],
+        "checks": 14,
+        "hits": 0,
+        "lifts": 0
+      },
+      {
+        "totals": [
+          6,
+          6,
+          26,
+          52
+        ],
+        "checks": 0,
+        "hits": 0,
+        "lifts": 0
+      },
+      {
+        "totals": [
+          6,
+          6,
+          38,
+          44
+        ],
+        "checks": 1,
+        "hits": 0,
+        "lifts": 0
+      },
+      {
+        "totals": [
+          6,
+          10,
+          20,
+          54
+        ],
+        "checks": 20,
+        "hits": 0,
+        "lifts": 0
+      },
+      {
+        "totals": [
+          6,
+          12,
+          34,
+          46
+        ],
+        "checks": 0,
+        "hits": 0,
+        "lifts": 0
+      },
+      {
+        "totals": [
+          6,
+          18,
+          34,
+          44
+        ],
+        "checks": 4,
+        "hits": 0,
+        "lifts": 0
+      },
+      {
+        "totals": [
+          6,
+          20,
+          30,
+          46
+        ],
+        "checks": 0,
+        "hits": 0,
+        "lifts": 0
+      },
+      {
+        "totals": [
+          6,
+          26,
+          36,
+          38
+        ],
+        "checks": 0,
+        "hits": 0,
+        "lifts": 0
+      },
+      {
+        "totals": [
+          10,
+          12,
+          38,
+          42
+        ],
+        "checks": 3,
+        "hits": 0,
+        "lifts": 0
+      },
+      {
+        "totals": [
+          10,
+          18,
+          18,
+          52
+        ],
+        "checks": 0,
+        "hits": 0,
+        "lifts": 0
+      },
+      {
+        "totals": [
+          10,
+          30,
+          34,
+          36
+        ],
+        "checks": 16,
+        "hits": 0,
+        "lifts": 0
+      },
+      {
+        "totals": [
+          12,
+          14,
+          14,
+          54
+        ],
+        "checks": 0,
+        "hits": 0,
+        "lifts": 0
+      },
+      {
+        "totals": [
+          12,
+          18,
+          22,
+          50
+        ],
+        "checks": 0,
+        "hits": 0,
+        "lifts": 0
+      },
+      {
+        "totals": [
+          14,
+          14,
+          36,
+          42
+        ],
+        "checks": 0,
+        "hits": 0,
+        "lifts": 0
+      },
+      {
+        "totals": [
+          18,
+          26,
+          34,
+          36
+        ],
+        "checks": 0,
+        "hits": 0,
+        "lifts": 0
+      },
+      {
+        "totals": [
+          18,
+          28,
+          30,
+          38
+        ],
+        "checks": 0,
+        "hits": 0,
+        "lifts": 0
+      }
+    ],
+    "uniform": [
+      {
+        "totals": [
+          2,
+          6,
+          36,
+          46
+        ],
+        "checks": 35,
+        "hits": 0,
+        "lifts": 0
+      },
+      {
+        "totals": [
+          4,
+          6,
+          6,
+          58
+        ],
+        "checks": 97,
+        "hits": 0,
+        "lifts": 0
+      },
+      {
+        "totals": [
+          6,
+          6,
+          38,
+          44
+        ],
+        "checks": 118,
+        "hits": 0,
+        "lifts": 0
+      },
+      {
+        "totals": [
+          10,
+          12,
+          38,
+          42
+        ],
+        "checks": 93,
+        "hits": 0,
+        "lifts": 0
+      }
+    ],
+    "twist": [
+      {
+        "totals": [
+          2,
+          6,
+          36,
+          46
+        ],
+        "checks": 5879,
+        "hits": 0,
+        "lifts": 0
+      },
+      {
+        "totals": [
+          4,
+          6,
+          6,
+          58
+        ],
+        "checks": 5919,
+        "hits": 0,
+        "lifts": 0
+      },
+      {
+        "totals": [
+          6,
+          6,
+          38,
+          44
+        ],
+        "checks": 7215,
+        "hits": 0,
+        "lifts": 0
+      },
+      {
+        "totals": [
+          10,
+          12,
+          38,
+          42
+        ],
+        "checks": 9516,
+        "hits": 0,
+        "lifts": 0
+      }
+    ],
+    "both": [
+      {
+        "totals": [
+          2,
+          6,
+          36,
+          46
+        ],
+        "checks": 1238,
+        "hits": 0,
+        "lifts": 0
+      },
+      {
+        "totals": [
+          2,
+          28,
+          30,
+          42
+        ],
+        "checks": 0,
+        "hits": 0,
+        "lifts": 0
+      },
+      {
+        "totals": [
+          4,
+          6,
+          6,
+          58
+        ],
+        "checks": 1447,
+        "hits": 0,
+        "lifts": 0
+      },
+      {
+        "totals": [
+          4,
+          6,
+          22,
+          54
+        ],
+        "checks": 4044,
+        "hits": 0,
+        "lifts": 0
+      },
+      {
+        "totals": [
+          4,
+          6,
+          30,
+          50
+        ],
+        "checks": 0,
+        "hits": 0,
+        "lifts": 0
+      },
+      {
+        "totals": [
+          4,
+          14,
+          18,
+          54
+        ],
+        "checks": 4377,
+        "hits": 0,
+        "lifts": 0
+      },
+      {
+        "totals": [
+          6,
+          6,
+          26,
+          52
+        ],
+        "checks": 3208,
+        "hits": 0,
+        "lifts": 0
+      },
+      {
+        "totals": [
+          6,
+          6,
+          38,
+          44
+        ],
+        "checks": 1279,
+        "hits": 0,
+        "lifts": 0
+      },
+      {
+        "totals": [
+          6,
+          10,
+          20,
+          54
+        ],
+        "checks": 4400,
+        "hits": 0,
+        "lifts": 0
+      },
+      {
+        "totals": [
+          6,
+          12,
+          34,
+          46
+        ],
+        "checks": 0,
+        "hits": 0,
+        "lifts": 0
+      },
+      {
+        "totals": [
+          6,
+          18,
+          34,
+          44
+        ],
+        "checks": 2653,
+        "hits": 0,
+        "lifts": 0
+      },
+      {
+        "totals": [
+          6,
+          20,
+          30,
+          46
+        ],
+        "checks": 0,
+        "hits": 0,
+        "lifts": 0
+      },
+      {
+        "totals": [
+          6,
+          26,
+          36,
+          38
+        ],
+        "checks": 1539,
+        "hits": 0,
+        "lifts": 0
+      },
+      {
+        "totals": [
+          10,
+          12,
+          38,
+          42
+        ],
+        "checks": 1175,
+        "hits": 0,
+        "lifts": 0
+      },
+      {
+        "totals": [
+          10,
+          18,
+          18,
+          52
+        ],
+        "checks": 4727,
+        "hits": 0,
+        "lifts": 0
+      },
+      {
+        "totals": [
+          10,
+          30,
+          34,
+          36
+        ],
+        "checks": 2006,
+        "hits": 0,
+        "lifts": 0
+      },
+      {
+        "totals": [
+          12,
+          14,
+          14,
+          54
+        ],
+        "checks": 3428,
+        "hits": 0,
+        "lifts": 0
+      },
+      {
+        "totals": [
+          12,
+          18,
+          22,
+          50
+        ],
+        "checks": 0,
+        "hits": 0,
+        "lifts": 0
+      },
+      {
+        "totals": [
+          14,
+          14,
+          36,
+          42
+        ],
+        "checks": 1803,
+        "hits": 0,
+        "lifts": 0
+      },
+      {
+        "totals": [
+          18,
+          26,
+          34,
+          36
+        ],
+        "checks": 2925,
+        "hits": 0,
+        "lifts": 0
+      },
+      {
+        "totals": [
+          18,
+          28,
+          30,
+          38
+        ],
+        "checks": 3251,
+        "hits": 0,
+        "lifts": 0
+      }
+    ]
+  }
+}

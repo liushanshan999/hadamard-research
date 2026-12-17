@@ -1,0 +1,68 @@
+{
+  "command": "python -B hadamard/checks/direct27nonzero.py",
+  "exitCode": 0,
+  "case": {
+    "core": "fixed 1728-square core",
+    "timeOffsets": [
+      0,
+      19,
+      19,
+      0
+    ],
+    "binaryOffsets": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "delta": 1,
+    "side": 0,
+    "walshClass": 0
+  },
+  "quotientEnumeration": {
+    "evenFourthMomentsTested": 67108864,
+    "compatiblePairs": 718,
+    "pairsWithZeroFourthMoment": 198,
+    "distinctFourthMoments": 234,
+    "affineSolutions": 270110513,
+    "jointSpanRank": 94,
+    "exactSpanDescription": "a,b arbitrary; c even; g satisfies the 13 relations printed by plane_top_audit.projection_statistics"
+  },
+  "projectionAndCarrySieve": {
+    "firstJointInputRank": 120,
+    "stableJointRank": 33,
+    "terminalQuotientCandidates": 93,
+    "terminalDistinctFourthMoments": 1,
+    "fourBlockRanks": [
+      11,
+      11,
+      11,
+      11
+    ],
+    "rankOfTerminalQuotientFamily": 11,
+    "status": "necessary-condition sieve; no exclusion of the original branch"
+  },
+  "projectionIdentityChecks": {
+    "exactMatrixIdentities": [
+      "all 324 ker(P) directions for N,R,S and three translations",
+      "weighted-gradient identities and symmetry",
+      "rank 108 for the projected lift operator",
+      "rank 216 for each pair of weighted u directions",
+      "all 108 quotient-direction Jacobian differences",
+      "all 16 local Walsh sign-column Gram values"
+    ],
+    "randomIntegerLiftSamples": 16,
+    "limitation": "random lifts do not establish the carry identity for every 432-bit lift or solve the remaining first-moment compatibility"
+  },
+  "sources": {
+    "hadamard/checks/direct27nonzero.py": "842886d04cd01d5e34fc1cdd5f4c155094b1cba487add8ecf636cc53f72bc17c",
+    "hadamard/checks/direct27audit.py": "aaf990669a806167220e6a81bbd4572663c469814ba1bcf3036178f58a42b774",
+    "hadamard/checks/core432.py": "91c4fa08226e00071e3524bdd2f59fbdac0a55db21ff763190dc257c5adbaafe",
+    "tmp/plane_joint.py": "e2d2c9f8d437864f9bc2d0f84b6904e52a0131ed3ab27e485522d5ba35a049af",
+    "tmp/plane_top_audit.py": "ac01e996d397fbd0fefbd2392a0b462a0bf8dafe0c67e1ce981e1fdaa063d364",
+    "tmp/plane_top_audit.cpp": "55dfcf5a338d342d07e98738584318c9da958acab39b6e20bcb4636f1d364396",
+    "tmp/plane_top_audit.exe": "c91e16698cefd94488f7a02af6512d4932bba7bc87216f330432ba411117dbb0",
+    "tmp/plane_tri.py": "75956376b5b1003bb8a36f33f0551030458c11b07f2375caf7ada43520f4f20b",
+    "tmp/plane_equation.py": "c1913ddaf70fcfd9837031f4c0ab528da58413862001ca3fc47fabf330b39008"
+  }
+}

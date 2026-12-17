@@ -1,0 +1,17 @@
+{
+  "sizes": [
+    3370,
+    3144,
+    3144,
+    3144
+  ],
+  "pairs": [
+    10595280,
+    9884736
+  ],
+  "hits": 409027088,
+  "sources": {
+    "five16.py": "0a2e0f66e3c14465683ca57e7f6b76fe906b2c78b0f82f5f3fe4d65421270a55",
+    "ternary_count.py": "d3b1c0d0e8e471c88a12abd1f6f519161f13df6e4b460bcab8395a3d875cb933"
+  }
+}

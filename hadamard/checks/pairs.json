@@ -1,0 +1,234 @@
+{
+  "allMasks": 4096,
+  "small": 576,
+  "flatDiagonal": 288,
+  "spikeDiagonal": 288,
+  "moduli": {
+    "32": {
+      "1": {
+        "special": 8192,
+        "contrasts": 1536,
+        "allDirections": 1536,
+        "example": {
+          "P": 1,
+          "b": 1,
+          "X": [
+            [
+              1,
+              1,
+              1,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              -2,
+              0
+            ],
+            [
+              0,
+              0,
+              -2,
+              0
+            ]
+          ],
+          "Y": [
+            [
+              4,
+              0,
+              0,
+              0
+            ],
+            [
+              4,
+              0,
+              0,
+              0
+            ],
+            [
+              4,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "nOver4": 1
+        }
+      },
+      "5": {
+        "special": 8192,
+        "contrasts": 1536,
+        "allDirections": 1024,
+        "example": {
+          "P": 5,
+          "b": 1,
+          "X": [
+            [
+              1,
+              1,
+              1,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              -2,
+              0
+            ],
+            [
+              0,
+              0,
+              -2,
+              0
+            ]
+          ],
+          "Y": [
+            [
+              4,
+              0,
+              0,
+              0
+            ],
+            [
+              4,
+              0,
+              0,
+              0
+            ],
+            [
+              4,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "nOver4": 1
+        }
+      }
+    },
+    "64": {
+      "1": {
+        "special": 8192,
+        "contrasts": 0,
+        "allDirections": 0,
+        "example": null
+      },
+      "5": {
+        "special": 8192,
+        "contrasts": 512,
+        "allDirections": 0,
+        "example": null
+      },
+      "9": {
+        "special": 8192,
+        "contrasts": 0,
+        "allDirections": 0,
+        "example": null
+      },
+      "13": {
+        "special": 8192,
+        "contrasts": 512,
+        "allDirections": 0,
+        "example": null
+      }
+    },
+    "128": {
+      "1": {
+        "special": 16384,
+        "contrasts": 0,
+        "allDirections": 0,
+        "example": null
+      },
+      "5": {
+        "special": 0,
+        "contrasts": 0,
+        "allDirections": 0,
+        "example": null
+      },
+      "9": {
+        "special": 16384,
+        "contrasts": 0,
+        "allDirections": 0,
+        "example": null
+      },
+      "13": {
+        "special": 0,
+        "contrasts": 0,
+        "allDirections": 0,
+        "example": null
+      },
+      "17": {
+        "special": 16384,
+        "contrasts": 0,
+        "allDirections": 0,
+        "example": null
+      },
+      "21": {
+        "special": 0,
+        "contrasts": 0,
+        "allDirections": 0,
+        "example": null
+      },
+      "25": {
+        "special": 16384,
+        "contrasts": 0,
+        "allDirections": 0,
+        "example": null
+      },
+      "29": {
+        "special": 0,
+        "contrasts": 0,
+        "allDirections": 0,
+        "example": null
+      }
+    }
+  }
+}

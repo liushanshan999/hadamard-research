@@ -1,0 +1,50 @@
+{
+  "inputs": {
+    "parity.py": "856ef48d3a4c25e54e92b87ff078cc01d25d6c5977a9d1d5109511af8f90ce51",
+    "quarters.py": "4620e04e45b60d47504d481ddc18f30f04d2747c60a65e9214311b5621c61734",
+    "split.py": "94b2de588a71b10c2769b482ebf5c4e86867173e0e6256845ed72fe01d92b241"
+  },
+  "tiles": {
+    "pairs": 256,
+    "diagonalAdmissible": 8,
+    "crossDiagonalAdmissible": 2
+  },
+  "tensorOrders": [
+    8,
+    16,
+    32,
+    64,
+    128,
+    256
+  ],
+  "groupTwoAllOnes": [
+    {
+      "K": 8,
+      "scaledOrder": 48,
+      "externalGramDefect": 0,
+      "identityCrossDefect": 0,
+      "midpointCrossDefect": 16,
+      "atImaginaryUnitScalar": -32,
+      "contrastMixedMax": 16
+    },
+    {
+      "K": 16,
+      "scaledOrder": 96,
+      "externalGramDefect": 0,
+      "identityCrossDefect": 0,
+      "midpointCrossDefect": 32,
+      "atImaginaryUnitScalar": -64,
+      "contrastMixedMax": 32
+    },
+    {
+      "K": 32,
+      "scaledOrder": 192,
+      "externalGramDefect": 0,
+      "identityCrossDefect": 0,
+      "midpointCrossDefect": 64,
+      "atImaginaryUnitScalar": -128,
+      "contrastMixedMax": 64
+    }
+  ],
+  "scope": "Local signs and tensor products. The general impossibility argument is in notes/parity.md, not inferred from a numerical search."
+}

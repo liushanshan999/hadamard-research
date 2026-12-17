@@ -1,0 +1,205 @@
+{
+  "source_sha256": {
+    "twin_semiprime.py": "5524a771dc181d17a0d3b3486167878a4f4e1837861a8cca9ec742a39d2d1c94",
+    "twin_completion.py": "a17f2587ad8d01787814b5dce3ed1ec6d75c9ef2a7f04ea45717a98ec144714a",
+    "reflection_pair.py": "9493aa8761cd22c788d9f5b27135ee774e677c54ad0ebcba9a6956e3333890b1",
+    "colour_lift.py": "e85606edb70787a568faa30392f88c8b47b18ac07dfca5decdec99aaa02d02f7",
+    "moment_orbits.py": "896eccbd86e27c8f6a375b8c75c4a7fa67838c7c5b30cba0328adca5be05d118"
+  },
+  "exhaustive_15": {
+    "normalized_fronts": 128,
+    "tails_mod_sign": 64,
+    "successful": [
+      {
+        "front_code": 61,
+        "front": "1-1----11----1-",
+        "mod16": 4,
+        "exact_pairs": [
+          [
+            19,
+            108
+          ],
+          [
+            39,
+            88
+          ]
+        ],
+        "second_root_signs_order_1_3_5_15": [
+          1,
+          1,
+          1,
+          -1
+        ],
+        "H": [
+          0,
+          1,
+          1,
+          0,
+          -1,
+          0,
+          0,
+          -1,
+          -1,
+          0,
+          0,
+          -1,
+          0,
+          1,
+          1
+        ],
+        "K": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          -1,
+          1,
+          0,
+          0,
+          1,
+          -1,
+          0,
+          1,
+          0,
+          0
+        ],
+        "A_compressed_mod5": [
+          -1,
+          -3,
+          1,
+          1,
+          -3
+        ],
+        "gram_counts": [
+          1770,
+          1770
+        ]
+      },
+      {
+        "front_code": 118,
+        "front": "11--1------1--1",
+        "mod16": 4,
+        "exact_pairs": [
+          [
+            26,
+            101
+          ],
+          [
+            46,
+            81
+          ]
+        ],
+        "second_root_signs_order_1_3_5_15": [
+          1,
+          1,
+          1,
+          -1
+        ],
+        "H": [
+          0,
+          1,
+          -1,
+          0,
+          -1,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          -1,
+          0,
+          -1,
+          1
+        ],
+        "K": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          -1,
+          1,
+          0,
+          0,
+          1,
+          -1,
+          0,
+          1,
+          0,
+          0
+        ],
+        "A_compressed_mod5": [
+          -1,
+          1,
+          -3,
+          -3,
+          1
+        ],
+        "gram_counts": [
+          1770,
+          1770
+        ]
+      }
+    ]
+  },
+  "outside_p_gt_2r": [
+    {
+      "n": 91,
+      "r": 7,
+      "p": 13,
+      "q": 181,
+      "H": 5,
+      "mod16_from_front": 16,
+      "exact_from_front": 1,
+      "projection_trials_from_reference": 8,
+      "integral_unordered": 1,
+      "matches_up_to_swap": true,
+      "order": 364,
+      "gram_pairs": 66066
+    },
+    {
+      "n": 187,
+      "r": 11,
+      "p": 17,
+      "q": 373,
+      "H": 5,
+      "mod16_from_front": 16,
+      "exact_from_front": 1,
+      "projection_trials_from_reference": 8,
+      "integral_unordered": 1,
+      "matches_up_to_swap": true,
+      "order": 748,
+      "gram_pairs": 279378
+    },
+    {
+      "n": 1147,
+      "r": 31,
+      "p": 37,
+      "q": 2293,
+      "H": 7,
+      "mod16_from_front": 64,
+      "exact_from_front": 1,
+      "projection_trials_from_reference": 8,
+      "integral_unordered": 1,
+      "matches_up_to_swap": true,
+      "order": 4588,
+      "gram_pairs": 10522578
+    },
+    {
+      "n": 1189,
+      "r": 29,
+      "p": 41,
+      "q": 2377,
+      "H": 11,
+      "mod16_from_front": 1024,
+      "exact_from_front": 1,
+      "projection_trials_from_reference": 8,
+      "integral_unordered": 1,
+      "matches_up_to_swap": true,
+      "order": 4756,
+      "gram_pairs": 11307390
+    }
+  ]
+}
